@@ -8,7 +8,7 @@
       "description": "A Community-Driven Mapping of AI Development Tools",
       "topics": [],
       "language": "HTML",
-      "updatedAt": "2026-11-24T17:52:18Z",
+      "updatedAt": "2026-11-30T04:06:35Z",
       "pushedAt": "2026-07-24T12:59:23Z",
       "archived": false,
       "fork": false
@@ -493,7 +493,7 @@
       "description": "A curated catalogue of awesome agentic AI patterns",
       "topics": [],
       "language": "HTML",
-      "updatedAt": "2026-11-29T02:18:36Z",
+      "updatedAt": "2026-11-30T19:06:11Z",
       "pushedAt": "2026-11-28T19:43:36Z",
       "archived": false,
       "fork": false
@@ -782,7 +782,7 @@
       "topics": [],
       "language": "GDScript",
       "updatedAt": "2026-10-14T12:18:06Z",
-      "pushedAt": "2026-11-21T15:04:23Z",
+      "pushedAt": "2026-11-30T12:48:26Z",
       "archived": false,
       "fork": false
     },
@@ -805,7 +805,7 @@
       "description": "A library of HTML slide templates designed so any coding agent can pick the right one and produce a beautiful deck on the user's behalf, automatically.",
       "topics": [],
       "language": null,
-      "updatedAt": "2026-05-06T11:18:04Z",
+      "updatedAt": "2026-11-30T04:13:21Z",
       "pushedAt": "2026-05-06T01:45:30Z",
       "archived": false,
       "fork": true
@@ -1417,7 +1417,7 @@
         "reproducibility"
       ],
       "language": "HTML",
-      "updatedAt": "2026-11-24T14:51:11Z",
+      "updatedAt": "2026-11-30T04:09:12Z",
       "pushedAt": "2026-11-12T16:03:38Z",
       "archived": false,
       "fork": false
@@ -1430,7 +1430,7 @@
       "topics": [],
       "language": "TypeScript",
       "updatedAt": "2026-11-27T09:31:44Z",
-      "pushedAt": "2026-11-29T15:00:16Z",
+      "pushedAt": "2026-11-30T17:50:50Z",
       "archived": false,
       "fork": false
     },
@@ -1946,7 +1946,7 @@
       "topics": [],
       "language": "Python",
       "updatedAt": "2026-11-12T07:49:56Z",
-      "pushedAt": "2026-11-29T06:53:14Z",
+      "pushedAt": "2026-11-30T07:38:23Z",
       "archived": false,
       "fork": false
     },
@@ -2053,7 +2053,7 @@
       "description": "",
       "topics": [],
       "language": "TypeScript",
-      "updatedAt": "2026-09-25T20:47:26Z",
+      "updatedAt": "2026-11-30T04:07:55Z",
       "pushedAt": "2026-11-19T20:21:04Z",
       "archived": false,
       "fork": false
@@ -2107,7 +2107,7 @@
       "description": "Tracking launch weeks across the industry, for product discovery and inspiration.",
       "topics": [],
       "language": "MDX",
-      "updatedAt": "2026-06-15T16:00:18Z",
+      "updatedAt": "2026-11-30T04:11:31Z",
       "pushedAt": "2026-06-16T07:58:21Z",
       "archived": false,
       "fork": true
@@ -2672,7 +2672,7 @@
       "topics": [],
       "language": "HTML",
       "updatedAt": "2026-11-12T16:27:45Z",
-      "pushedAt": "2026-11-28T15:42:21Z",
+      "pushedAt": "2026-11-30T17:25:25Z",
       "archived": false,
       "fork": false
     },
@@ -2768,7 +2768,7 @@
       "topics": [],
       "language": "Go",
       "updatedAt": "2026-11-28T20:57:39Z",
-      "pushedAt": "2026-11-27T20:37:07Z",
+      "pushedAt": "2026-11-29T22:29:37Z",
       "archived": false,
       "fork": false
     },
@@ -2913,7 +2913,7 @@
         "telemetry"
       ],
       "language": "Rust",
-      "updatedAt": "2026-11-18T10:00:24Z",
+      "updatedAt": "2026-11-30T04:08:58Z",
       "pushedAt": "2026-11-18T07:47:16Z",
       "archived": false,
       "fork": false
@@ -3369,7 +3369,7 @@
       "description": "Local-first cross-agent skill manager for the open SKILL.md ecosystem",
       "topics": [],
       "language": "Rust",
-      "updatedAt": "2026-11-09T22:48:07Z",
+      "updatedAt": "2026-11-30T04:10:04Z",
       "pushedAt": "2026-11-09T22:48:05Z",
       "archived": false,
       "fork": false
@@ -3555,7 +3555,7 @@
       "description": "Steel.run - Atomic Web Functions Platform. Transform natural language into web actions via Steel SDK + Claude AI.",
       "topics": [],
       "language": "Python",
-      "updatedAt": "2026-03-09T11:52:25Z",
+      "updatedAt": "2026-11-30T04:14:04Z",
       "pushedAt": "2026-03-09T11:52:21Z",
       "archived": false,
       "fork": false
@@ -3567,8 +3567,8 @@
       "description": "Local, single-user prose outline editor with a mobile-friendly web UI and a stateless FastAPI backend.",
       "topics": [],
       "language": "HTML",
-      "updatedAt": "2026-11-29T12:58:54Z",
-      "pushedAt": "2026-11-29T12:58:50Z",
+      "updatedAt": "2026-11-30T04:06:11Z",
+      "pushedAt": "2026-11-29T20:42:47Z",
       "archived": false,
       "fork": false
     },
