@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-23T16:27:26.347Z",
+  "fetchedAt": "2026-11-30T17:24:33.528Z",
   "source": "pydantic/genai-prices data_slim.json v2 (MIT)",
-  "modelCount": 2056,
+  "modelCount": 2117,
   "providers": [
     [
       "anthropic",
@@ -455,6 +455,14 @@
       3,
       15,
       0.3,
+      null,
+      0
+    ],
+    [
+      "arcee:moonshotai/kimi-k3.1-pro",
+      2,
+      10,
+      0.2,
       null,
       0
     ],
@@ -985,6 +993,38 @@
       0.05,
       1050000,
       1
+    ],
+    [
+      "aws:global.openai.gpt-6.2-astra",
+      8,
+      40,
+      0.4,
+      1050000,
+      1
+    ],
+    [
+      "aws:global.openai.gpt-6.2-sol",
+      2,
+      10,
+      0.1,
+      1050000,
+      1
+    ],
+    [
+      "aws:global.xai.grok-4.6",
+      2,
+      6,
+      0.5,
+      500000,
+      0
+    ],
+    [
+      "aws:global.xai.grok-4.7",
+      2,
+      6,
+      0.5,
+      524288,
+      0
     ],
     [
       "aws:global.zai.glm-5.3",
@@ -1595,6 +1635,38 @@
       1
     ],
     [
+      "aws:regional.openai.gpt-6.2-astra",
+      8.8,
+      44,
+      0.44,
+      1050000,
+      1
+    ],
+    [
+      "aws:regional.openai.gpt-6.2-sol",
+      2.2,
+      11,
+      0.11,
+      1050000,
+      1
+    ],
+    [
+      "aws:regional.xai.grok-4.6",
+      2.2,
+      6.6,
+      0.55,
+      500000,
+      0
+    ],
+    [
+      "aws:regional.xai.grok-4.7",
+      2.2,
+      6.6,
+      0.55,
+      524288,
+      0
+    ],
+    [
       "aws:regional.zai.glm-5.3",
       1.848,
       5.808,
@@ -1616,6 +1688,14 @@
       6,
       null,
       128000,
+      0
+    ],
+    [
+      "aws:xai.grok-4.3",
+      1.25,
+      2.5,
+      0.2,
+      1000000,
       0
     ],
     [
@@ -2267,6 +2347,14 @@
       0
     ],
     [
+      "cloudflare:@cf/thinkingmachines/inkling-2-small",
+      0.3,
+      1,
+      0.1,
+      null,
+      0
+    ],
+    [
       "cloudflare:@cf/zai-org/glm-4.7-flash",
       0.06,
       0.4,
@@ -2340,6 +2428,14 @@
     ],
     [
       "cohere:command-r",
+      0.5,
+      1.5,
+      null,
+      null,
+      0
+    ],
+    [
+      "cohere:command-r-08-2024",
       0.15,
       0.6,
       null,
@@ -2348,6 +2444,14 @@
     ],
     [
       "cohere:command-r-plus",
+      3,
+      15,
+      null,
+      null,
+      0
+    ],
+    [
+      "cohere:command-r-plus-08-2024",
       2.5,
       10,
       null,
@@ -2923,6 +3027,14 @@
       0
     ],
     [
+      "fireworks:deepseek-v4p1-flash-1017-flex",
+      0.15,
+      0.6,
+      0.003,
+      null,
+      0
+    ],
+    [
       "fireworks:deepseek-v4p1-flash-1017-ultrafast",
       2.4,
       9.6,
@@ -3059,11 +3171,27 @@
       0
     ],
     [
+      "fireworks:hy4-flash",
+      0.07,
+      0.281,
+      0.003,
+      null,
+      0
+    ],
+    [
       "fireworks:inkling",
       1,
       4.05,
       0.17,
       1040000,
+      0
+    ],
+    [
+      "fireworks:inkling-2-small",
+      0.3,
+      1,
+      0.03,
+      null,
       0
     ],
     [
@@ -3135,6 +3263,14 @@
       2,
       10,
       0.2,
+      null,
+      0
+    ],
+    [
+      "fireworks:kimi-k3p1-pro-us",
+      2.5,
+      12.5,
+      0.25,
       null,
       0
     ],
@@ -3239,6 +3375,14 @@
       2,
       6,
       0.25,
+      null,
+      0
+    ],
+    [
+      "fireworks:qwen4-max",
+      1.5,
+      4.5,
+      0.075,
       null,
       0
     ],
@@ -3539,6 +3683,22 @@
       1
     ],
     [
+      "github-copilot:gpt-6.2-astra",
+      8,
+      40,
+      0.4,
+      null,
+      1
+    ],
+    [
+      "github-copilot:gpt-6.2-sol",
+      2,
+      10,
+      0.1,
+      null,
+      1
+    ],
+    [
       "github-copilot:grok-4.5",
       2,
       6,
@@ -3592,6 +3752,22 @@
       1.2,
       0.02,
       256000,
+      0
+    ],
+    [
+      "github-copilot:mai-code-2",
+      0.5,
+      2.5,
+      0.025,
+      null,
+      0
+    ],
+    [
+      "github-copilot:mai-code-2-flash",
+      0.05,
+      0.25,
+      0.005,
+      null,
       0
     ],
     [
@@ -3955,6 +4131,30 @@
       0
     ],
     [
+      "google:gemini-3.5-live-translate-preview",
+      3.5,
+      21,
+      null,
+      null,
+      0
+    ],
+    [
+      "google:gemini-3.5-transcribe",
+      2,
+      12,
+      null,
+      null,
+      0
+    ],
+    [
+      "google:gemini-3.5-transcribe-live",
+      3.5,
+      21,
+      null,
+      null,
+      0
+    ],
+    [
       "google:gemini-3.6-flash",
       0.75,
       3.75,
@@ -4075,6 +4275,14 @@
       0
     ],
     [
+      "google:gemini-omni-1.2-flash",
+      1.5,
+      9,
+      null,
+      null,
+      0
+    ],
+    [
       "google:gemini-omni-flash-preview",
       1.5,
       9,
@@ -4128,6 +4336,14 @@
       0.6,
       0.015,
       262144,
+      0
+    ],
+    [
+      "google:genie-4",
+      1.5,
+      9,
+      null,
+      null,
       0
     ],
     [
@@ -6203,6 +6419,14 @@
       0
     ],
     [
+      "meta:muse-ember-1.0",
+      0.1,
+      0.5,
+      0.004,
+      null,
+      1
+    ],
+    [
       "meta:muse-spark-1.1",
       1.25,
       4.25,
@@ -6687,6 +6911,14 @@
       2,
       6,
       0.25,
+      null,
+      0
+    ],
+    [
+      "modal:thinkingmachines/inkling-2-small",
+      0.3,
+      1,
+      0.03,
       null,
       0
     ],
@@ -7443,6 +7675,14 @@
       0
     ],
     [
+      "novita:qwen/qwen3-vl-plus",
+      1,
+      1,
+      1,
+      262000,
+      1
+    ],
+    [
       "novita:qwen/qwen3.5-122b-a10b",
       0.4,
       3.2,
@@ -7531,6 +7771,14 @@
       0
     ],
     [
+      "novita:qwen/qwen4-max",
+      1.413,
+      4.24,
+      0.071,
+      1000000,
+      0
+    ],
+    [
       "novita:sao10k/l3-70b-euryale-v2.1",
       1.48,
       1.48,
@@ -7607,6 +7855,14 @@
       0.417,
       1.2505,
       0.021,
+      1000000,
+      0
+    ],
+    [
+      "novita:tencent/hy4-flash",
+      0.035,
+      0.1405,
+      0.0015,
       1000000,
       0
     ],
@@ -8235,6 +8491,14 @@
       0
     ],
     [
+      "openai:gpt-5.5-cyber-preview",
+      12.5,
+      75,
+      1.25,
+      null,
+      0
+    ],
+    [
       "openai:gpt-5.5-pro",
       30,
       180,
@@ -8283,12 +8547,28 @@
       1
     ],
     [
+      "openai:gpt-6-astra-healthcare",
+      10,
+      50,
+      1,
+      null,
+      1
+    ],
+    [
+      "openai:gpt-6-astra-law",
+      10,
+      50,
+      1,
+      null,
+      1
+    ],
+    [
       "openai:gpt-6-cyber",
       20,
       100,
       2,
       null,
-      0
+      1
     ],
     [
       "openai:gpt-6-luna",
@@ -8323,6 +8603,14 @@
       1
     ],
     [
+      "openai:gpt-6.1-sol-healthcare",
+      2,
+      10,
+      0.1,
+      null,
+      1
+    ],
+    [
       "openai:gpt-6.1-terra",
       1,
       5,
@@ -8339,11 +8627,35 @@
       1
     ],
     [
+      "openai:gpt-6.2-astra-healthcare",
+      8,
+      40,
+      0.4,
+      null,
+      1
+    ],
+    [
+      "openai:gpt-6.2-astra-law",
+      8,
+      40,
+      0.4,
+      null,
+      1
+    ],
+    [
       "openai:gpt-6.2-sol",
       2,
       10,
       0.1,
       1050000,
+      1
+    ],
+    [
+      "openai:gpt-6.2-sol-healthcare",
+      2,
+      10,
+      0.1,
+      null,
       1
     ],
     [
@@ -14643,6 +14955,22 @@
       0
     ],
     [
+      "ovhcloud:DeepSeek-V4.1-Flash-1017",
+      0.31,
+      1.25,
+      null,
+      1048576,
+      0
+    ],
+    [
+      "ovhcloud:gemma-4-26b-a4b",
+      0.1,
+      0.41,
+      null,
+      262144,
+      0
+    ],
+    [
       "ovhcloud:gpt-oss-120b",
       0.09,
       0.47,
@@ -14654,6 +14982,14 @@
       "ovhcloud:gpt-oss-20b",
       0.05,
       0.18,
+      null,
+      131072,
+      0
+    ],
+    [
+      "ovhcloud:laguna-xs-2.1",
+      0.06,
+      0.12,
       null,
       131072,
       0
@@ -14707,6 +15043,22 @@
       0
     ],
     [
+      "ovhcloud:nemotron3-nano-30b",
+      0.06,
+      0.23,
+      null,
+      262144,
+      0
+    ],
+    [
+      "ovhcloud:nemotron3-omni-30b",
+      0.19,
+      0.57,
+      null,
+      131072,
+      0
+    ],
+    [
       "ovhcloud:Qwen2.5-VL-72B-Instruct",
       1.01,
       1.01,
@@ -14731,6 +15083,14 @@
       0
     ],
     [
+      "ovhcloud:qwen3-vl-30b-a3b",
+      0.15,
+      0.58,
+      null,
+      32768,
+      0
+    ],
+    [
       "ovhcloud:Qwen3.5-397B-A17B",
       0.71,
       4.25,
@@ -14750,6 +15110,14 @@
       "ovhcloud:Qwen3.6-27B",
       0.47,
       3.19,
+      null,
+      262144,
+      0
+    ],
+    [
+      "ovhcloud:qwen3.6-35b-a3b",
+      0.2,
+      1.33,
       null,
       262144,
       0
@@ -14895,6 +15263,14 @@
       2.5,
       12.5,
       0.0625,
+      1000000,
+      0
+    ],
+    [
+      "quicksilverpro:claude-fable-5-2",
+      2,
+      10,
+      0.05,
       1000000,
       0
     ],
@@ -15083,6 +15459,22 @@
       0
     ],
     [
+      "quicksilverpro:gemini-4-carbon",
+      2,
+      10,
+      0.1,
+      1048576,
+      0
+    ],
+    [
+      "quicksilverpro:gemini-4-hydrogen",
+      1.5,
+      7.5,
+      0.075,
+      1048576,
+      0
+    ],
+    [
       "quicksilverpro:gemini-4-neon",
       3,
       15,
@@ -15187,6 +15579,22 @@
       1
     ],
     [
+      "quicksilverpro:gpt-6.2-astra",
+      8,
+      40,
+      0.4,
+      1050000,
+      1
+    ],
+    [
+      "quicksilverpro:gpt-6.2-sol",
+      2,
+      10,
+      0.1,
+      1050000,
+      1
+    ],
+    [
       "quicksilverpro:gpt-oss-120b",
       0.12,
       0.48,
@@ -15235,10 +15643,34 @@
       0
     ],
     [
+      "quicksilverpro:hy4-flash",
+      0.0385,
+      0.1546,
+      0.00165,
+      1048576,
+      0
+    ],
+    [
       "quicksilverpro:hy4-preview",
       0.6672,
       2.0008,
       0.0336,
+      1048576,
+      0
+    ],
+    [
+      "quicksilverpro:inkling-2-mini",
+      0.11,
+      0.44,
+      0.022,
+      1048576,
+      0
+    ],
+    [
+      "quicksilverpro:inkling-2-small",
+      0.165,
+      0.55,
+      0.033,
       1048576,
       0
     ],
@@ -15320,6 +15752,14 @@
       2.09,
       0.07,
       524288,
+      0
+    ],
+    [
+      "quicksilverpro:muse-ember",
+      0.1,
+      0.5,
+      0.004,
+      1048576,
       0
     ],
     [
@@ -15467,6 +15907,14 @@
       0
     ],
     [
+      "quicksilverpro:qwen4-max",
+      1.5,
+      4.5,
+      0.075,
+      1000000,
+      0
+    ],
+    [
       "quicksilverpro:step-5-preview",
       1,
       2.7,
@@ -15544,6 +15992,22 @@
       1.2,
       0.006,
       1000000,
+      0
+    ],
+    [
+      "together:deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+      0.6,
+      2.4,
+      0.012,
+      1000000,
+      0
+    ],
+    [
+      "together:elorian-labs/glimpse-1.0",
+      0.6,
+      3,
+      0.06,
+      262144,
       0
     ],
     [
@@ -16019,6 +16483,14 @@
       0
     ],
     [
+      "together:Qwen/Qwen4-Max",
+      1.425,
+      4.275,
+      0.07125,
+      1000000,
+      0
+    ],
+    [
       "together:reflection/Beam-1.0-501B-A23B",
       0.4,
       1.2,
@@ -16030,7 +16502,7 @@
       "together:ricursive-ai/Ripple-65B-Preview",
       0.2,
       0.6,
-      null,
+      0.02,
       131072,
       0
     ],
@@ -16059,11 +16531,27 @@
       0
     ],
     [
+      "together:tencent/Hy4",
+      0.834,
+      2.501,
+      0.042,
+      1048576,
+      0
+    ],
+    [
       "together:thinkingmachines/Inkling",
       1,
       4.05,
       0.17,
       524288,
+      0
+    ],
+    [
+      "together:thinkingmachines/Inkling-2-Small",
+      0.3,
+      1,
+      0.03,
+      1048576,
       0
     ],
     [
@@ -16735,6 +17223,20 @@
         7.5
       ]
     ],
+    "aws:global.openai.gpt-6.2-astra": [
+      [
+        272000,
+        16,
+        60
+      ]
+    ],
+    "aws:global.openai.gpt-6.2-sol": [
+      [
+        272000,
+        4,
+        15
+      ]
+    ],
     "aws:regional.anthropic.claude-haiku-5-5": [
       [
         100000,
@@ -16796,6 +17298,20 @@
         272000,
         2.2,
         8.25
+      ]
+    ],
+    "aws:regional.openai.gpt-6.2-astra": [
+      [
+        272000,
+        17.6,
+        66
+      ]
+    ],
+    "aws:regional.openai.gpt-6.2-sol": [
+      [
+        272000,
+        4.4,
+        16.5
       ]
     ],
     "cursor:grok-4.7": [
@@ -16887,6 +17403,20 @@
         272000,
         2,
         7.5
+      ]
+    ],
+    "github-copilot:gpt-6.2-astra": [
+      [
+        272000,
+        16,
+        60
+      ]
+    ],
+    "github-copilot:gpt-6.2-sol": [
+      [
+        272000,
+        4,
+        15
       ]
     ],
     "github-copilot:grok-4.5": [
@@ -16987,6 +17517,13 @@
         10
       ]
     ],
+    "meta:muse-ember-1.0": [
+      [
+        200000,
+        0.3,
+        1.5
+      ]
+    ],
     "minimax:minimax-m3": [
       [
         512000,
@@ -16999,6 +17536,18 @@
         524288,
         0.6,
         2.4
+      ]
+    ],
+    "novita:qwen/qwen3-vl-plus": [
+      [
+        32000,
+        0.216,
+        2.151
+      ],
+      [
+        128000,
+        0.431,
+        4.301
       ]
     ],
     "openai:gpt-5.4": [
@@ -17057,6 +17606,27 @@
         75
       ]
     ],
+    "openai:gpt-6-astra-healthcare": [
+      [
+        272000,
+        20,
+        75
+      ]
+    ],
+    "openai:gpt-6-astra-law": [
+      [
+        272000,
+        20,
+        75
+      ]
+    ],
+    "openai:gpt-6-cyber": [
+      [
+        272000,
+        40,
+        150
+      ]
+    ],
     "openai:gpt-6-luna": [
       [
         272000,
@@ -17067,8 +17637,8 @@
     "openai:gpt-6-rosalind": [
       [
         272000,
-        30,
-        112.5
+        20,
+        75
       ]
     ],
     "openai:gpt-6-sol": [
@@ -17079,6 +17649,13 @@
       ]
     ],
     "openai:gpt-6.1-sol": [
+      [
+        272000,
+        4,
+        15
+      ]
+    ],
+    "openai:gpt-6.1-sol-healthcare": [
       [
         272000,
         4,
@@ -17099,7 +17676,28 @@
         60
       ]
     ],
+    "openai:gpt-6.2-astra-healthcare": [
+      [
+        272000,
+        16,
+        60
+      ]
+    ],
+    "openai:gpt-6.2-astra-law": [
+      [
+        272000,
+        16,
+        60
+      ]
+    ],
     "openai:gpt-6.2-sol": [
+      [
+        272000,
+        4,
+        15
+      ]
+    ],
+    "openai:gpt-6.2-sol-healthcare": [
       [
         272000,
         4,
@@ -17655,6 +18253,20 @@
         7.5
       ]
     ],
+    "quicksilverpro:gpt-6.2-astra": [
+      [
+        200000,
+        16,
+        60
+      ]
+    ],
+    "quicksilverpro:gpt-6.2-sol": [
+      [
+        200000,
+        4,
+        15
+      ]
+    ],
     "quicksilverpro:grok-4.6": [
       [
         200000,
@@ -17801,8 +18413,8 @@
       5
     ],
     "google:gemini-2.5-pro": [
-      0.625,
-      5
+      0.75,
+      3.75
     ],
     "google:gemini-2.5-pro-tts": [
       0.5,
