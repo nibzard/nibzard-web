@@ -8,7 +8,7 @@
       "description": "A Community-Driven Mapping of AI Development Tools",
       "topics": [],
       "language": "HTML",
-      "updatedAt": "2026-12-01T01:22:12Z",
+      "updatedAt": "2026-12-02T04:26:50Z",
       "pushedAt": "2026-07-24T12:59:23Z",
       "archived": false,
       "fork": false
@@ -493,7 +493,7 @@
       "description": "A curated catalogue of awesome agentic AI patterns",
       "topics": [],
       "language": "HTML",
-      "updatedAt": "2026-12-01T20:27:11Z",
+      "updatedAt": "2026-12-03T05:38:36Z",
       "pushedAt": "2026-11-28T19:43:36Z",
       "archived": false,
       "fork": false
@@ -1430,7 +1430,7 @@
       "topics": [],
       "language": "TypeScript",
       "updatedAt": "2026-11-27T09:31:44Z",
-      "pushedAt": "2026-12-01T21:11:31Z",
+      "pushedAt": "2026-12-02T11:26:39Z",
       "archived": false,
       "fork": false
     },
@@ -1946,7 +1946,7 @@
       "topics": [],
       "language": "Python",
       "updatedAt": "2026-11-12T07:49:56Z",
-      "pushedAt": "2026-12-01T15:31:36Z",
+      "pushedAt": "2026-12-02T21:07:06Z",
       "archived": false,
       "fork": false
     },
@@ -2672,7 +2672,7 @@
       "topics": [],
       "language": "HTML",
       "updatedAt": "2026-11-12T16:27:45Z",
-      "pushedAt": "2026-11-30T19:32:20Z",
+      "pushedAt": "2026-12-02T03:08:05Z",
       "archived": false,
       "fork": false
     },
@@ -2768,7 +2768,7 @@
       "topics": [],
       "language": "Go",
       "updatedAt": "2026-11-28T20:57:39Z",
-      "pushedAt": "2026-12-01T22:31:29Z",
+      "pushedAt": "2026-12-02T17:34:59Z",
       "archived": false,
       "fork": false
     },
@@ -3766,7 +3766,7 @@
       ],
       "language": "Rust",
       "updatedAt": "2026-11-12T15:49:30Z",
-      "pushedAt": "2026-11-12T14:49:26Z",
+      "pushedAt": "2026-12-02T16:33:52Z",
       "archived": false,
       "fork": false
     },
