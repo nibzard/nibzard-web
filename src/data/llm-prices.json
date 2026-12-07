@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-30T17:24:33.528Z",
+  "fetchedAt": "2026-12-07T17:30:26.049Z",
   "source": "pydantic/genai-prices data_slim.json v2 (MIT)",
-  "modelCount": 2117,
+  "modelCount": 2157,
   "providers": [
     [
       "anthropic",
@@ -771,6 +771,14 @@
       0
     ],
     [
+      "aws:global.amazon.ergo-1.0",
+      1,
+      3,
+      0.03,
+      1048568,
+      0
+    ],
+    [
       "aws:global.amazon.nova-2-lite-v1:0",
       0.3,
       2.5,
@@ -1251,7 +1259,7 @@
       0
     ],
     [
-      "aws:nvidia.nemotron-nano-3-30b:0",
+      "aws:nvidia.nemotron-nano-3-30b",
       0.06,
       0.24,
       null,
@@ -1267,7 +1275,7 @@
       0
     ],
     [
-      "aws:nvidia.nemotron-super-3-120b:0",
+      "aws:nvidia.nemotron-super-3-120b",
       0.15,
       0.65,
       null,
@@ -1331,11 +1339,19 @@
       0
     ],
     [
-      "aws:qwen.qwen3-vl-235b-a22b-v1:0",
+      "aws:qwen.qwen3-vl-235b-a22b",
       0.53,
       2.66,
       null,
       256000,
+      0
+    ],
+    [
+      "aws:regional.amazon.ergo-1.0",
+      1.1,
+      3.3,
+      0.033,
+      1048568,
       0
     ],
     [
@@ -1568,6 +1584,14 @@
       22,
       0.22,
       1000000,
+      0
+    ],
+    [
+      "aws:regional.openai.gpt-5.6-cyber",
+      13.75,
+      82.5,
+      1.375,
+      1050000,
       0
     ],
     [
@@ -1891,6 +1915,14 @@
       0
     ],
     [
+      "baseten:moonshotai/Kimi-K3.1-Pro",
+      2,
+      10,
+      0.2,
+      1000000,
+      0
+    ],
+    [
       "baseten:nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
       0.6,
       2.4,
@@ -1983,6 +2015,14 @@
       0.15,
       0.5,
       0.03,
+      1048000,
+      0
+    ],
+    [
+      "baseten:zai-org/GLM-5.4",
+      1.4,
+      4.4,
+      0.14,
       1048000,
       0
     ],
@@ -2627,6 +2667,14 @@
       0
     ],
     [
+      "databricks:databricks-kimi-k3-1-pro",
+      2,
+      10,
+      0.2,
+      1048576,
+      0
+    ],
+    [
       "databricks:databricks-llama-4-maverick",
       0.5,
       1.5,
@@ -2727,6 +2775,14 @@
       0.435,
       0.87,
       0.003625,
+      1000000,
+      0
+    ],
+    [
+      "doubleword:Amazon-FMR/Ergo",
+      1,
+      3,
+      0.3,
       1000000,
       0
     ],
@@ -3183,6 +3239,14 @@
       1,
       4.05,
       0.17,
+      1040000,
+      0
+    ],
+    [
+      "fireworks:inkling-2-mini",
+      0.15,
+      0.5,
+      0.015,
       1040000,
       0
     ],
@@ -3939,6 +4003,30 @@
       0
     ],
     [
+      "google:codestral-2",
+      0.3,
+      0.9,
+      null,
+      null,
+      0
+    ],
+    [
+      "google:deepseek-ai/deepseek-v4.1-flash-1017-maas",
+      0.3,
+      1.2,
+      0.006,
+      null,
+      0
+    ],
+    [
+      "google:deepseek-ai/deepseek-v4.1-flash-maas",
+      0.3,
+      1.2,
+      0.03,
+      null,
+      0
+    ],
+    [
       "google:gemini-1.0-pro-vision-001",
       0.125,
       0.375,
@@ -4227,6 +4315,14 @@
       0
     ],
     [
+      "google:gemini-4-live",
+      0.75,
+      4.5,
+      null,
+      131072,
+      0
+    ],
+    [
       "google:gemini-4-neon",
       3,
       15,
@@ -4344,6 +4440,118 @@
       9,
       null,
       null,
+      0
+    ],
+    [
+      "google:grok-4.20-non-reasoning",
+      1.25,
+      2.5,
+      0.2,
+      null,
+      1
+    ],
+    [
+      "google:grok-4.3",
+      1.25,
+      2.5,
+      0.2,
+      null,
+      1
+    ],
+    [
+      "google:grok-4.6",
+      2,
+      6,
+      0.5,
+      null,
+      1
+    ],
+    [
+      "google:grok-4.7",
+      2,
+      6,
+      0.5,
+      null,
+      1
+    ],
+    [
+      "google:llama-4-maverick-17b-128e-instruct-maas",
+      0.35,
+      1.15,
+      null,
+      null,
+      0
+    ],
+    [
+      "google:llama-4-scout-17b-16e-instruct-maas",
+      0.25,
+      0.7,
+      null,
+      null,
+      0
+    ],
+    [
+      "google:mistral-medium-3",
+      0.4,
+      2,
+      null,
+      null,
+      0
+    ],
+    [
+      "google:mistral-small-2503",
+      0.1,
+      0.3,
+      null,
+      128000,
+      0
+    ],
+    [
+      "google:muse-ember-1.0",
+      0.1,
+      0.5,
+      0.004,
+      1048576,
+      1
+    ],
+    [
+      "google:muse-spark-1.3",
+      1.25,
+      4.25,
+      0.15,
+      1048576,
+      0
+    ],
+    [
+      "google:muse-wonder-1.0",
+      4,
+      20,
+      0.2,
+      1048576,
+      0
+    ],
+    [
+      "google:openai/gpt-oss-120b-maas",
+      0.09,
+      0.36,
+      null,
+      null,
+      0
+    ],
+    [
+      "google:xai/grok-4.20-reasoning",
+      1.25,
+      2.5,
+      0.2,
+      null,
+      1
+    ],
+    [
+      "google:zai-org/glm-5.2-maas",
+      1.4,
+      4.4,
+      0.14,
+      1000000,
       0
     ],
     [
@@ -4598,6 +4806,14 @@
       "groq:qwen/qwen3-32b",
       0.29,
       0.59,
+      null,
+      131072,
+      0
+    ],
+    [
+      "groq:qwen/qwen3.6-27b",
+      0.6,
+      3,
       null,
       131072,
       0
@@ -6555,6 +6771,14 @@
       0
     ],
     [
+      "minimax:MiniMax-M4",
+      0.8,
+      3.1,
+      0.05,
+      1000000,
+      0
+    ],
+    [
       "mistral:codestral",
       0.3,
       0.9,
@@ -6848,6 +7072,14 @@
       0.5,
       0.03,
       null,
+      0
+    ],
+    [
+      "mistral:zai-glm-5-4",
+      1.4,
+      4.4,
+      0.14,
+      1000000,
       0
     ],
     [
@@ -9219,6 +9451,14 @@
       0
     ],
     [
+      "openrouter:amazon/ergo-1.0",
+      1,
+      3,
+      0.03,
+      1048568,
+      0
+    ],
+    [
       "openrouter:amazon/nova-2-lite-v1",
       0.3,
       2.5,
@@ -11019,6 +11259,14 @@
       0
     ],
     [
+      "openrouter:inclusionai/ling-3.2-air",
+      0.5,
+      1,
+      0.05,
+      262144,
+      0
+    ],
+    [
       "openrouter:inclusionai/ring-2.6-1t",
       0.075,
       0.625,
@@ -11523,6 +11771,14 @@
       0
     ],
     [
+      "openrouter:meta/muse-ember",
+      0.1,
+      0.5,
+      0.004,
+      1048576,
+      0
+    ],
+    [
       "openrouter:meta/muse-glimmer-30b",
       0.3,
       1.2,
@@ -11744,6 +12000,22 @@
       0.88,
       0.0448,
       524288,
+      0
+    ],
+    [
+      "openrouter:minimax/minimax-m3.1-flash",
+      0.15,
+      0.6,
+      0.015,
+      1048576,
+      0
+    ],
+    [
+      "openrouter:minimax/minimax-m4",
+      0.8,
+      3.1,
+      0.05,
+      1000000,
       0
     ],
     [
@@ -14115,6 +14387,14 @@
       0
     ],
     [
+      "openrouter:qwen/qwen4-35b-a3b",
+      0.06,
+      0.36,
+      0.003,
+      null,
+      0
+    ],
+    [
       "openrouter:qwen/qwq-32b",
       0.15,
       0.2,
@@ -14360,6 +14640,14 @@
       1.15,
       0.04,
       null,
+      0
+    ],
+    [
+      "openrouter:stepfun/step-5",
+      1,
+      2.7,
+      0.1,
+      1000000,
       0
     ],
     [
@@ -14935,6 +15223,14 @@
       0.45,
       2,
       0.1,
+      1048576,
+      0
+    ],
+    [
+      "openrouter:z-ai/glm-5.4",
+      1.4,
+      4.4,
+      0.26,
       1048576,
       0
     ],
@@ -16515,6 +16811,14 @@
       0
     ],
     [
+      "together:stepfun-ai/Step-5",
+      1,
+      2.7,
+      0.1,
+      1000000,
+      0
+    ],
+    [
       "together:teknium/OpenHermes-2-Mistral-7B",
       0.2,
       0.2,
@@ -17003,6 +17307,14 @@
       0
     ],
     [
+      "zai:GLM-5.4",
+      1.4,
+      4.4,
+      0.26,
+      1000000,
+      0
+    ],
+    [
       "zai:GLM-OCR",
       0.03,
       0.03,
@@ -17129,6 +17441,14 @@
       0.016,
       1000000,
       0
+    ],
+    [
+      "zhipuai:GLM-5.4",
+      1.103,
+      3.862,
+      0.276,
+      1000000,
+      0
     ]
   ],
   "tiers": {
@@ -17177,8 +17497,8 @@
     "aws:global.openai.gpt-5.6-sol": [
       [
         272000,
-        8,
-        30
+        10,
+        45
       ]
     ],
     "aws:global.openai.gpt-5.6-terra": [
@@ -17254,8 +17574,8 @@
     "aws:regional.openai.gpt-5.6-sol": [
       [
         272000,
-        8.8,
-        33
+        11,
+        49.5
       ]
     ],
     "aws:regional.openai.gpt-5.6-terra": [
@@ -17517,6 +17837,48 @@
         10
       ]
     ],
+    "google:grok-4.20-non-reasoning": [
+      [
+        200000,
+        2.5,
+        5
+      ]
+    ],
+    "google:grok-4.3": [
+      [
+        200000,
+        2.5,
+        5
+      ]
+    ],
+    "google:grok-4.6": [
+      [
+        200000,
+        4,
+        12
+      ]
+    ],
+    "google:grok-4.7": [
+      [
+        200000,
+        4,
+        12
+      ]
+    ],
+    "google:muse-ember-1.0": [
+      [
+        200000,
+        0.3,
+        1.5
+      ]
+    ],
+    "google:xai/grok-4.20-reasoning": [
+      [
+        200000,
+        2.5,
+        5
+      ]
+    ],
     "meta:muse-ember-1.0": [
       [
         200000,
@@ -17588,8 +17950,8 @@
     "openai:gpt-5.6-sol": [
       [
         272000,
-        8,
-        30
+        10,
+        45
       ]
     ],
     "openai:gpt-5.6-terra": [
@@ -17882,29 +18244,29 @@
     "openrouter:openai/gpt-5.6-sol": [
       [
         272000,
-        8,
-        30
+        10,
+        45
       ]
     ],
     "openrouter:openai/gpt-5.6-sol-pro": [
       [
         272000,
-        8,
-        30
+        10,
+        45
       ]
     ],
     "openrouter:openai/gpt-5.6-sol-pro:batch": [
       [
         272000,
-        4,
-        15
+        5,
+        22.5
       ]
     ],
     "openrouter:openai/gpt-5.6-sol:batch": [
       [
         272000,
-        4,
-        15
+        5,
+        22.5
       ]
     ],
     "openrouter:openai/gpt-5.6-terra": [
@@ -18396,6 +18758,70 @@
       1,
       5
     ],
+    "doubleword:Amazon-FMR/Ergo": [
+      0.5,
+      1.5
+    ],
+    "doubleword:Qwen/Qwen3-VL-235B-A22B-Instruct-FP8": [
+      0.11,
+      0.95
+    ],
+    "doubleword:Qwen/Qwen3.5-35B-A3B-FP8-dottxt": [
+      0.1,
+      0.4
+    ],
+    "doubleword:Qwen/Qwen3.6-35B-A3B-FP8": [
+      0.07,
+      0.5
+    ],
+    "doubleword:Qwen/Qwen3.8-27B-FP8": [
+      0.25,
+      1.5
+    ],
+    "doubleword:deepseek-ai/DeepSeek-V4-Flash-0731": [
+      0.05,
+      0.09
+    ],
+    "doubleword:deepseek-ai/DeepSeek-V4-Pro-0813": [
+      0.66,
+      1.98
+    ],
+    "doubleword:deepseek-ai/DeepSeek-V4.1-Flash": [
+      0.08,
+      0.3
+    ],
+    "doubleword:google/gemma-4-31B-it": [
+      0.06,
+      0.18
+    ],
+    "doubleword:meta-models/Muse-Glimmer-30B": [
+      0.05,
+      0.15
+    ],
+    "doubleword:moonshotai/Kimi-K3.1-Pro": [
+      1,
+      5
+    ],
+    "doubleword:moonshotai/kimi-k3": [
+      1.5,
+      7.5
+    ],
+    "doubleword:nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4": [
+      0.25,
+      1.1
+    ],
+    "doubleword:zai-org/GLM-5.2-FP8": [
+      0.47,
+      1.5
+    ],
+    "doubleword:zai-org/GLM-5.3": [
+      0.7,
+      2.2
+    ],
+    "doubleword:zai-org/GLM-5.3-Flash": [
+      0.08,
+      0.25
+    ],
     "google:claude-fable-5-2": [
       4,
       20
@@ -18488,13 +18914,25 @@
       0.75,
       3.75
     ],
+    "google:llama-4-maverick-17b-128e-instruct-maas": [
+      0.175,
+      0.575
+    ],
+    "google:llama-4-scout-17b-16e-instruct-maas": [
+      0.125,
+      0.35
+    ],
+    "google:openai/gpt-oss-120b-maas": [
+      0.045,
+      0.18
+    ],
     "groq:openai/gpt-oss-120b": [
-      0.075,
-      0.3
+      0.165,
+      0.355
     ],
     "groq:openai/gpt-oss-20b": [
-      0.0375,
-      0.15
+      0.085,
+      0.18
     ],
     "mistral:codestral": [
       0.15,
@@ -18551,6 +18989,10 @@
     "mistral:voxtral-small-24b-2507": [
       0.05,
       0.2
+    ],
+    "mistral:zai-glm-5-4": [
+      0.7,
+      2.2
     ],
     "openai:ft:gpt-3.5-turbo-": [
       1.5,
@@ -18657,8 +19099,8 @@
       0.6
     ],
     "openai:gpt-5.6-sol": [
-      2,
-      10
+      2.5,
+      15
     ],
     "openai:gpt-5.6-terra": [
       1,
