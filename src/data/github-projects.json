@@ -505,8 +505,8 @@
       "description": "A curated catalogue of awesome agentic AI patterns",
       "topics": [],
       "language": "HTML",
-      "updatedAt": "2026-12-08T07:08:00Z",
-      "pushedAt": "2026-12-06T17:53:02Z",
+      "updatedAt": "2026-12-08T13:21:26Z",
+      "pushedAt": "2026-12-08T11:45:31Z",
       "archived": false,
       "fork": false
     },
@@ -1442,7 +1442,7 @@
       "topics": [],
       "language": "TypeScript",
       "updatedAt": "2026-11-27T09:31:44Z",
-      "pushedAt": "2026-12-06T18:14:39Z",
+      "pushedAt": "2026-12-08T13:31:57Z",
       "archived": false,
       "fork": false
     },
@@ -1958,7 +1958,19 @@
       "topics": [],
       "language": "Python",
       "updatedAt": "2026-11-12T07:49:56Z",
-      "pushedAt": "2026-12-07T07:33:02Z",
+      "pushedAt": "2026-12-08T10:38:10Z",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "fullName": "nibzard/homebrew-tap",
+      "name": "homebrew-tap",
+      "url": "https://github.com/nibzard/homebrew-tap",
+      "description": "Homebrew formula for Ohya",
+      "topics": [],
+      "language": "Ruby",
+      "updatedAt": "2026-12-08T18:29:52Z",
+      "pushedAt": "2026-12-08T18:29:48Z",
       "archived": false,
       "fork": false
     },
@@ -2684,7 +2696,7 @@
       "topics": [],
       "language": "HTML",
       "updatedAt": "2026-11-12T16:27:45Z",
-      "pushedAt": "2026-12-07T19:57:42Z",
+      "pushedAt": "2026-12-08T11:23:12Z",
       "archived": false,
       "fork": false
     },
@@ -2696,7 +2708,7 @@
       "topics": [],
       "language": "HTML",
       "updatedAt": "2026-10-30T15:52:59Z",
-      "pushedAt": "2026-12-03T19:51:49Z",
+      "pushedAt": "2026-12-08T10:37:50Z",
       "archived": false,
       "fork": false
     },
@@ -2780,7 +2792,7 @@
       "topics": [],
       "language": "Go",
       "updatedAt": "2026-11-28T20:57:39Z",
-      "pushedAt": "2026-12-08T09:21:41Z",
+      "pushedAt": "2026-12-08T17:46:16Z",
       "archived": false,
       "fork": false
     },
@@ -3202,6 +3214,18 @@
       "fork": false
     },
     {
+      "fullName": "nibzard/redmarchy",
+      "name": "redmarchy",
+      "url": "https://github.com/nibzard/redmarchy",
+      "description": "Native Android (HyperOS) and Omarchy Linux dual-boot bring-up for Xiaomi Redmi Pad Pro Wi-Fi (dizi)",
+      "topics": [],
+      "language": "Shell",
+      "updatedAt": "2026-12-08T14:50:04Z",
+      "pushedAt": "2026-12-08T14:50:00Z",
+      "archived": false,
+      "fork": false
+    },
+    {
       "fullName": "nibzard/research-data",
       "name": "research-data",
       "url": "https://github.com/nibzard/research-data",
@@ -3460,7 +3484,7 @@
       "topics": [],
       "language": "C++",
       "updatedAt": "2026-12-07T19:46:29Z",
-      "pushedAt": "2026-12-07T18:46:20Z",
+      "pushedAt": "2026-12-08T11:10:17Z",
       "archived": false,
       "fork": true
     },
