@@ -343,6 +343,18 @@
       "fork": false
     },
     {
+      "fullName": "nibzard/ansi",
+      "name": "ansi",
+      "url": "https://github.com/nibzard/ansi",
+      "description": "A place for agents to live.",
+      "topics": [],
+      "language": null,
+      "updatedAt": "2026-12-07T21:50:34Z",
+      "pushedAt": "2026-12-07T18:21:23Z",
+      "archived": false,
+      "fork": true
+    },
+    {
       "fullName": "nibzard/ansorum",
       "name": "ansorum",
       "url": "https://github.com/nibzard/ansorum",
@@ -493,7 +505,7 @@
       "description": "A curated catalogue of awesome agentic AI patterns",
       "topics": [],
       "language": "HTML",
-      "updatedAt": "2026-12-07T11:30:59Z",
+      "updatedAt": "2026-12-08T07:08:00Z",
       "pushedAt": "2026-12-06T17:53:02Z",
       "archived": false,
       "fork": false
@@ -2672,7 +2684,7 @@
       "topics": [],
       "language": "HTML",
       "updatedAt": "2026-11-12T16:27:45Z",
-      "pushedAt": "2026-12-07T17:31:16Z",
+      "pushedAt": "2026-12-07T19:57:42Z",
       "archived": false,
       "fork": false
     },
@@ -2768,7 +2780,7 @@
       "topics": [],
       "language": "Go",
       "updatedAt": "2026-11-28T20:57:39Z",
-      "pushedAt": "2026-12-06T19:03:28Z",
+      "pushedAt": "2026-12-08T09:21:41Z",
       "archived": false,
       "fork": false
     },
@@ -3388,7 +3400,7 @@
       ],
       "language": "Python",
       "updatedAt": "2026-08-10T13:50:08Z",
-      "pushedAt": "2026-11-18T12:38:56Z",
+      "pushedAt": "2026-12-07T21:32:27Z",
       "archived": false,
       "fork": false
     },
