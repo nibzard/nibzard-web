@@ -506,7 +506,7 @@
       "topics": [],
       "language": "HTML",
       "updatedAt": "2026-12-09T21:26:49Z",
-      "pushedAt": "2026-12-09T07:10:23Z",
+      "pushedAt": "2026-12-10T20:57:07Z",
       "archived": false,
       "fork": false
     },
@@ -1442,7 +1442,7 @@
       "topics": [],
       "language": "TypeScript",
       "updatedAt": "2026-11-27T09:31:44Z",
-      "pushedAt": "2026-12-10T00:13:56Z",
+      "pushedAt": "2026-12-10T14:32:22Z",
       "archived": false,
       "fork": false
     },
@@ -1927,6 +1927,18 @@
       "fork": false
     },
     {
+      "fullName": "nibzard/headroom",
+      "name": "headroom",
+      "url": "https://github.com/nibzard/headroom",
+      "description": "See what is left of your AI coding subscriptions (z.ai, Claude Code, Codex, Antigravity) in one view",
+      "topics": [],
+      "language": "Rust",
+      "updatedAt": "2026-12-10T14:51:36Z",
+      "pushedAt": "2026-12-10T16:16:52Z",
+      "archived": false,
+      "fork": false
+    },
+    {
       "fullName": "nibzard/hermes-agent",
       "name": "hermes-agent",
       "url": "https://github.com/nibzard/hermes-agent",
@@ -1958,7 +1970,7 @@
       "topics": [],
       "language": "Python",
       "updatedAt": "2026-11-12T07:49:56Z",
-      "pushedAt": "2026-12-09T10:49:56Z",
+      "pushedAt": "2026-12-10T14:01:34Z",
       "archived": false,
       "fork": false
     },
@@ -2696,7 +2708,7 @@
       "topics": [],
       "language": "HTML",
       "updatedAt": "2026-11-12T16:27:45Z",
-      "pushedAt": "2026-12-10T00:04:18Z",
+      "pushedAt": "2026-12-10T14:25:37Z",
       "archived": false,
       "fork": false
     },
@@ -4248,7 +4260,7 @@
       ],
       "language": "Python",
       "updatedAt": "2026-10-08T09:27:00Z",
-      "pushedAt": "2026-11-26T09:34:57Z",
+      "pushedAt": "2026-12-10T09:33:55Z",
       "archived": false,
       "fork": false
     },
