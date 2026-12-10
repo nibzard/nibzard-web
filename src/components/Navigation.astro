@@ -10,3 +10,10 @@ const items = [
 <nav class="site-nav" aria-label="Main navigation">
   {items.map(({ href, label }) => <a href={href} aria-current={path === href || (href === '/log' && writingRoute) || (href === '/now' && path.startsWith('/now/')) || (href === '/about' && ['/bio', '/cv'].includes(path)) ? 'page' : undefined}>{label}</a>)}
 </nav>
+<script>
+  const nav = document.querySelector<HTMLElement>('.site-nav');
+  const active = nav?.querySelector<HTMLElement>('[aria-current=page]');
+  if (nav && active && nav.scrollWidth > nav.clientWidth) {
+    nav.scrollLeft = active.offsetLeft - nav.offsetLeft - (nav.clientWidth - active.offsetWidth) / 2;
+  }
+</script>

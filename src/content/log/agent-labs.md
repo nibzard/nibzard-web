@@ -1,6 +1,6 @@
 ---
 title: "Agent Labs Are Eating the Software World"
-description: "Why product-first AI startups will dominate the next decade while model labs build the infrastructure they run on"
+description: "Why product-first AI startups will win the next decade while model labs build the infrastructure."
 tldr: "Agent labs ship product first and build infrastructure later. They turn LLMs into goal-directed systems that deliver outcomes, not just outputs. This product-first approach is capturing the real value in the AI stack."
 date: 2025-10-28
 tags: [AI, STARTUPS, AGENTS, STRATEGY, PRODUCT]

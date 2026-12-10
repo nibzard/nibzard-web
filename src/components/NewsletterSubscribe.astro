@@ -18,19 +18,20 @@ const showButton = Astro.props.showButton ?? true;
 ---
 
 <div class="newsletter-card">
-  <h3>{title}</h3>
-  <p>{description}</p>
-  <div id="form-message" role="status" aria-live="polite" class="form-message" style="display:none;"></div>
-  <form class="newsletter-form" id="newsletter-form" name="newsletter-form">
-    <div class="newsletter-input-group">
-      <input type="email" name="email" aria-label="Email address" autocomplete="email" placeholder="Your email address" class="newsletter-input" required />
-      {showButton && <button type="submit" class="newsletter-button">{buttonText}</button>}
-    </div>
-    <label class="newsletter-privacy">
-      <input type="checkbox" checked required />
-      <span>I agree to receive emails and can unsubscribe at any time</span>
-    </label>
-  </form>
+  <div class="newsletter-copy">
+    <h3>{title}</h3>
+    <p>{description}</p>
+  </div>
+  <div class="newsletter-action">
+    <div id="form-message" role="status" aria-live="polite" class="form-message" style="display:none;"></div>
+    <form class="newsletter-form" id="newsletter-form" name="newsletter-form">
+      <div class="newsletter-input-group">
+        <input type="email" name="email" aria-label="Email address" autocomplete="email" placeholder="Your email address" class="newsletter-input" required />
+        {showButton && <button type="submit" class="newsletter-button">{buttonText}</button>}
+      </div>
+      <p class="newsletter-privacy">By subscribing, you agree to receive emails. Each email has an unsubscribe link.</p>
+    </form>
+  </div>
 </div>
 
 <script type="module">

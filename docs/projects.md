@@ -24,10 +24,10 @@ All settings except visibility are optional. New repositories use `defaults.visi
 | `visibility` | `visible` includes the project; `hidden` removes it from the directory, features, and homepage. |
 | `featured` | Adds a feature above the directory. The first feature also supplies the homepage specimen. |
 | `order` | Lower values appear first within the featured or regular group. Unordered entries follow recent push activity. |
-| `homepage` | Includes the project in the homepage's small-tools list, limited to three visible entries. |
+| `homepage` | Includes the project in the homepage's small-tools list, limited to three visible entries. The first featured project is left out of this list because the hero already shows it. |
 | `title`, `description`, `topics` | Override GitHub values. Remove a setting to follow GitHub again. |
 | `article` | Links the project to an existing local article. |
-| `attribution` | A short credit, such as “At Steel”. |
+| `attribution` | A short credit, such as “Built at Steel”. |
 | `example` | A documented command example, rendered as selectable text. |
 | `image` | Optional local `src`, descriptive `alt`, and numeric `width` and `height`. Features work without an image. |
 

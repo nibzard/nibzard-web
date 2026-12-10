@@ -5,6 +5,16 @@
     "visibility": "hidden"
   },
   "repos": {
+    "nibzard/ohya": {
+      "visibility": "visible",
+      "title": "ohya",
+      "description": "Search past coding sessions from your terminal or your next agent session.",
+      "featured": true,
+      "homepage": true,
+      "order": 1,
+      "attribution": "New · open source",
+      "example": "brew install nibzard/tap/ohya && ohya setup\n\nohya search migration"
+    },
     "nibzard/riftkit": {
       "visibility": "visible"
     },
@@ -120,8 +130,8 @@
       "description": "Turn a browser task into a recorded run and a reusable script.",
       "featured": true,
       "homepage": true,
-      "order": 1,
-      "attribution": "At Steel",
+      "order": 2,
+      "attribution": "Built at Steel",
       "example": "wire run --objective \"Go to example.com and return the heading text\"\n\nwire craft --run-id <run-id> --standalone --out replay.mjs"
     },
     "nibzard/skillctl": {
@@ -130,7 +140,7 @@
       "description": "Manage skills across coding agents. Install, sync, and inspect what each agent uses.",
       "featured": true,
       "homepage": true,
-      "order": 2
+      "order": 3
     },
     "steel-experiments/durable-researcher": {
       "visibility": "visible",
@@ -138,8 +148,8 @@
       "description": "Research the web, save progress, and resume interrupted work to produce sourced reports.",
       "featured": true,
       "homepage": true,
-      "order": 3,
-      "attribution": "At Steel"
+      "order": 4,
+      "attribution": "Built at Steel"
     },
     "steel-experiments/linkripper": {
       "visibility": "visible",
@@ -147,8 +157,8 @@
       "description": "Keep a personal web archive with page captures, Markdown, and screenshots.",
       "featured": true,
       "homepage": false,
-      "order": 4,
-      "attribution": "At Steel"
+      "order": 5,
+      "attribution": "Built at Steel"
     },
     "nibzard/openapi-agent-lab": {
       "visibility": "visible",
@@ -159,7 +169,7 @@
       "visibility": "visible",
       "title": "Pi Steel",
       "description": "Official Steel browser tools for the Pi coding agent.",
-      "attribution": "At Steel"
+      "attribution": "Built at Steel"
     }
   },
   "organizations": [

@@ -1,7 +1,7 @@
 ---
 import LogItem from '../components/LogItem.astro';
-import { featuredProjects, homepageProjects } from '../utils/projects';
-const featuredProject = featuredProjects[0];
+import { featuredProject, homepageProjects } from '../utils/projects';
+const [exampleFirst, ...exampleRest] = featuredProject?.example?.split('\n\n') ?? [];
 
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
@@ -114,7 +114,7 @@ const selectedEntries = [...new Set([logEntries[0]?.id, ...featuredIds, ...logEn
       {featuredProject && <figure class="project-specimen">
         <div class="specimen-heading"><strong>Inside {featuredProject.title}</strong><span>{featuredProject.attribution || 'Featured project'}</span></div>
         {featuredProject.image && <a href={featuredProject.article || featuredProject.url}><img src={featuredProject.image.src} width={featuredProject.image.width} height={featuredProject.image.height} alt={featuredProject.image.alt} fetchpriority="high" /></a>}
-        {featuredProject.example && <pre class="project-example"><code>{featuredProject.example}</code></pre>}
+        {exampleFirst && <pre class="project-example"><code>{exampleFirst}{exampleRest.length > 0 && <span class="example-rest">{'\n\n' + exampleRest.join('\n\n')}</span>}</code></pre>}
         <figcaption>{featuredProject.description}<a href={featuredProject.article || featuredProject.url}>{featuredProject.article ? 'Read the experiment' : 'View the source'} ↗</a></figcaption>
       </figure>}
     </section>
