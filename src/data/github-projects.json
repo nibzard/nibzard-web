@@ -8,7 +8,7 @@
       "description": "A Community-Driven Mapping of AI Development Tools",
       "topics": [],
       "language": "HTML",
-      "updatedAt": "2026-12-02T04:26:50Z",
+      "updatedAt": "2026-12-11T15:25:31Z",
       "pushedAt": "2026-07-24T12:59:23Z",
       "archived": false,
       "fork": false
@@ -379,6 +379,18 @@
       "fork": false
     },
     {
+      "fullName": "nibzard/anthropic-system-card-analysis",
+      "name": "anthropic-system-card-analysis",
+      "url": "https://github.com/nibzard/anthropic-system-card-analysis",
+      "description": "Critical analysis of Anthropic's Claude Fable 5 / Mythos 5 system card — methodology, architecture, temporal integrity",
+      "topics": [],
+      "language": "HTML",
+      "updatedAt": "2026-12-11T07:41:29Z",
+      "pushedAt": "2026-09-04T09:21:23Z",
+      "archived": false,
+      "fork": false
+    },
+    {
       "fullName": "nibzard/anytime",
       "name": "anytime",
       "url": "https://github.com/nibzard/anytime",
@@ -505,7 +517,7 @@
       "description": "A curated catalogue of awesome agentic AI patterns",
       "topics": [],
       "language": "HTML",
-      "updatedAt": "2026-12-09T21:26:49Z",
+      "updatedAt": "2026-12-11T20:29:37Z",
       "pushedAt": "2026-12-10T20:57:07Z",
       "archived": false,
       "fork": false
@@ -1009,7 +1021,7 @@
       "description": "self-hosted, distributed Durable Objects",
       "topics": [],
       "language": null,
-      "updatedAt": "2026-08-13T08:09:36Z",
+      "updatedAt": "2026-12-11T22:57:13Z",
       "pushedAt": "2026-08-12T22:54:29Z",
       "archived": false,
       "fork": true
@@ -1442,7 +1454,7 @@
       "topics": [],
       "language": "TypeScript",
       "updatedAt": "2026-11-27T09:31:44Z",
-      "pushedAt": "2026-12-10T14:32:22Z",
+      "pushedAt": "2026-12-11T19:08:48Z",
       "archived": false,
       "fork": false
     },
@@ -1934,7 +1946,7 @@
       "topics": [],
       "language": "Rust",
       "updatedAt": "2026-12-10T14:51:36Z",
-      "pushedAt": "2026-12-10T16:16:52Z",
+      "pushedAt": "2026-12-11T11:17:17Z",
       "archived": false,
       "fork": false
     },
@@ -1970,7 +1982,7 @@
       "topics": [],
       "language": "Python",
       "updatedAt": "2026-11-12T07:49:56Z",
-      "pushedAt": "2026-12-10T14:01:34Z",
+      "pushedAt": "2026-12-11T14:37:35Z",
       "archived": false,
       "fork": false
     },
@@ -2017,7 +2029,7 @@
       "description": "The design language that makes your AI harness better at design.",
       "topics": [],
       "language": "JavaScript",
-      "updatedAt": "2026-06-19T03:05:02Z",
+      "updatedAt": "2026-12-11T22:57:22Z",
       "pushedAt": "2026-06-19T03:04:30Z",
       "archived": false,
       "fork": true
@@ -2708,7 +2720,7 @@
       "topics": [],
       "language": "HTML",
       "updatedAt": "2026-11-12T16:27:45Z",
-      "pushedAt": "2026-12-10T14:25:37Z",
+      "pushedAt": "2026-12-10T23:10:40Z",
       "archived": false,
       "fork": false
     },
