@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-07T17:30:26.049Z",
+  "fetchedAt": "2026-12-14T23:21:57.643Z",
   "source": "pydantic/genai-prices data_slim.json v2 (MIT)",
-  "modelCount": 2157,
+  "modelCount": 2167,
   "providers": [
     [
       "anthropic",
@@ -2139,6 +2139,14 @@
       0
     ],
     [
+      "cloudflare:@cf/deepseek-ai/deepseek-v4.1-flash-1214",
+      0.3,
+      1.2,
+      0.006,
+      1048576,
+      0
+    ],
+    [
       "cloudflare:@cf/google/gemma-3-12b-it",
       0.345,
       0.556,
@@ -2824,6 +2832,14 @@
       0.6,
       0.01,
       null,
+      0
+    ],
+    [
+      "doubleword:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      0.15,
+      0.6,
+      0.01,
+      1048576,
       0
     ],
     [
@@ -4513,6 +4529,14 @@
       0.004,
       1048576,
       1
+    ],
+    [
+      "google:muse-ember-1.1",
+      0.07,
+      0.35,
+      0.002,
+      1048576,
+      0
     ],
     [
       "google:muse-spark-1.3",
@@ -6641,6 +6665,14 @@
       0.004,
       null,
       1
+    ],
+    [
+      "meta:muse-ember-1.1",
+      0.07,
+      0.35,
+      0.002,
+      1048576,
+      0
     ],
     [
       "meta:muse-spark-1.1",
@@ -8891,6 +8923,14 @@
       1
     ],
     [
+      "openai:gpt-6.3-astra",
+      8,
+      40,
+      0.4,
+      1050000,
+      1
+    ],
+    [
       "openai:gpt-audio",
       2.5,
       10,
@@ -10371,10 +10411,26 @@
       0
     ],
     [
+      "openrouter:deepseek/deepseek-v4.1-flash-1017",
+      0.045,
+      0.25,
+      0.0025,
+      1048576,
+      0
+    ],
+    [
       "openrouter:deepseek/deepseek-v4.1-flash-1017:batch",
       0.011,
       0.2,
       0.002,
+      1048576,
+      0
+    ],
+    [
+      "openrouter:deepseek/deepseek-v4.1-flash-1214",
+      0.15,
+      0.6,
+      0.003,
       1048576,
       0
     ],
@@ -11775,6 +11831,14 @@
       0.1,
       0.5,
       0.004,
+      1048576,
+      0
+    ],
+    [
+      "openrouter:meta/muse-ember-1.1",
+      0.07,
+      0.35,
+      0.002,
       1048576,
       0
     ],
@@ -13439,6 +13503,22 @@
       0.5,
       2.5,
       0.025,
+      1050000,
+      1
+    ],
+    [
+      "openrouter:openai/gpt-6.3-astra",
+      8,
+      40,
+      0.4,
+      1050000,
+      1
+    ],
+    [
+      "openrouter:openai/gpt-6.3-astra:batch",
+      4,
+      20,
+      0.2,
       1050000,
       1
     ],
@@ -18066,6 +18146,13 @@
         15
       ]
     ],
+    "openai:gpt-6.3-astra": [
+      [
+        272000,
+        16,
+        60
+      ]
+    ],
     "openrouter:anthropic/claude-haiku-5.5": [
       [
         100000,
@@ -18379,6 +18466,20 @@
         272000,
         1,
         3.75
+      ]
+    ],
+    "openrouter:openai/gpt-6.3-astra": [
+      [
+        272000,
+        16,
+        60
+      ]
+    ],
+    "openrouter:openai/gpt-6.3-astra:batch": [
+      [
+        272000,
+        8,
+        30
       ]
     ],
     "openrouter:qwen/qwen-plus": [
@@ -18790,6 +18891,10 @@
       0.08,
       0.3
     ],
+    "doubleword:deepseek-ai/DeepSeek-V4.1-Flash-1017": [
+      0.08,
+      0.3
+    ],
     "doubleword:google/gemma-4-31B-it": [
       0.06,
       0.18
@@ -19133,6 +19238,10 @@
     "openai:gpt-6.2-sol": [
       1,
       5
+    ],
+    "openai:gpt-6.3-astra": [
+      4,
+      20
     ],
     "openai:gpt-image-1": [
       2.5,
