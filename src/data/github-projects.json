@@ -517,7 +517,7 @@
       "description": "A curated catalogue of awesome agentic AI patterns",
       "topics": [],
       "language": "HTML",
-      "updatedAt": "2026-12-13T19:03:22Z",
+      "updatedAt": "2026-12-14T15:19:12Z",
       "pushedAt": "2026-12-12T13:15:10Z",
       "archived": false,
       "fork": false
@@ -1454,7 +1454,7 @@
       "topics": [],
       "language": "TypeScript",
       "updatedAt": "2026-11-27T09:31:44Z",
-      "pushedAt": "2026-12-11T19:08:48Z",
+      "pushedAt": "2026-12-14T16:50:29Z",
       "archived": false,
       "fork": false
     },
@@ -1982,7 +1982,7 @@
       "topics": [],
       "language": "Python",
       "updatedAt": "2026-11-12T07:49:56Z",
-      "pushedAt": "2026-12-13T12:55:59Z",
+      "pushedAt": "2026-12-14T13:33:41Z",
       "archived": false,
       "fork": false
     },
@@ -2720,7 +2720,7 @@
       "topics": [],
       "language": "HTML",
       "updatedAt": "2026-11-12T16:27:45Z",
-      "pushedAt": "2026-12-12T22:30:43Z",
+      "pushedAt": "2026-12-14T23:22:47Z",
       "archived": false,
       "fork": false
     },
@@ -2816,7 +2816,7 @@
       "topics": [],
       "language": "Go",
       "updatedAt": "2026-11-28T20:57:39Z",
-      "pushedAt": "2026-12-09T23:54:25Z",
+      "pushedAt": "2026-12-15T01:43:14Z",
       "archived": false,
       "fork": false
     },
@@ -3894,11 +3894,11 @@
       "fullName": "nibzard/walnut",
       "name": "walnut",
       "url": "https://github.com/nibzard/walnut",
-      "description": "A knowledge-work agent that lives in one SQLite file",
+      "description": "A durable agent that turns repeated work into code",
       "topics": [],
       "language": "Rust",
-      "updatedAt": "2026-12-13T10:58:32Z",
-      "pushedAt": "2026-12-13T21:07:03Z",
+      "updatedAt": "2026-12-15T01:21:13Z",
+      "pushedAt": "2026-12-14T21:34:40Z",
       "archived": false,
       "fork": false
     },
