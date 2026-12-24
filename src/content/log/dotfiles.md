@@ -168,3 +168,8 @@ The question becomes: are we writing Markdown files that happen to contain instr
 AI agent instruction files need the opposite. They should be predictable, stable, and left alone by default.
 
 Give them a distinct filename or use a dotfile. Keep the content readable and Markdown-like for editors, but let the filename communicate their true purpose.
+
+## Related on this site
+
+- [Mastering Claude Code](/claude-code): where `CLAUDE.md` files fit into the setup.
+- [Serving humans and AI through content negotiation](/architecture): why this site serves clean markdown to agents and HTML to browsers, with [a copy-paste recipe](/agent-md).

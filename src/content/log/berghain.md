@@ -2045,6 +2045,8 @@ The Berghain Challenge was just the beginning. The challenge now is learning to 
 
 Want to see the technical solution? Check out the complete implementation at [github.com/nibzard/berghain-challenge-bot](https://github.com/nibzard/berghain-challenge-bot).
 
+Want to see what came next? Read [When a transformer learns to orchestrate AI](/transformer-orchestration), the second part of this story.
+
 Want to see the growth mechanics? Start with cryptic puzzles that technical communities can't resist.
 
 Time to find your own intersection of viral growth and AI-powered problem-solving.

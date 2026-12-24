@@ -29,3 +29,8 @@ Knowing everything about the world does not necessarily tell you what kind of wo
 Perhaps imagination is not a uniquely human ability, but a mode of intelligence concerned with defining success rather than achieving it.
 
 When intelligence is abundant, the interesting question is not what is possible, but what is worth making possible.
+
+## Related on this site
+
+- [The 20-year technology adoption cycle and AI's acceleration](/20yr-tech-cycle): why AI breaks the usual adoption pattern.
+- [The bubble and the long game](/bubble-long-game): what the printing press teaches about playing for decades.

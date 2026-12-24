@@ -100,6 +100,8 @@ BASH
 chmod +x ~/bin/claude-zhipu
 ```
 
+This wrapper only injects credentials. For a wrapper that also owns state, validation, and recovery, read [Bash owns the loop](/wrappers).
+
 ---
 
 ## Usage
@@ -201,3 +203,7 @@ For better security, consider using [`pass`](https://www.passwordstore.org/) to 
 - [Official Zhipu Claude Development Guide](https://docs.z.ai/scenario-example/develop-tools/claude) - Complete documentation for developing with Claude-compatible APIs
 - [GLM-4.7 Model Announcement](https://z.ai/blog/glm-4.7) - Technical details about the model used in this December 2025 setup
 - [Get GLM Coding Plan](https://z.ai/subscribe?ic=61HSE9HVY6) — *Affiliate link; check the current offer at checkout.*
+- [Mastering Claude Code](/claude-code) - Setup, context, and workflow tips from Boris Cherny's talk
+- [Claude Code with multiple accounts on one machine](/claude-dual-provider) - Shell wrappers for two entry points, without swapping config
+- [AI coding agent pricing](/agent-pricing) - Where the credits go, and fair pricing models
+- [Run Qwen4-35B locally](/qwen4-pi) - A local Qwen4 agent on a 48 GB Mac

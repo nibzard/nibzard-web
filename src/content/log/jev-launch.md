@@ -102,3 +102,7 @@ Don't copy the headcount. A small group of credible people with real access beat
 <blockquote class="featured-quote primary">
 Easy to understand → easy to try → easy to prove → easy to integrate → easy to share.
 </blockquote>
+
+## Related on this site
+
+- [The anti-playbook: why AI dev tools need different growth](/anti-playbook-ai-dev-tools-growth-strategy): why the usual SaaS growth tactics fail here.

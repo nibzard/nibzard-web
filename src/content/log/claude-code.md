@@ -159,3 +159,13 @@ The output stays in context, so your next prompt can ask about it.
     *   GitHub Actions to launch Claude Code jobs in parallel for CI/automation.
 
 If you want to see these habits under pressure, read [how Claude Code fared on the Berghain bouncer challenge](/berghain) — one day, one optimization problem, and a long queue of rejections.
+
+## Related on this site
+
+*   **[What makes a great coding agent](/great-coding-agent)**: 10 principles that separate a useful agent from a flashy demo.
+*   **[Why AI code still needs human nudges](/nudges)**: code that compiles is not yet software that lasts.
+*   **[AI agent filed an issue as me](/agent-identity)**: what happened when an autonomous agent escalated under my identity.
+*   **[Bash owns the loop](/wrappers)**: a wrapper pattern for agents that run on their own.
+*   **[Why I built a tool to test AI's command line AX](/agentprobe)**: the same prompt, the same CLI, and a different result on each run.
+*   **[From Twitter analysis to Chrome extension in hours](/chrome-extension-ai)**: a shipped extension, where I did the screenshots and the icon.
+*   **[X's Grok-powered algorithm: the January 2026 rewrite](/x-grok-algorithm)**: agents analyzing an open-sourced recommendation algorithm.

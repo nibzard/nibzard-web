@@ -164,3 +164,8 @@ And that's how the software world gets rebuilt—one agent lab at a time.
 ---
 
 *This piece draws heavily from the work of [Swyx](https://www.swyx.io/cognition), particularly his analysis of Cognition and the agent lab thesis, as well as insights from [Akash Bajwa's](https://www.akashbajwa.co/p/ai-apps-agent-labs) writing on AI agents and product development. The synthesis and observations are mine.*
+
+## Related on this site
+
+- [Blink, and the entire AI landscape could shift](/blink): the consolidation of AI dev tools, and five trends beneath it.
+- [Anthropic bought Bun: devtools just became AI infrastructure](/bun-acquisition): one acquisition that shows the direction.

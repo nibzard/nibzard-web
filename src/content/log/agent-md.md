@@ -287,3 +287,7 @@ Agents stop chewing through your CSS classes to find the part they came for. You
 Whether agents actually respect any of this is a different question. The ones that do, you've helped. The ones that don't, you haven't made it worse.
 
 Full source on this site: [src/middleware.ts](https://github.com/nibzard/nibzard-web/blob/main/src/middleware.ts), [llms.txt.ts](https://github.com/nibzard/nibzard-web/blob/main/src/pages/llms.txt.ts), [llms-full.txt.ts](https://github.com/nibzard/nibzard-web/blob/main/src/pages/llms-full.txt.ts). Copy what's useful.
+
+## Related on this site
+
+- [Serving humans and AI through content negotiation](/architecture): the story of why I built this on my own site.

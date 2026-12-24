@@ -148,3 +148,7 @@ If you're building a platform with a big vision, write down the answers to these
 The third one is the hardest. Saying no to a request that fits the vision feels wrong, but every "not yet" buys focus for the thing that has to work exceptionally well first.
 
 If you answer those four honestly, the big vision gets much easier to execute, because you have a sequence to follow and not only a destination to hope for.
+
+## Related on this site
+
+- [The 20-year playbook: how to build an AI startup that lasts](/startup-moat): the long game behind a good first problem.

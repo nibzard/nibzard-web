@@ -682,3 +682,13 @@ If you want a next step:
 * write down what broke
 
 That's how you move from demos to production.
+
+---
+
+## Related on this site
+
+* [The orchestrated mind](/orchestrated-mind): a vision of a thousand agents on one codebase that share one memory.
+* [When a transformer learns to orchestrate AI](/transformer-orchestration): a strategy controller that coordinates several algorithms and learns when to use each.
+* [The real bottleneck in AI development: humans](/ai-bottleneck): why the future belongs to orchestration, not faster typing.
+* [When AI does research](/ai-research): a research project from idea to arXiv in 2 days of full-time work.
+* [Outcome liability](/outcome-liability): why responsibility for code follows the operator, not the author.

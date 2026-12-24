@@ -40,7 +40,7 @@ Each wave fixes a bottleneck and uncovers the next one.
 
 The first six happened. The last three are my guess.
 
-The waves stack. A [Ralph loop](https://ghuntley.com/ralph/) is the innermost thing: one agent, one task, run until done. I wrote about [the loop](/theloop) in 2025 and built [Looper](/looper-article) around the same idea while Geoffrey Huntley was pushing Ralph. The pattern later [landed as an official Claude Code plugin](/christmas-moment). A harness puts walls and sensors around that loop; I've written about [what a good one needs](/great-coding-agent) and [how long runs fail without one](/harness). A factory runs many harnessed loops at once. Each layer sits on the one before.
+The waves stack. A [Ralph loop](https://ghuntley.com/ralph/) is the innermost thing: one agent, one task, run until done. I wrote about [the loop](/theloop) in 2025 and built [Looper](/looper-article) around the same idea while Geoffrey Huntley was pushing Ralph. The pattern later landed as an official Claude Code plugin. A harness puts walls and sensors around that loop; I've written about [what a good one needs](/great-coding-agent) and [how long runs fail without one](/harness). A factory runs many harnessed loops at once. Each layer sits on the one before.
 
 ## Two factories, two bets
 
@@ -74,15 +74,15 @@ For autonomous coding agents, commits rise 240%. Projects rise 80%. Actual relea
 
 Commits ×3.4, releases ×1.3, usage flat. The authors call it a weak-link problem: the human steps in the chain hold the gains back. (Two of the authors consult for Microsoft.) I called it [the real bottleneck](/ai-bottleneck) in 2025, with less data.
 
-Stack Overflow's [Coding agents are giving everyone decision fatigue](https://stackoverflow.blog/2026/05/21/coding-agents-are-giving-everyone-decision-fatigue/) describes where the pressure goes: to reviewers, security, ops, and whoever has to make the call. That is [the work after the code](/after-code). A factory in an [immature org](/dark-factory) moves the pile to the next desk.
+Stack Overflow's [Coding agents are giving everyone decision fatigue](https://stackoverflow.blog/2026/05/21/coding-agents-are-giving-everyone-decision-fatigue/) describes where the pressure goes: to reviewers, security, ops, and whoever has to make the call. That is the work after the code. A factory in an [immature org](/dark-factory) moves the pile to the next desk.
 
 ## What comes next
 
 Three waves, in decreasing order of confidence.
 
-**Verification engineering (now–2027).** In August 2025 I wrote that pipelines would become ["assurance factories"](/outcome-liability): spec, generate, verify, deploy, with a gate at each step. Addy Osmani [put it plainly in October](https://addyo.substack.com/p/agentic-verification): "the major bottleneck is not code-writing but the ability to verify." The work is systems that produce evidence: end-to-end tests, property-based and differential tests, strong types, executable specs, architecture rules as linters, independent QA agents. In map terms, teams move from level 3 to level 4. Humans read evidence instead of diffs. And [engineers own the outer loop](https://addyosmani.com/blog/own-the-outer-loop/): your name is still on what ships. For a single agent, the same idea is [checks instead of memory](/agent-checks).
+**Verification engineering (now–2027).** In August 2025 I wrote that pipelines would become ["assurance factories"](/outcome-liability): spec, generate, verify, deploy, with a gate at each step. Addy Osmani [put it plainly in October](https://addyo.substack.com/p/agentic-verification): "the major bottleneck is not code-writing but the ability to verify." The work is systems that produce evidence: end-to-end tests, property-based and differential tests, strong types, executable specs, architecture rules as linters, independent QA agents. In map terms, teams move from level 3 to level 4. Humans read evidence instead of diffs. And [engineers own the outer loop](https://addyosmani.com/blog/own-the-outer-loop/): your name is still on what ships. For a single agent, the same idea is checks instead of memory.
 
-**Adaptive engineering systems (2027–2028, forecast).** The factory improves itself. A failed task becomes a new eval, a lint rule, a skill, better context. The engineering system changes like code: tested, reviewed, rolled back. Pieces exist, like [trace replay as memory](/self-healing-agents) and the [patterns in the handbook](/agentic-handbook). Nobody runs the whole loop yet.
+**Adaptive engineering systems (2027–2028, forecast).** The factory improves itself. A failed task becomes a new eval, a lint rule, a skill, better context. The engineering system changes like code: tested, reviewed, rolled back. Pieces exist, like trace replay as memory and the [patterns in the handbook](/agentic-handbook). Nobody runs the whole loop yet.
 
 **Outcome engineering (2028+, speculative).** Analytics, feedback, experiments, implementation, deploy and measurement in one loop. The system asks whether the thing was worth building.
 

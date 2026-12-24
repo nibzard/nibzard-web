@@ -195,7 +195,7 @@ For multi-agent systems, high-performance inspectable storage is non-negotiable.
 
 ## Technical Deep Dives
 
-I did some explorations just for fun, like [the Berghain Challenge](https://www.nibzard.com/berghain/).
+I did some explorations just for fun, like [the Berghain Challenge](/berghain).
 
 A multi-part algorithm journey that became a case study in AI-human collaboration:
 
@@ -209,7 +209,7 @@ We've built a nice niche model that beats the top algorithm on resource usage an
 
 ## Research at AI Speed
 
-["When AI Does Research"](https://www.nibzard.com/ai-research/) documented end-to-end AI-augmented research producing an arXiv paper in 2 days of FTE. LaTeX, conversions, translations: all abstracted. What remained was thinking.
+["When AI Does Research"](/ai-research) documented end-to-end AI-augmented research producing an arXiv paper in 2 days of FTE. LaTeX, conversions, translations: all abstracted. What remained was thinking.
 
 ## Projects That Shaped My Thinking
 

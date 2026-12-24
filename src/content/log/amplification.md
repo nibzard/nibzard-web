@@ -113,3 +113,8 @@ The rest will find themselves optimizing for constraints that no longer exist wh
 ---
 
 *Every breakthrough amplifies what comes next. The wise prepare for the bottleneck they can't yet see.*
+
+## Related on this site
+
+- [The bubble and the long game](/bubble-long-game): a longer look at the printing press and the slow spread of a technology.
+- [The real bottleneck in AI development: humans](/ai-bottleneck): why the future belongs to agent orchestration, not faster typing.

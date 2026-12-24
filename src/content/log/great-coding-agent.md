@@ -42,7 +42,7 @@ Hooks at key stages matter: before and after tool calls, during planning, in sum
 
 But here's the key: **avoid forcing features on everyone.** Subagents, plan mode, multi-file editing: these should be installable extensions, not mandatory complexity.
 
-As I argued in [scaffolding is a tax](/scaffolding-tax), every layer of abstraction between your agent and the model becomes a liability when new models drop. Opinionated workflows age like wine. Agent frameworks age like milk.
+As I argued in *scaffolding is a tax*, every layer of abstraction between your agent and the model becomes a liability when new models drop. Opinionated workflows age like wine. Agent frameworks age like milk.
 
 ## 3) Radical transparency beats "trust me" guardrails
 
@@ -66,7 +66,7 @@ Better approaches assume **real sandboxing**: containers, VMs, bwrap, landlock. 
 
 Route tool execution through a **policy layer**: allow/deny rules, audit logging, provenance tracking. But here's the distinction that matters: this is about *unrecoverable* harm prevention, not day-to-day permission gates.
 
-For recoverable mistakes, use **review gates** instead. This is what I wrote about in [YOLO is the only honest agent mode](/yolo-agents): let the agent act, but require review before changes become permanent. PRs instead of direct commits. Rollbacks instead of prevention.
+For recoverable mistakes, use **review gates** instead. This is what I wrote about in *YOLO is the only honest agent mode*: let the agent act, but require review before changes become permanent. PRs instead of direct commits. Rollbacks instead of prevention.
 
 The design principle: **the agent should be incapable of causing unrecoverable harm, but free to make recoverable mistakes.**
 
@@ -82,7 +82,7 @@ Coding work isn't linear. You try approach A, realize it won't work, roll back, 
 
 This is more useful than subagents for most workflows. Subagents are great for parallel execution, but session forking handles the more common case: serial exploration with backtracking.
 
-I touched on this in [self-healing agents](/self-healing-agents): the value of traces as a durable substrate. Your session history isn't just a log; it's the foundation for rollback and replay.
+I touched on this in self-healing agents: the value of traces as a durable substrate. Your session history isn't just a log; it's the foundation for rollback and replay.
 
 ## 6) Planning should exist, but as a workflow you can shape
 

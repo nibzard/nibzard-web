@@ -145,3 +145,7 @@ Three companies pay to stand above our name on Google. I see it in other countri
 More of our users now ask an agent first. The agent never sees that results page.
 
 I would rather spend our money on the page the agent reads.
+
+## Related on this site
+
+- [40% of signups this week came from AI recommendations](/ai-discovery): an earlier look at the same shift, from what users told us in onboarding.

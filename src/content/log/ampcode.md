@@ -380,3 +380,8 @@ Give agents `psql` access and ask them to generate seed data for development dat
 </div>
 
 These practical patterns emerge from hundreds of hours of real agent usage. They prioritize agent effectiveness over theoretical purity.
+
+## Related on this site
+
+- [What makes a great coding agent](/great-coding-agent): 10 principles that separate a useful agent from a flashy demo.
+- [Why senior engineers overlook small AI wins](/vacuum): why the most experienced developers are the most skeptical about AI coding tools.

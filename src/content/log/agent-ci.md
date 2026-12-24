@@ -26,3 +26,8 @@ Then I let it run. For two to three days. Codex 5.3 Spark (the super fast OpenAI
 Finally, the third loop: Steel Web Loop. This one is a verification harness disguised as chaos. Each run, the agent picks a random useful web action—read headlines, scrape a page, navigate Wikipedia, whatever—and executes it end to end using the CLI it just built. After each run, it updates a lessons file: task chosen, commands used, what succeeded, what failed, what was learned. Fifty runs per loop. Some succeed, some eat glass, all leave a paper trail.
 
 And that's the point. Iteration beats perfection. Every time. Agent reliability isn't a philosophical stance; it's loops, logs, schemas, and your tooling getting bullied into competence. Your opinion about AI won't matter. Your competitor's cycle time will. See the [tweet](https://x.com/nibzard/status/2023807296095076773).
+
+## Related on this site
+
+- [Why I built a tool to test AI's command line AX](/agentprobe): the same prompt and the same CLI, with a different result on each of five runs.
+- [From Bash script to AI-native Go CLI in one session](/bash-script-to-ai-native-go-cli): a script that became a tool "agents and humans can trust".

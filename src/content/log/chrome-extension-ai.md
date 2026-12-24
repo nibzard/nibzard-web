@@ -32,6 +32,8 @@ The problem: most people follow randomly, missing algorithmic leverage.
 
 The solution: build a tool that helps you analyze following vs. followers.
 
+X rewrote the algorithm in January 2026. I had agents analyze the new code: [X's Grok-powered algorithm: the January 2026 rewrite](/x-grok-algorithm).
+
 ## The Chrome Web Store transformation
 
 Claude built the extension and guided the entire submission process. Privacy policies, manifest requirements, store optimization, compliance documentation. Everything I would have spent weeks learning.

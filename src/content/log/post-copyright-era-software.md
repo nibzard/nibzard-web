@@ -119,3 +119,7 @@ So yes: more rewrites, more ports, more compatible reimplementations, and more c
 The people who win in that world will be the ones who build trust, govern well, verify aggressively, and give users something more valuable than exclusive access to source text.
 
 They will give them confidence.
+
+## Related on this site
+
+- [Outcome liability: why agent authorship misses the point](/outcome-liability): the same argument for code, where the operator counts more than the author.

@@ -42,3 +42,7 @@ Same Edward Tufte design, with ET Book typography, sidenotes, and a print-first 
 Technical documentation should show you what's real, not what marketing claims.
 
 **GitHub:** https://github.com/nibzard/twitter-algorithm-tufte
+
+## Related on this site
+
+- [From Twitter analysis to Chrome extension in hours](/chrome-extension-ai): what came out of the first analysis of the algorithm.
