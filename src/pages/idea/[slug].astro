@@ -5,6 +5,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import NotFoundContent from '../../components/NotFoundContent.astro';
 import IdeaRenderer from '../../components/IdeaRenderer.astro';
 import FadeIn from '../../components/animations/FadeIn.jsx';
+import { pageTitle } from '../../utils/pageTitle';
 
 const { slug } = Astro.params;
 
@@ -26,7 +27,7 @@ if (!entry) {
 
 {entry ? (
   <BaseLayout
-    title={`${entry.data.title} - Idea - nibzard`}
+    title={pageTitle(entry.data.title)}
     description={entry.data.subtitle || 'A project idea from Nikola Balić'}
   >
     <FadeIn client:visible>

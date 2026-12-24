@@ -3,6 +3,7 @@ export const prerender = true;
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import LogItem from '../../components/LogItem.astro';
+import { pageTitle } from '../../utils/pageTitle';
 
 export async function getStaticPaths() {
   const logEntries = await getCollection('log', ({ data, id }) => data.draft !== true && id !== 'claude' && data.title);
@@ -37,11 +38,16 @@ const allLogEntries = await getCollection('log', ({ data, id }) => {
 
 // Sort entries by date (newest first)
 const logEntries = allLogEntries.sort((a, b) => new Date(b.data.date).valueOf() - new Date(a.data.date).valueOf());
+
+// The description names the newest articles. A search engine cuts a description at about 160 characters,
+// so a long list falls back to the count alone.
+const titles = logEntries.map((entry) => entry.data.title).filter(Boolean);
+const countText = `${titles.length} ${titles.length === 1 ? 'article' : 'articles'} by Nikola Balić on ${tagName}`;
+const newestText = titles.length > 2 ? `${titles[0]}, and ${titles.length - 1} more` : titles.join(' and ');
+const description = newestText && `${countText}: ${newestText}`.length <= 155 ? `${countText}: ${newestText}.` : `${countText}.`;
 ---
 
-
-
-<BaseLayout title={`Tag: ${tagName} - nibzard`} description={`Log entries tagged with "${tagName}".`}>
+<BaseLayout title={pageTitle(`Articles on ${tagName}`)} description={description}>
   {/* The <style> tag has been removed */}
 
     <section class="log-header">

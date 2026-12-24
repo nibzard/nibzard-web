@@ -4,7 +4,7 @@ import ConsultingCTA from '../components/ConsultingCTA.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { projects, featuredProjects } from '../utils/projects';
 ---
-<BaseLayout title="Projects — nibzard" description="Tools, experiments, and open source projects by Nikola Balić." fullWidth={true}>
+<BaseLayout title="Projects: open source tools and experiments - nibzard" description="Open source tools and experiments by Nikola Balić, many for AI agents: small tools for specific problems, built and shared." fullWidth={true}>
   <header class="page-header"><h1>Projects</h1><p>Small tools for specific problems. Built, tested, and shared.</p></header>
   {featuredProjects.map(project => <section class:list={['featured-project', { 'without-image': !project.image && !project.example }]} aria-label={`Featured project: ${project.title}`}>
     <div>{project.attribution && <p class="project-attribution">{project.attribution}</p>}<h2>{project.title}</h2><p>{project.description}</p><div class="hero-links">

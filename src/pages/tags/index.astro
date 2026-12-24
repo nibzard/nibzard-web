@@ -16,7 +16,7 @@ const uniqueTags = [...new Set(allTags)];
 const sortedTags = sortTags(uniqueTags);
 ---
 
-<BaseLayout title="Tags - nibzard" description="Browse content by tags.">
+<BaseLayout title="Topics: AI agents, tools, and startups - nibzard" description="All topics on nibzard.com. Browse the articles by tag, from AI agents and architecture to growth and startups.">
 
     <section class="tags-header">
       <h1>Topics</h1>
@@ -32,7 +32,7 @@ const sortedTags = sortTags(uniqueTags);
           return (
 
               <li class="tag-item">
-                <a class="tag" href={`/tags/${tag.toLowerCase()}`}>{formattedTag}</a>
+                <a class="tag" href={`/tags/${encodeURIComponent(tag.toLowerCase())}`}>{formattedTag}</a>
               </li>
 
           );

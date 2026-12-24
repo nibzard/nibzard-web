@@ -12,7 +12,7 @@ const logEntries = await getCollection('log', ({ data, id }) => {
 // Sort entries by date (newest first)
 logEntries.sort((a, b) => new Date(b.data.date).valueOf() - new Date(a.data.date).valueOf());
 ---
-<BaseLayout title="Writing - nibzard" description="A collection of thoughts, updates, and project logs.">
+<BaseLayout title="Writing: AI agents, dev tools, and growth - nibzard" description="Articles by Nikola Balić on AI agents, developer tools, and growth: experiments, cheatsheets, and lessons from building them.">
 
     <section class="log-header">
       <h1>Writing</h1>
