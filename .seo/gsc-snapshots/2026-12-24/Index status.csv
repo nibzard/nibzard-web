@@ -1,0 +1,211 @@
+URL,Verdict,Coverage state,Google canonical,Last crawl,Page fetch state,Crawled as
+https://nibzard.com/,NEUTRAL,Page with redirect,https://www.nibzard.com/,2026-12-19T17:10:04Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/,PASS,Submitted and indexed,https://www.nibzard.com/,2026-12-19T17:10:04Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/2025-year-in-review,PASS,Submitted and indexed,https://www.nibzard.com/2025-year-in-review,2026-11-02T13:51:28Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/2025-year-in-review/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/20yr-tech-cycle,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/20yr-tech-cycle/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/about,NEUTRAL,Alternate page with proper canonical tag,https://www.nibzard.com/about,2026-12-12T17:18:02Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/about/,PASS,Submitted and indexed,https://www.nibzard.com/about/,2026-12-21T05:57:38Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agent-ci,PASS,Submitted and indexed,https://www.nibzard.com/agent-ci,2026-12-21T10:57:31Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agent-ci/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/agent-experience,PASS,Submitted and indexed,https://www.nibzard.com/agent-experience,2026-12-12T20:33:30Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agent-experience/,NEUTRAL,Alternate page with proper canonical tag,https://www.nibzard.com/agent-experience,2026-05-17T22:01:09Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agent-identity,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/agent-identity,2026-07-16T23:15:16Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agent-identity/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/agent-labs,PASS,Submitted and indexed,https://www.nibzard.com/agent-labs,2026-12-19T07:10:03Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agent-labs/,NEUTRAL,"Duplicate, Google chose different canonical than user",https://www.nibzard.com/agent-labs,2026-12-19T15:13:31Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agent-md,PASS,Submitted and indexed,https://www.nibzard.com/agent-md,2026-10-01T06:09:45Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agent-md/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/agent-native,PASS,Submitted and indexed,https://www.nibzard.com/agent-native,2026-10-25T07:38:28Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agent-native/,NEUTRAL,"Duplicate, Google chose different canonical than user",https://www.nibzard.com/agent-native,2026-11-13T05:47:02Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agent-pricing,PASS,Submitted and indexed,https://www.nibzard.com/agent-pricing,2026-10-21T05:34:55Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agent-pricing/,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/agent-pricing/,2025-06-26T00:56:31Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agent-shaped,PASS,Submitted and indexed,https://www.nibzard.com/agent-shaped,2026-12-24T15:44:00Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agent-shaped/,NEUTRAL,"Duplicate, Google chose different canonical than user",https://www.nibzard.com/agent-shaped,2026-12-08T04:18:40Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agent-stack,PASS,Submitted and indexed,https://www.nibzard.com/agent-stack,2026-12-23T17:30:16Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agent-stack/,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/agent-stack/,2026-01-10T16:49:37Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agent-stress-test,PASS,Submitted and indexed,https://www.nibzard.com/agent-stress-test,2026-12-21T20:20:47Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agent-stress-test/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/agent-undo,PASS,Submitted and indexed,https://www.nibzard.com/agent-undo,2026-12-16T14:47:40Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agent-undo/,NEUTRAL,Alternate page with proper canonical tag,https://www.nibzard.com/agent-undo,2026-10-14T19:52:59Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agent-web,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/agent-web/,PASS,Submitted and indexed,https://www.nibzard.com/agent-web/,2026-12-07T06:56:30Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agentic-handbook,PASS,Submitted and indexed,https://www.nibzard.com/agentic-handbook,2026-12-21T09:05:40Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agentic-handbook,PASS,Submitted and indexed,https://www.nibzard.com/agentic-handbook,2026-12-21T09:05:40Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agentic-handbook/,NEUTRAL,"Duplicate, Google chose different canonical than user",https://www.nibzard.com/agentic-handbook,2026-12-24T13:14:03Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agentic-handbook/,NEUTRAL,"Duplicate, Google chose different canonical than user",https://www.nibzard.com/agentic-handbook,2026-12-24T13:14:03Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/agentprobe,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/agentprobe/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/ai-ate-its-tail,PASS,Submitted and indexed,https://www.nibzard.com/ai-ate-its-tail,2026-12-07T20:48:42Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/ai-ate-its-tail/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/ai-bottleneck,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/ai-bottleneck/,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/ai-bottleneck/,2026-10-28T17:38:26Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/ai-coding-agents,NEUTRAL,"Duplicate, Google chose different canonical than user",https://www.nibzard.com/ai-coding-agents/,2026-11-12T14:18:01Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/ai-coding-agents,NEUTRAL,"Duplicate, Google chose different canonical than user",https://www.nibzard.com/ai-coding-agents/,2026-11-12T14:18:01Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/ai-coding-agents/,PASS,Submitted and indexed,https://www.nibzard.com/ai-coding-agents/,2026-11-26T14:19:24Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/ai-coding-agents/,PASS,Submitted and indexed,https://www.nibzard.com/ai-coding-agents/,2026-11-26T14:19:24Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/ai-design-principles,PASS,Submitted and indexed,https://www.nibzard.com/ai-design-principles,2026-11-07T07:44:48Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/ai-design-principles/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/ai-discovery,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/ai-discovery/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/ai-native,PASS,Submitted and indexed,https://www.nibzard.com/ai-native,2026-12-22T17:45:12Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/ai-native-dev-teams,PASS,Submitted and indexed,https://www.nibzard.com/ai-native-dev-teams,2026-10-30T20:51:28Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/ai-native-dev-teams/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/ai-native/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/ai-research,NEUTRAL,Alternate page with proper canonical tag,https://www.nibzard.com/ai-research/,2026-10-20T16:01:40Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/ai-research/,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/ai-research/,2026-09-27T06:25:40Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/ampcode,PASS,Submitted and indexed,https://www.nibzard.com/ampcode,2026-12-17T07:50:35Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/ampcode/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/amplification,PASS,Submitted and indexed,https://www.nibzard.com/amplification,2026-11-05T10:00:15Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/amplification/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/anti-playbook-ai-dev-tools-growth-strategy,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/anti-playbook-ai-dev-tools-growth-strategy,2026-11-16T15:24:45Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/anti-playbook-ai-dev-tools-growth-strategy/,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/anti-playbook-ai-dev-tools-growth-strategy/,2025-11-09T20:31:21Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/api-first,PASS,Submitted and indexed,https://www.nibzard.com/api-first,2026-12-08T16:39:25Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/api-first/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/architecture,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/architecture,2026-07-22T09:17:32Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/architecture/,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/architecture/,2026-06-15T15:26:49Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/autopsy,PASS,Submitted and indexed,https://www.nibzard.com/autopsy,2026-10-14T15:30:54Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/autopsy/,NEUTRAL,Alternate page with proper canonical tag,https://www.nibzard.com/autopsy,2026-08-15T14:54:52Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/bash-script-to-ai-native-go-cli,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/bash-script-to-ai-native-go-cli/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/berghain,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/berghain,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/berghain/,PASS,Submitted and indexed,https://www.nibzard.com/berghain/,2026-12-15T21:24:51Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/berghain/,PASS,Submitted and indexed,https://www.nibzard.com/berghain/,2026-12-15T21:24:51Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/beside-you,PASS,Submitted and indexed,https://www.nibzard.com/beside-you,2026-12-23T22:30:25Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/beside-you/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/blink,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/blink/,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/blink/,2026-02-24T18:55:17Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/brand-bids,PASS,Submitted and indexed,https://www.nibzard.com/brand-bids,2026-12-18T22:20:53Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/brand-bids/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/bubble-long-game,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/bubble-long-game,2026-10-28T22:36:35Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/bubble-long-game/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/bun-acquisition,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/bun-acquisition/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/campfire-oracle-cloud,PASS,Submitted and indexed,https://www.nibzard.com/campfire-oracle-cloud,2026-12-05T04:33:28Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/campfire-oracle-cloud/,NEUTRAL,"Duplicate, Google chose different canonical than user",https://www.nibzard.com/campfire-oracle-cloud,2026-10-30T04:06:33Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/cashout,PASS,Submitted and indexed,https://www.nibzard.com/cashout,2026-11-06T06:54:11Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/cashout/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/chrome-extension-ai,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/chrome-extension-ai/,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/chrome-extension-ai/,2026-10-01T04:02:15Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/claude-code,PASS,Submitted and indexed,https://www.nibzard.com/claude-code,2026-12-19T09:40:02Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/claude-code,PASS,Submitted and indexed,https://www.nibzard.com/claude-code,2026-12-19T09:40:02Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/claude-code/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/claude-code/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/claude-dual-provider,PASS,Submitted and indexed,https://www.nibzard.com/claude-dual-provider,2026-12-21T14:05:00Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/claude-dual-provider/,NEUTRAL,"Duplicate, Google chose different canonical than user",https://www.nibzard.com/claude-dual-provider,2026-12-17T05:20:35Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/claude-glm,PASS,Submitted and indexed,https://www.nibzard.com/claude-glm,2026-12-13T02:14:59Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/claude-glm/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/claude-zhipu,NEUTRAL,"Duplicate, Google chose different canonical than user",https://www.nibzard.com/claude-zhipu/,2026-12-24T15:06:45Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/claude-zhipu,NEUTRAL,"Duplicate, Google chose different canonical than user",https://www.nibzard.com/claude-zhipu/,2026-12-24T15:06:45Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/claude-zhipu/,PASS,Submitted and indexed,https://www.nibzard.com/claude-zhipu/,2026-12-22T22:53:45Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/claude-zhipu/,PASS,Submitted and indexed,https://www.nibzard.com/claude-zhipu/,2026-12-22T22:53:45Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/clojure-phone,PASS,Submitted and indexed,https://www.nibzard.com/clojure-phone,2026-12-21T21:56:51Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/clojure-phone/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/coherence,PASS,Submitted and indexed,https://www.nibzard.com/coherence,2026-12-11T13:21:09Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/coherence/,NEUTRAL,"Duplicate, Google chose different canonical than user",https://www.nibzard.com/coherence,2026-11-03T13:50:40Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/converted,PASS,Submitted and indexed,https://www.nibzard.com/converted,2026-10-22T05:57:48Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/converted/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/cv,PASS,Submitted and indexed,https://www.nibzard.com/cv,2026-12-16T08:38:53Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/dark-factory,PASS,Submitted and indexed,https://www.nibzard.com/dark-factory,2026-12-21T20:29:50Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/dark-factory/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/demig,PASS,Submitted and indexed,https://www.nibzard.com/demig,2026-12-23T00:00:55Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/demig/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/disequilibrium,PASS,Submitted and indexed,https://www.nibzard.com/disequilibrium,2026-12-10T00:03:40Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/disequilibrium/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/dotfiles,PASS,Submitted and indexed,https://www.nibzard.com/dotfiles,2026-12-24T16:21:47Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/dotfiles,PASS,Submitted and indexed,https://www.nibzard.com/dotfiles,2026-12-24T16:21:47Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/dotfiles/,NEUTRAL,"Duplicate, Google chose different canonical than user",https://www.nibzard.com/dotfiles,2026-12-12T16:29:51Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/dotfiles/,NEUTRAL,"Duplicate, Google chose different canonical than user",https://www.nibzard.com/dotfiles,2026-12-12T16:29:51Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/eager-agents,PASS,Submitted and indexed,https://www.nibzard.com/eager-agents,2026-08-19T15:39:57Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/eager-agents/,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/eager-agents/,2026-05-07T17:02:23Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/fre-production,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/fre-production/,PASS,Submitted and indexed,https://www.nibzard.com/fre-production/,2026-08-27T12:22:03Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/great-coding-agent,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/great-coding-agent,2026-10-25T09:57:51Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/great-coding-agent/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/growth-value-flow,PASS,Submitted and indexed,https://www.nibzard.com/growth-value-flow,2026-11-07T02:28:31Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/growth-value-flow/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/hard-problems,PASS,Submitted and indexed,https://www.nibzard.com/hard-problems,2026-12-14T18:21:42Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/hard-problems/,NEUTRAL,"Duplicate, Google chose different canonical than user",https://www.nibzard.com/hard-problems,2026-11-28T14:25:52Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/harness,PASS,Submitted and indexed,https://www.nibzard.com/harness,2026-10-28T05:02:03Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/harness/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/hiring,PASS,Submitted and indexed,https://www.nibzard.com/hiring,2026-12-09T01:33:40Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/hiring/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/hn-hug,PASS,Submitted and indexed,https://www.nibzard.com/hn-hug,2026-12-19T00:31:18Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/hn-hug/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/imagination,PASS,Submitted and indexed,https://www.nibzard.com/imagination,2026-12-10T19:45:02Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/imagination/,NEUTRAL,"Duplicate, Google chose different canonical than user",https://www.nibzard.com/imagination,2026-12-10T17:53:31Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/instantiation-era,PASS,Submitted and indexed,https://www.nibzard.com/instantiation-era,2026-11-06T08:52:12Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/instantiation-era/,NEUTRAL,Alternate page with proper canonical tag,https://www.nibzard.com/instantiation-era,2026-10-25T02:43:29Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/jev-launch,PASS,Submitted and indexed,https://www.nibzard.com/jev-launch,2026-12-13T10:13:44Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/jev-launch/,NEUTRAL,"Duplicate, Google chose different canonical than user",https://www.nibzard.com/jev-launch,2026-11-10T15:39:59Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/lawcode,PASS,Submitted and indexed,https://www.nibzard.com/lawcode,2026-12-10T03:44:13Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/lawcode/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/looper-article,PASS,Submitted and indexed,https://www.nibzard.com/looper-article,2026-12-21T19:05:47Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/looper-article/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/meat-moat,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/meat-moat,2026-11-15T14:28:46Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/meat-moat/,PASS,Submitted and indexed,https://www.nibzard.com/meat-moat/,2026-12-15T16:24:51Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/mention-engineering,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/mention-engineering,2026-07-23T08:10:35Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/mention-engineering/,PASS,Submitted and indexed,https://www.nibzard.com/mention-engineering/,2026-11-06T05:06:37Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/nudges,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/nudges,2026-07-09T14:43:59Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/nudges/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/optimizing-skills,PASS,Submitted and indexed,https://www.nibzard.com/optimizing-skills,2026-10-30T09:02:36Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/optimizing-skills/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/oracles,NEUTRAL,Alternate page with proper canonical tag,https://www.nibzard.com/oracles/,2026-07-05T18:38:34Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/oracles/,PASS,Submitted and indexed,https://www.nibzard.com/oracles/,2026-12-02T02:02:49Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/orchestrated-mind,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/orchestrated-mind/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/orchestration-era,PASS,Submitted and indexed,https://www.nibzard.com/orchestration-era,2026-12-12T08:33:30Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/orchestration-era/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/out-of-weights,PASS,Submitted and indexed,https://www.nibzard.com/out-of-weights,2026-12-14T19:36:44Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/out-of-weights/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/outcome-liability,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/outcome-liability,2026-09-26T16:45:04Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/outcome-liability/,NEUTRAL,Alternate page with proper canonical tag,https://www.nibzard.com/outcome-liability,2026-06-04T04:01:05Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/post-copyright-era-software,PASS,Submitted and indexed,https://www.nibzard.com/post-copyright-era-software,2026-12-09T05:00:55Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/post-copyright-era-software/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/qwen4-pi,PASS,Submitted and indexed,https://www.nibzard.com/qwen4-pi,2026-12-21T15:01:53Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/qwen4-pi,PASS,Submitted and indexed,https://www.nibzard.com/qwen4-pi,2026-12-21T15:01:53Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/qwen4-pi/,NEUTRAL,"Duplicate, Google chose different canonical than user",https://www.nibzard.com/qwen4-pi,2026-12-20T22:27:32Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/qwen4-pi/,NEUTRAL,"Duplicate, Google chose different canonical than user",https://www.nibzard.com/qwen4-pi,2026-12-20T22:27:32Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/search-translator,PASS,Submitted and indexed,https://www.nibzard.com/search-translator,2026-10-30T20:09:59Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/search-translator/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/search/,NEUTRAL,"Duplicate, Google chose different canonical than user",https://www.nibzard.com/search,2026-12-13T02:37:43Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/shower-to-production,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/shower-to-production/,PASS,Submitted and indexed,https://www.nibzard.com/shower-to-production/,2026-12-22T21:30:26Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/silent-revolution,PASS,Submitted and indexed,https://www.nibzard.com/silent-revolution,2026-11-16T14:34:34Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/silent-revolution/,NEUTRAL,Alternate page with proper canonical tag,https://www.nibzard.com/silent-revolution,2026-06-10T20:26:14Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/smallest-decision,PASS,Submitted and indexed,https://www.nibzard.com/smallest-decision,2026-10-28T07:40:51Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/smallest-decision/,NEUTRAL,Alternate page with proper canonical tag,https://www.nibzard.com/smallest-decision,2026-10-04T00:33:32Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/ssh-tunnel-cloudflare,PASS,Submitted and indexed,https://www.nibzard.com/ssh-tunnel-cloudflare,2026-12-23T07:30:24Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/ssh-tunnel-cloudflare,PASS,Submitted and indexed,https://www.nibzard.com/ssh-tunnel-cloudflare,2026-12-23T07:30:24Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/ssh-tunnel-cloudflare/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/ssh-tunnel-cloudflare/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/startup-moat,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/startup-moat/,NEUTRAL,Crawled - currently not indexed,,2026-08-06T22:45:29Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/structure,PASS,Submitted and indexed,https://www.nibzard.com/structure,2026-10-30T23:22:29Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/structure/,NEUTRAL,"Duplicate, Google chose different canonical than user",https://www.nibzard.com/structure,2026-10-28T15:58:05Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/styles/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/tags/ai/,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/tags/ai/,2026-08-30T07:42:45Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/theloop,PASS,Submitted and indexed,https://www.nibzard.com/theloop,2026-12-20T19:57:31Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/theloop/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/transformer-orchestration,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/transformer-orchestration/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/trust,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/trust,2026-09-06T10:50:51Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/trust/,PASS,Submitted and indexed,https://www.nibzard.com/trust/,2026-12-12T14:28:24Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/twice,PASS,Submitted and indexed,https://www.nibzard.com/twice,2026-12-09T02:01:22Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/twice/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/unified-skills,PASS,Submitted and indexed,https://www.nibzard.com/unified-skills,2026-11-27T09:05:46Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/unified-skills/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/vacuum,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/vacuum,2026-09-22T13:45:07Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/vacuum/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/waves,PASS,Submitted and indexed,https://www.nibzard.com/waves,2026-12-09T19:12:52Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/waves/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/wedge,PASS,Submitted and indexed,https://www.nibzard.com/wedge,2026-11-16T00:09:50Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/wedge/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/wrappers,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/wrappers,2026-11-05T17:51:39Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/wrappers/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/x-grok-algorithm,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/x-grok-algorithm,2026-08-03T00:58:11Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/x-grok-algorithm,NEUTRAL,Crawled - currently not indexed,https://www.nibzard.com/x-grok-algorithm,2026-08-03T00:58:11Z,SUCCESSFUL,MOBILE
+https://www.nibzard.com/x-grok-algorithm/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
+https://www.nibzard.com/x-grok-algorithm/,NEUTRAL,URL is unknown to Google,,,PAGE_FETCH_STATE_UNSPECIFIED,
