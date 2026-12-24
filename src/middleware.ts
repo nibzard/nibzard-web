@@ -1,7 +1,8 @@
-// ABOUTME: Middleware for content negotiation with robust Accept parsing
+// ABOUTME: Gives each page that renders on demand one URL form and sets the cache policy of content URLs
 // ABOUTME: Serves markdown for log, thoughts, idea, and now pages when markdown is preferred
 import { defineMiddleware, sequence } from 'astro:middleware';
 import { applyContentCache } from './utils/content-cache';
+import { movedPathRedirect, trailingSlashRedirect } from './utils/siteUrls';
 import { getCollection } from 'astro:content';
 import fs from 'fs';
 import path from 'path';
@@ -512,6 +513,20 @@ const contentMiddleware = defineMiddleware(async (context, next) => {
 });
 
 
+// A path that moved redirects before the form of the URL is examined, so each old link reaches the new page in one hop.
+const movedPathMiddleware = defineMiddleware((context, next) => {
+  const target = movedPathRedirect(context.url.pathname, context.url.search);
+  return target === null ? next() : context.redirect(target, 301);
+});
+
+// A page that renders on demand is served at the form without a trailing slash only.
+// The host serves static pages at both forms, so the build must not return a redirect for them.
+const trailingSlashMiddleware = defineMiddleware((context, next) => {
+  if (context.isPrerendered) return next();
+  const target = trailingSlashRedirect(context.url.pathname, context.url.search);
+  return target === null ? next() : context.redirect(target, 308);
+});
+
 // Wrap both negotiated Markdown and rendered HTML with the same cache policy.
 const cacheMiddleware = defineMiddleware(async (context, next) => {
   if (context.isPrerendered) return next();
@@ -525,4 +540,4 @@ const cacheMiddleware = defineMiddleware(async (context, next) => {
   return response;
 });
 
-export const onRequest = sequence(cacheMiddleware, contentMiddleware);
+export const onRequest = sequence(movedPathMiddleware, trailingSlashMiddleware, cacheMiddleware, contentMiddleware);
