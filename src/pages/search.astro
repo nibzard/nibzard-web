@@ -53,7 +53,7 @@ const clientFeedEntries = [
 
 ---
 
-<BaseLayout title={`Search Results for "${initialQuery}" | nibzard`} description={`Search results for "${initialQuery}" on nibzard.`}>
+<BaseLayout title={`Search Results for "${initialQuery}" | nibzard`} description={`Search results for "${initialQuery}" on nibzard.`} noindex>
   <div class="search-page-container">
     <header class="page-header"><h1>Search</h1><p>Find an article, thought, or experiment.</p></header>
     <form class="search-form" action="/search" method="get"><label class="sr-only" for="site-query">Search the site</label><input id="site-query" type="search" name="q" value={initialQuery} placeholder="Search tools, topics, and ideas" /><button type="submit">Search</button></form>

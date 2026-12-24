@@ -2,9 +2,18 @@
 export const prerender = true;
 import BaseLayout from '../layouts/BaseLayout.astro';
 import NewsletterSubscribe from '../components/NewsletterSubscribe.astro';
+import { getEntry } from 'astro:content';
 import { newsletterIssues } from '../data/newsletter-issues';
 
-const issues = [...newsletterIssues].sort((a, b) => b.number - a.number);
+// The subject links to the lead essay when that essay is public, because a draft returns status 404.
+const issues = await Promise.all(
+  [...newsletterIssues]
+    .sort((a, b) => b.number - a.number)
+    .map(async (issue) => ({
+      ...issue,
+      leadIsPublic: (await getEntry('log', issue.leadUrl.replace(/^\//, '')))?.data.draft !== true,
+    }))
+);
 const formatDate = (iso: string) =>
   new Date(`${iso}T13:00:00Z`).toLocaleDateString('en-GB', {
     day: 'numeric',
@@ -17,6 +26,7 @@ const formatDate = (iso: string) =>
 <BaseLayout
   title="Close Supervision - nibzard"
   description="Close Supervision is the letter on keeping agents useful. One tested idea, three signals, one question. Every other Tuesday."
+  noindex
 >
   <section class="letter-header">
     <p class="kicker">A newsletter by Nikola Balić</p>
@@ -70,7 +80,11 @@ const formatDate = (iso: string) =>
             <span class="issue-date">{formatDate(issue.date)}</span>
             {issue.status === 'scheduled' && <span class="issue-status">scheduled</span>}
           </div>
-          <a class="issue-subject" href={issue.leadUrl}>{issue.subject}</a>
+          {issue.leadIsPublic ? (
+            <a class="issue-subject" href={issue.leadUrl}>{issue.subject}</a>
+          ) : (
+            <span class="issue-subject">{issue.subject}</span>
+          )}
           <p class="issue-lead">Lead essay: {issue.leadTitle}</p>
         </li>
       ))}
@@ -184,7 +198,7 @@ const formatDate = (iso: string) =>
     font-size: var(--font-size-md);
     text-decoration: none;
   }
-  .issue-subject:hover {
+  a.issue-subject:hover {
     text-decoration: underline;
   }
   .issue-lead {

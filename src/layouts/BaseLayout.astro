@@ -21,6 +21,8 @@ export interface Props {
   fullWidth?: boolean;
   showNewsletterModal?: boolean;
   canonical?: string;
+  // Keeps a page out of search engines. Search engines still follow its links.
+  noindex?: boolean;
 }
 
 const {
@@ -29,7 +31,8 @@ const {
   ogImage,
   fullWidth = false,
   showNewsletterModal = false,
-  canonical
+  canonical,
+  noindex = false
 } = Astro.props;
 const siteUrl = resolveSiteOrigin(Astro.site, Astro.url);
 // Cross-posted articles can declare an external canonical; otherwise point at this page.
@@ -59,10 +62,8 @@ const personSchema = createPersonSchema();
 
   <!-- Comprehensive author meta tags -->
   <meta name="author" content="Nikola Balić">
-  <meta name="author" content="Nikola Balic">
   <meta name="dc.creator" content="Nikola Balić (Nikola Balic)">
   <meta name="article:author" content="Nikola Balić">
-  <meta name="twitter:creator" content="@nibzard">
   <link rel="author" href="https://www.nibzard.com/about">
   <link rel="me" href="https://x.com/nibzard">
   <link rel="me" href="https://www.linkedin.com/in/nikolabalic/">
@@ -75,6 +76,7 @@ const personSchema = createPersonSchema();
     title={title}
     description={description}
     canonical={canonicalUrl}
+    noindex={noindex}
     openGraph={{
       basic: {
         title: title,
@@ -108,7 +110,6 @@ const personSchema = createPersonSchema();
         { rel: "alternate", type: "application/rss+xml", title: SITE_TITLE, href: "/rss.xml" }
       ],
       meta: [
-        { name: "viewport", content: "width=device-width, initial-scale=1.0" },
         { name: "charset", content: "UTF-8" },
         { name: "theme-color", content: "#fcfcfc" }
       ]
