@@ -13,19 +13,38 @@ import vercel from '@astrojs/vercel';
 
 const siteUrl = 'https://www.nibzard.com';
 
+// Pages with `noindex` have no place in a sitemap, and neither has a page that redirects.
+const PAGES_OUT_OF_SITEMAP = new Set([
+  // The retired biography has a permanent redirect.
+  '/bio',
+  // Utility pages that search engines must not list.
+  '/search', '/styles', '/unsubscribe', '/supervision',
+]);
+
+// Pages without a dynamic parameter that render on demand. The host serves each other page at both URL forms,
+// and the sitemap uses the form with a trailing slash for them.
+const ON_DEMAND_PAGES = new Set(['/now']);
+
 // https://astro.build/config
 export default defineConfig({
   integrations: [mdx(), react(), sitemap({
     // Server-rendered content routes are not enumerated by the integration.
-    customSitemaps: [`${siteUrl}/sitemap-articles.xml`],
+    // The tag pages with enough posts are in their own file.
+    customSitemaps: [`${siteUrl}/sitemap-articles.xml`, `${siteUrl}/sitemap-tags.xml`],
     filter: (page) => {
-      // The retired biography has a permanent redirect.
-      return new URL(page).pathname.replace(/\/$/, '') !== '/bio';
+      const path = new URL(page).pathname.replace(/\/$/, '');
+      if (PAGES_OUT_OF_SITEMAP.has(path)) return false;
+      // The tag pages with enough posts are in `sitemap-tags.xml`. The others are too thin to send.
+      return !path.startsWith('/tags/') || path === '/tags';
     },
     serialize: (item) => {
+      const { pathname, search } = new URL(item.url);
+      const path = pathname.replace(/\/$/, '');
       // Set priority based on page type
       return {
         ...item,
+        // A page that renders on demand redirects the form with a trailing slash, so that form gets no entry.
+        ...(ON_DEMAND_PAGES.has(path) && { url: `${siteUrl}${path}${search}` }),
         priority: item.url === siteUrl + '/' ? 1.0 : 0.8,
         changefreq: 'weekly'
       };
