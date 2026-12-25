@@ -19,7 +19,7 @@
     "test:newsletter": "tsx --test tests/newsletter.test.mjs",
     "test:projects": "node --test tests/projects.test.mjs tests/redirects.test.mjs",
     "test:prices": "node --test tests/llm-prices.test.mjs",
-    "test:seo": "tsx --test tests/site-urls.test.ts tests/page-title.test.ts tests/content-images.test.ts tests/sitemap.test.ts tests/internal-links.test.mjs tests/head-tags.test.mjs"
+    "test:seo": "tsx --test tests/site-urls.test.ts tests/page-title.test.ts tests/article-metadata.test.ts tests/content-images.test.ts tests/sitemap.test.ts tests/internal-links.test.mjs tests/head-tags.test.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.52.0",

@@ -53,3 +53,13 @@ test('a title that fills the limit has no site name at the end', { skip: !base }
   const title = html.match(/<title>([^<]*)<\/title>/)[1];
   assert.equal(title, "Mastering Claude Code: Boris Cherny's Guide & Cheatsheet");
 });
+
+test('an article sends one Open Graph type and the article tags that readers of Open Graph know', { skip: !base }, async () => {
+  const html = await (await fetch(`${base}/claude-code`)).text();
+  const head = html.slice(0, html.indexOf('</head>'));
+  assert.equal(count(head, /property="og:type"/g), 1);
+  assert.match(head, /property="og:type" content="article"/);
+  assert.match(head, /property="article:published_time" content="2025-05-27/);
+  assert.match(head, /property="article:modified_time"/);
+  assert.equal(count(head, /property="og:article:/g), 0);
+});

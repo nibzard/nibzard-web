@@ -21,6 +21,7 @@ export interface Props {
   fullWidth?: boolean;
   showNewsletterModal?: boolean;
   canonical?: string;
+  ogType?: string;
   // Keeps a page out of search engines. Search engines still follow its links.
   noindex?: boolean;
 }
@@ -32,6 +33,7 @@ const {
   fullWidth = false,
   showNewsletterModal = false,
   canonical,
+  ogType = "website",
   noindex = false
 } = Astro.props;
 const siteUrl = resolveSiteOrigin(Astro.site, Astro.url);
@@ -80,7 +82,7 @@ const personSchema = createPersonSchema();
     openGraph={{
       basic: {
         title: title,
-        type: "website",
+        type: ogType,
         image: ogImage || defaultOgImage,
         url: canonicalUrl,
       },

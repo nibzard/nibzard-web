@@ -55,7 +55,9 @@ const blogPostSchema = createBlogPostSchema({
   description: frontmatter.description || frontmatter.tldr,
   date: frontmatter.date,
   url: currentUrl,
-  tags: frontmatter.tags
+  tags: frontmatter.tags,
+  modifiedDate: frontmatter.updated,
+  image: ogImageUrl
 });
 
 // Create breadcrumb schema
@@ -86,20 +88,20 @@ const relatedArticlesEntries = getDiverseRelatedArticles(
 
 // Note: Article-specific Open Graph tags are added conditionally in <head> when date exists
 ---
-<BaseLayout title={pageTitle(frontmatter.title)} description={frontmatter.description || `Log entry: ${frontmatter.title}`} ogImage={ogImageUrl} canonical={frontmatter.canonical}>
+<BaseLayout title={pageTitle(frontmatter.title)} description={frontmatter.description || `Log entry: ${frontmatter.title}`} ogImage={ogImageUrl} canonical={frontmatter.canonical} ogType="article">
   <!-- Additional meta tags in head -->
   <Fragment slot="head">
     <!-- Open Graph article author -->
-    <meta property="og:article:author" content={new URL("/about", siteUrl).toString()}>
+    <meta property="article:author" content={new URL("/about", siteUrl).toString()}>
 
     <!-- Enhanced Open Graph for articles (only when date is present) -->
     {frontmatter.date && (
       <>
-        <meta property="og:type" content="article">
-        <meta property="og:article:published_time" content={frontmatter.date.toISOString()}>
-        <meta property="og:article:section" content="Technology">
+        <meta property="article:published_time" content={frontmatter.date.toISOString()}>
+        <meta property="article:modified_time" content={(frontmatter.updated ?? frontmatter.date).toISOString()}>
+        <meta property="article:section" content="Technology">
         {frontmatter.tags?.map(tag => (
-          <meta property="og:article:tag" content={tag}>
+          <meta property="article:tag" content={tag}>
         ))}
       </>
     )}

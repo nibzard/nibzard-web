@@ -13,6 +13,7 @@ export interface BlogPostSchema {
     "@id": string;
   };
   url: string;
+  image?: string;
   keywords?: string[];
   wordCount?: number;
   articleSection?: string[];
@@ -25,6 +26,7 @@ export function createBlogPostSchema(data: {
   url: string;
   tags?: string[];
   modifiedDate?: Date;
+  image?: string;
 }): BlogPostSchema {
   const published = data.date ?? new Date();
   const modified = data.modifiedDate ?? data.date ?? published;
@@ -41,6 +43,7 @@ export function createBlogPostSchema(data: {
       "@id": data.url
     },
     url: data.url,
+    image: data.image,
     keywords: data.tags,
     articleSection: data.tags
   };
