@@ -1,29 +1,59 @@
 ---
-title: "Code with Claude AI from Your Phone: VM Setup Guide"
-description: "Turn your phone into a powerful coding workstation with Claude Code running in your homelab VM"
-tldr: "Complete guide to setting up Claude Code in your homelab VM and accessing it securely from your phone via Cloudflare Tunnel - no open ports required."
+title: "Claude Code on Your Phone: Remote Control or Your Own VM"
+description: "Use Claude Code from your phone with Remote Control, a cloud session, or SSH to your own VM through Cloudflare Tunnel."
+tldr: "Most people need the Claude app and Remote Control: run claude remote-control on your computer and open the session on your phone. If you want a full terminal on your own VM, use SSH through Cloudflare Tunnel, with tmux and no open ports."
 date: 2025-07-16
+updated: 2026-12-25
 tags: [HUMAN, CHEATSHEET, AI, Claude, Mobile, VM, Cloudflare]
 draft: false
 author: "Nikola Balić"
-topics: [Homelab setup, Cloudflare Tunnel, SSH access, remote development, mobile coding, Claude Code deployment]
-entities: [Oracle Cloud, Cloudflare Zero Trust, Proxmox, Ubuntu, Termux, Debian proot, Node.js, nvm]
+topics: [Claude Code on mobile, Remote Control, Homelab setup, Cloudflare Tunnel, SSH access, remote development, mobile coding, Claude Code deployment]
+entities: [Oracle Cloud, Cloudflare Zero Trust, Proxmox, Ubuntu, Termux, Debian proot, Claude app, tmux]
 answers_questions:
+  - How do you use Claude Code from your phone?
+  - When do you need your own VM instead of Remote Control?
   - How do you securely access a homelab VM from mobile devices?
   - What's the complete setup for Claude Code in a remote VM?
   - How can you code with AI from your phone using Cloudflare tunnels?
 ---
 
-Imagine having a powerful AI coding assistant running in your pocket, ehm homelab, that you can access from anywhere. This guide shows you how to set up Claude Code in an Ubuntu VM and access it securely through Cloudflare Tunnel, turning your mobile device into a surprisingly capable coding workstation.
+You can use Claude Code from your phone in three ways. This guide started in July 2025 as an SSH setup for my homelab. Now the Claude app does most of the work, so start there.
 
-**Why this setup rocks:**
-- **Code with AI anywhere**: Access Claude Code from your phone, tablet, or any device
-- **Zero open ports**: Completely secure with Cloudflare Zero Trust authentication
-- **Homelab powered**: Leverage your existing VM infrastructure
-- **Mobile-first**: Perfect for coding on-the-go or from the couch
-- **Always available**: Your AI assistant runs 24/7 in your homelab
+| Method | Where the code runs | Choose it when |
+|---|---|---|
+| [Remote Control](https://code.claude.com/docs/en/remote-control) | Your own computer or VM | You want your local files, tools, and MCP servers |
+| [Cloud session](https://code.claude.com/docs/en/claude-code-on-the-web) | Cloud infrastructure, run by Anthropic by default | The repository is on GitHub and your computer is off |
+| SSH through Cloudflare Tunnel | Your own VM | You want a real terminal, use an API key, or use another model provider |
 
-The short version: we create a secure tunnel to your VM using Cloudflare, then install Claude Code inside it. No VPN and no port forwarding, which also means fewer security headaches.
+## The short way: Remote Control
+
+You need a Pro, Max, Ultra, Team, or Enterprise plan. API keys do not work here. On Team and Enterprise, an Owner must enable it first.
+
+1. Install the Claude app on [iOS](https://apps.apple.com/us/app/claude-by-anthropic/id6473753684) or [Android](https://play.google.com/store/apps/details?id=com.anthropic.claude). Sign in with the account that you use for Claude Code.
+2. In your project folder, run:
+
+   ```bash
+   claude remote-control
+   ```
+
+3. Press the spacebar to show a QR code, and scan it with your phone. You can also open the **Code** tab in the app and pick the session.
+
+If a session is already open, type `/remote-control` in it. Your machine makes outbound HTTPS requests only, so you open no ports. Note that the transcript is stored on Anthropic servers while you are connected.
+
+The process must keep running. On a remote machine, start it in `tmux`, so that it survives when SSH disconnects:
+
+```bash
+tmux new -s claude
+claude remote-control
+```
+
+This also works on a homelab VM or a Proxmox container. If all you want is Claude Code on your VM with your phone as the screen, you can stop here.
+
+## The full terminal: your own VM and Cloudflare Tunnel
+
+The rest of this guide sets up SSH to a VM through Cloudflare Tunnel. You get the whole shell on your phone, not only the Claude session. It is more work, and it is still the way to go if you use an API key or [another provider](/claude-dual-provider), because Remote Control supports neither.
+
+The short version: we create a tunnel to your VM with Cloudflare, then install Claude Code inside it. No VPN and no port forwarding, which also means fewer security headaches.
 
 **Prerequisites**
 
@@ -106,9 +136,9 @@ These steps are performed in your Cloudflare dashboard and on a dedicated machin
         ssh ubuntu.your-domain.com
         ```
 
-I did have some small hick up as I am using Ghostty so I had to run this line to ensure compatibility:
+I use Ghostty and had a small hiccup, so I had to run this line for compatibility:
 ```bash
- infocmp -x xterm-ghostty | ssh ubuntu.limitkiller.com -- tic -x -
+ infocmp -x xterm-ghostty | ssh ubuntu.your-domain.com -- tic -x -
 ```
 
 ---
@@ -117,7 +147,7 @@ I did have some small hick up as I am using Ghostty so I had to run this line to
 
 The best method is using **Termux** with a **Debian proot** environment. My primary device is Iphone but sadly after some battle with iSH and cloudflared I gave up and charged my backup Samsung.
 
-**EDIT:** I just found out there is an app in beta for iPhone - a mobile app for Claude Code: https://codeagentsmobile.maketry.xyz/
+On an iPhone, use the Claude app and [Remote Control](#the-short-way-remote-control) instead.
 
 1.  **Install Termux** from F-Droid or Google Play.
 2.  **Install Debian Environment:** In Termux, run:
@@ -162,49 +192,27 @@ The best method is using **Termux** with a **Debian proot** environment. My prim
 
 After you have successfully connected to your Ubuntu VM via SSH, follow these steps *inside the VM* to install `claude-code`.
 
-1.  **Install Node.js Version Manager (nvm):**
-    *   First, install `curl` if it's not already present:
-        ```bash
-        sudo apt update && sudo apt install -y curl
-        ```
-    *   Download and run the nvm installation script:
-        ```bash
-        curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
-        ```
-    *   Activate `nvm` by sourcing your shell's configuration file. (You may need to close and reopen your SSH session for this to take full effect).
-        ```bash
-        source ~/.bashrc
-        ```
+1.  **Check the VM:** Claude Code needs Ubuntu 20.04 or later, or Debian 10 or later, and [at least 4 GB of RAM](https://code.claude.com/docs/en/setup).
 
-2.  **Install Node.js (v18 or newer):**
-    *   Use `nvm` to install Node.js LTS version 18:
-        ```bash
-        nvm install 18
-        ```
-    *   Set this version as the one to use in your current session:
-        ```bash
-        nvm use 18
-        ```
-    *   Verify the installation:
-        ```bash
-        node -v  # Should show v18.x.x
-        npm -v   # Should show a corresponding npm version
-        ```
+2.  **Install Claude Code:** The native installer does not need Node.js.
+    ```bash
+    sudo apt update && sudo apt install -y curl tmux
+    curl -fsSL https://claude.ai/install.sh | bash
+    ```
 
-3.  **Install Claude Code:**
-    *   Use `npm` to install the `claude-code` package globally:
-        ```bash
-        npm install -g @anthropic-ai/claude-code
-        ```
+3.  **Start a session that survives a dropped connection:** Phones lose the network all the time, so run Claude Code inside `tmux`.
+    ```bash
+    cd /path/to/your-awesome-project
+    tmux new -s claude
+    claude
+    ```
+    When the connection drops, connect again and run `tmux attach -t claude`.
 
-4.  **Start Using Claude Code:**
-    *   Navigate to your project's directory:
-        ```bash
-        cd /path/to/your-awesome-project
-        ```
-    *   Launch the tool:
-        ```bash
-        claude
-        ```
+4.  **Log in:** Claude Code prints a link on the first run. Open it in the browser of your phone and approve the login.
 
 You are now ready to code with Claude directly in your VM's terminal connecting from your phone or whatever.
+
+## Related on this site
+
+- [Mastering Claude Code](/claude-code): the cheat sheet for the commands and keys that you use in the session.
+- [Claude Code with multiple accounts](/claude-dual-provider): a work account and a personal account on the same VM.

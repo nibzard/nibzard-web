@@ -319,3 +319,13 @@ Add new entries at the bottom of the table.
 - **2026-12-25: Run Lighthouse 3 times for each page, before and after a change.** One run is not a baseline: `/claude-code` gave 80, 87, and 94 within a minute. A preload of the 160 KB body font looked correct, but the simulated Largest Contentful Paint of the homepage rose to 3.5 s. It fell to 2.8 s without the preload. Test a speed change on a deployment before you call it a fix.
 
 - **2026-12-25: A local build needs `PROJECTS_OFFLINE=1 TINA_SKIP_SEARCH_INDEX=1 pnpm run build`.** Without the second variable, the last step fails with "clientId not configured", because the Tina keys are only on the host. Without the first, the build rewrites `src/data/github-projects.json`.
+
+- **2026-12-25: DataForSEO can return `google.com` as the domain of each organic result.** Google wrapped the result links in `google.com/goto` redirects, so a rank check by `domain` or `url` found no site at all. Read `breadcrumb` and `website_name` instead. If all results share one domain, inspect the raw items before you trust the ranks or buy the data again.
+
+- **2026-12-25: `monthly_searches` of Google Ads lists the newest month first.** A trend that you read from left to right is reversed. Print the month next to each volume before you call a keyword rising or falling.
+
+- **2026-12-25: Run the SEO tests against the served build, or 4 of the 28 tests skip.** The tests for head tags and served links run only when `SEO_TEST_URL` is set. Serve `.vercel/output/static` and the server function from `.vercel/output/functions/_render.func/dist/server/entry.mjs` with a small `node:http` server, then run `SEO_TEST_URL=http://localhost:<port> pnpm run test:seo`. On a machine without the TinaCMS `clientId`, `pnpm run build` ends with exit code 1 at the search index step, after Astro completes the build. Read the log before you blame the content.
+
+- **2026-12-25: Refresh an old post with a dated section, not with a silent rewrite.** 13 posts got new facts from vendor docs, and the original argument stayed. A table "then and now" shows what aged. Check each external link of an old post too: `ampcode.com/storybook` and one page of `agentic-patterns.com` returned 404.
+
+- **2026-12-25: Read who wrote a post before you edit its style.** `/berghain` and `/transformer-orchestration` say that Claude wrote them, and `/20yr-tech-cycle` is a Perplexity report. Their style is part of the record, so a style edit makes the label false. After a style edit of many posts, compare each file with a copy from before: metadata, headings, code, links, numbers, and quotations must be the same.

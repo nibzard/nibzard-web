@@ -1,29 +1,87 @@
 ---
 title: "Claude Code with Multiple Accounts on One Machine"
-description: "Use Claude Code with your normal login or z.ai via shell wrappers, without swapping config or leaking tokens."
-tldr: "The clean way to use Claude Code with both your normal account and z.ai is one neutral config and two simple entry points."
+description: "Run two Claude Code accounts side by side with CLAUDE_CONFIG_DIR, or switch between Claude and z.ai with wrappers."
+tldr: "For two Claude logins, give each account its own CLAUDE_CONFIG_DIR and a shell alias. For Claude plus z.ai, keep one neutral config and use two wrapper scripts. Neither way needs a second install."
 date: 2026-03-10
+updated: 2026-12-25
 tags: [CHEATSHEET, Claude, CLI, z.ai, dotfiles, featured]
 draft: false
 author: "Nikola Balić"
-topics: [Claude Code configuration, provider switching, shell wrappers, secret management, dotfiles]
-entities: [Claude Code, Anthropic, z.ai, Zhipu AI, pass, GLM-4.7, GLM-5]
+topics: [Claude Code multiple accounts, Claude Code configuration, provider switching, shell wrappers, secret management, dotfiles]
+entities: [Claude Code, Anthropic, z.ai, Zhipu AI, pass, GLM-5.3]
 answers_questions:
+  - How do you use multiple Claude Code accounts on one machine?
+  - How do you switch accounts in Claude Code without logging out?
   - How do you switch Claude Code between your normal account and z.ai without editing config files?
   - How do you keep z.ai tokens out of `~/.claude/settings.json`?
   - How do you make a portable Claude setup inside dotfiles?
 ---
 
-If you want two Claude Code entry points, one for your normal Claude Team or Enterprise login and one for an alternative API provider like z.ai, you do not need two installs.
+You can run multiple Claude Code accounts on one machine with one install. The right method depends on what the second account is:
 
-> Tested with **Claude Code 2.1.72**.
+| You want | Use | Jump to |
+|---|---|---|
+| Two Claude logins, such as work and personal | One `CLAUDE_CONFIG_DIR` for each account | [Two Claude accounts](#two-claude-accounts-one-config-folder-each) |
+| Your Claude login plus another provider, such as z.ai | One config and two wrapper scripts | [Claude plus z.ai](#claude-plus-zai-one-config-two-commands) |
+| A different login now and then | `/login` in a session | [Switch the account](#switch-the-account-without-a-second-folder) |
+
+## Two Claude accounts: one config folder each
+
+Claude Code keeps its settings, its session history, and its login in one folder. The default is `~/.claude`. Point `CLAUDE_CONFIG_DIR` at a different folder, and you get a separate account. This is the method in the [official docs](https://code.claude.com/docs/en/authentication#log-in-with-multiple-accounts).
+
+Add an alias to `~/.zshrc` or `~/.bashrc`:
+
+```bash
+alias claude-work='CLAUDE_CONFIG_DIR=~/.claude-work claude'
+```
+
+Open a new terminal and start it:
+
+```bash
+claude-work
+```
+
+The first run asks you to log in and set up the new folder. After that, `claude` is your personal account and `claude-work` is your work account. Both can run at the same time in different terminals.
+
+Check which account each command uses:
+
+```bash
+claude auth status --text
+claude-work auth status --text
+```
+
+Leave out `--text` to get JSON. Its `configDirectory` field shows the folder in use. On Claude Code 2.1.355, a new folder reports `Not logged in` while the default account stays logged in.
+
+Four things to know before you rely on it:
+
+- **Nothing is shared.** Settings, plugins, and your user-level `CLAUDE.md` belong to one folder. Set up the second folder the way you like it.
+- **Credentials stay apart.** On Linux, each folder has its own `.credentials.json`. On macOS, each folder has its own Keychain entry.
+- **Console logins are an exception.** Two Claude Console logins without an API key are stored outside the folder, so separate folders do not keep them apart.
+- **Environment variables win.** An exported `ANTHROPIC_API_KEY` can override the login that you expect. Run `/status` in a session to see the account.
+
+## Switch the account without a second folder
+
+If you change accounts once a month, a second folder is too much. Run `/login` in a session, or use the shell:
+
+```bash
+claude auth logout
+claude auth login --email you@company.com
+```
+
+This replaces the saved login, so only one account is active at a time.
+
+## Claude plus z.ai: one config, two commands
+
+The rest of this guide covers a different case: your normal Claude login next to an alternative API provider like z.ai. Here you do not need a second folder.
+
+> The wrappers were first tested with **Claude Code 2.1.72**. The model names match my [GLM-5.3 setup](/claude-glm), tested with 2.1.266.
 
 You need one Claude install, one neutral global config, and two explicit commands:
 
 - `claude-team` for your normal first-party Claude login
 - `claude-zai` for the z.ai gateway using a token sourced outside Claude settings
 
-The names are arbitrary. You could call them `claude-default` and `claude-zai` if you prefer. The important part is the pattern: use one Claude install and one global Claude config, and select the provider with wrapper scripts instead of swapping config files or maintaining a second install.
+The names are arbitrary. You could call them `claude-default` and `claude-zai` if you prefer. The pattern is to use one Claude install and one global Claude config, and select the provider with wrapper scripts instead of swapping config files or maintaining a second install.
 
 If you want to try z.ai itself, here is the same referral link I used before: [Get GLM Coding Plan](https://z.ai/subscribe?ic=61HSE9HVY6).
 
@@ -45,8 +103,6 @@ If you put this in `~/.claude/settings.json`:
 ```
 
 then every Claude session goes through that gateway, and z.ai becomes the default for every Claude Code session on that machine.
-
-That is the trap most people hit.
 
 The clean fix is:
 
@@ -83,7 +139,7 @@ echo $PATH | tr ':' '\n' | grep -x "$HOME/bin"
 
 ## Where the z.ai token should live
 
-The key rule is simple: do not put the token in `~/.claude/settings.json`.
+Do not put the token in `~/.claude/settings.json`.
 
 You have a few reasonable options:
 
@@ -145,15 +201,14 @@ unset ANTHROPIC_DEFAULT_SONNET_MODEL
 unset ANTHROPIC_DEFAULT_OPUS_MODEL
 unset ANTHROPIC_MODEL
 unset API_TIMEOUT_MS
-unset CLAUDE_CONFIG_DIR
+unset CLAUDE_CONFIG_DIR   # always the default account in ~/.claude
 
 exec claude "$@"
 ```
 
-Save it as:
+Save it as `~/bin/claude-team`, then make it executable:
 
 ```bash
-~/bin/claude-team
 chmod +x ~/bin/claude-team
 ```
 
@@ -191,20 +246,21 @@ unset CLAUDE_CONFIG_DIR
 
 export ANTHROPIC_AUTH_TOKEN="$ZAI_TOKEN"
 export ANTHROPIC_BASE_URL="https://api.z.ai/api/anthropic"
-export ANTHROPIC_DEFAULT_HAIKU_MODEL="glm-4.5-air"
-export ANTHROPIC_DEFAULT_SONNET_MODEL="glm-4.7"
-export ANTHROPIC_DEFAULT_OPUS_MODEL="glm-5"
+export ANTHROPIC_DEFAULT_HAIKU_MODEL="glm-5.3-flash"
+export ANTHROPIC_DEFAULT_SONNET_MODEL="glm-5.3-flash"
+export ANTHROPIC_DEFAULT_OPUS_MODEL="glm-5.3"
 export API_TIMEOUT_MS="3000000"
 
 exec claude "$@"
 ```
 
-Save it as:
+Save it as `~/bin/claude-zai`, then make it executable:
 
 ```bash
-~/bin/claude-zai
 chmod +x ~/bin/claude-zai
 ```
+
+Model names change often. The [z.ai guide](https://docs.z.ai/devpack/tool/claude) lists the current ones, and [my GLM-5.3 post](/claude-glm) covers the model registration and a 400 error that this short wrapper does not handle.
 
 If you want the simplest possible version, you can skip `pass` entirely and create a local token file:
 
@@ -243,12 +299,10 @@ z.ai path:
 claude-zai
 ```
 
-So the mental model becomes:
-
 - `claude-team` means "use the saved first-party Claude login"
 - `claude-zai` means "use the z.ai gateway with a token sourced outside Claude settings"
 
-That is what makes this setup pleasant. You are not editing files or trying to remember which provider is currently configured. You are just choosing the right entry point.
+You don't edit files or try to remember which provider is currently configured.
 
 ## How to verify it actually works
 
@@ -271,7 +325,7 @@ Expected behavior:
 
 ## The one confusing part: auth banners
 
-This is the subtle part, and it is easy to misread when testing.
+This is easy to misread when testing.
 
 `claude-team` only clears env overrides. It does not magically switch your saved Claude account to the correct Team or Enterprise org.
 
@@ -295,7 +349,7 @@ Or launch `claude-team` and run:
 /login
 ```
 
-This matters because the wrapper fixes provider overrides, but your stored first-party account state still determines whether Claude sees you as API, Pro, Team, or Enterprise.
+The wrapper fixes provider overrides, but your stored first-party account state still determines whether Claude sees you as API, Pro, Team, or Enterprise.
 
 ## Security
 
@@ -307,12 +361,10 @@ If you want to try z.ai directly, here is the referral link again:
 
 - [Get GLM Coding Plan](https://z.ai/subscribe?ic=61HSE9HVY6)
 
-The short version is this: one Claude install, one boring global config, two explicit entry points.
-
-This is the version I would recommend to anyone who wants one Claude Code setup for their normal Claude account and a second explicit path for z.ai.
+One Claude install, one boring global config, two explicit entry points. This is the version I would recommend to anyone who wants one Claude Code setup for their normal Claude account and a second explicit path for z.ai.
 
 ## Additional resources
 
 - [Official Zhipu Claude Development Guide](https://docs.z.ai/scenario-example/develop-tools/claude)
-- [GLM-4.7 Model Announcement](https://z.ai/blog/glm-4.7)
+- [Claude Code docs: log in with multiple accounts](https://code.claude.com/docs/en/authentication#log-in-with-multiple-accounts)
 - [Get GLM Coding Plan](https://z.ai/subscribe?ic=61HSE9HVY6) — *Affiliate link, gives you additional 10% off*

@@ -1,8 +1,9 @@
 ---
-title: "Why I Built a Tool to Test AI's Command Line AX"
-description: "Testing AI agents on CLI tools reveals chaos: 'vercel deploy' took 16-33 turns across runs with 40% success rate."
+title: "AgentProbe: Test How Well AI Agents Use Your CLI"
+description: "An open-source tool that runs AI agents against your CLI and grades it. In 2025, vercel deploy succeeded in 40% of runs."
 tldr: "Built AgentProbe to test how AI agents interact with CLI tools. Even simple commands like 'vercel deploy' show massive variance: 16-33 turns across runs, 40% success rate. The tool reveals specific friction points and grades CLI 'agent-friendliness' from A-F. Now available for Claude Code MAX subscribers."
 date: 2025-07-26
+updated: 2026-12-25
 tags: [HUMAN, AI, AGENTS, DEVELOPER-TOOLS, OPEN-SOURCE]
 draft: false
 author: "Nikola Balić"
@@ -14,15 +15,15 @@ answers_questions:
   - Why does agent experience (AX) matter for developer tool adoption?
 ---
 
-Five runs. Same prompt. Same agent. Same CLI.
+AgentProbe is an open-source tool that runs an AI agent against your command line tool and shows where the agent gets stuck. This is what one test showed.
 
-The results? Complete chaos.
+Five runs with the same prompt, the same agent, and the same CLI gave complete chaos.
 
-Claude running `vercel deploy` took anywhere from 16 to 33 turns to complete. Success rate? A miserable 40%.
+Claude running `vercel deploy` took anywhere from 16 to 33 turns to complete. The success rate was a miserable 40%.
 
 ![AgentProbe in action](/images/20250728_agentprobe.jpeg)
 
-This wasn't a complex multi-step deployment. This was the simplest possible case. And it revealed something broken about how we're building for the AI-native era.
+And this was the simplest possible case, not a complex multi-step deployment.
 
 ## The Reality Check We Needed
 
@@ -30,7 +31,7 @@ This wasn't a complex multi-step deployment. This was the simplest possible case
 Even simple commands become Sisyphean tasks when AI agents can't parse ambiguous outputs or recover from edge cases.
 </blockquote>
 
-I've pushed 50+ projects with AI agents in recent months. The pattern became undeniable: agents don't fail because they're dumb. They fail because our tools are hostile.
+I've pushed 50+ projects with AI agents in recent months. Agents don't fail because they're dumb. They fail because our tools are hostile.
 
 Watch Claude spiral for hours clicking an unclickable interface. Watch it misinterpret error messages written for humans who can read between lines. Watch it retry the same failing command because the output gives zero actionable feedback.
 
@@ -38,7 +39,7 @@ So I built [AgentProbe](https://github.com/nibzard/agentprobe).
 
 ## What AgentProbe actually does
 
-It's deceptively simple: run CLI scenarios (tailored prompts) through AI agents and measure what happens.
+It runs CLI scenarios (tailored prompts) through AI agents and measures what happens.
 
 ```yaml
   ---
@@ -49,7 +50,7 @@ It's deceptively simple: run CLI scenarios (tailored prompts) through AI agents 
   Make sure the deployment is successful and return the deployment URL.
 ```
 
-AgentProbe doesn't just count failures. It analyzes *why* agents struggle:
+It also analyzes *why* agents struggle:
 
 - **Turn count variance**: How predictable is the interaction?
 - **Success patterns**: What conditions lead to completion?
@@ -60,7 +61,7 @@ Each scenario gets an **AX Score** (Agent Experience Score), drawing from [Mathi
 
 ## The uncomfortable truth about developer tools
 
-Running AgentProbe on popular tools revealed brutal truths:
+What I saw when I ran AgentProbe on popular tools:
 
 **Authentication flows** assume human interaction. Multi-step OAuth dances that require browser windows? Agent killer.
 
@@ -74,19 +75,17 @@ Do we need better AI agents or better tools?
 
 ## The $0.15 deploy that changes everything
 
-Here's the kicker: that chaotic Vercel deployment? 13 turns, 22 messages, $0.15 in Claude credits.
+That chaotic Vercel deployment took 13 turns, 22 messages, and $0.15 in Claude credits.
 
 For a human developer, running `vercel deploy` takes seconds and costs nothing beyond the service itself. For an AI agent, it's a multi-turn negotiation with ambiguous outcomes and real monetary cost.
 
-This isn't sustainable. Not when we're racing toward a world where agents handle routine deployments, testing, and maintenance.
+That isn't sustainable if agents are going to handle routine deployments, testing, and maintenance.
 
 ## Why this matters now
 
 The competitive advantage is shifting. Everyone will have access to frontier models, so the edge is building tools that agents can actually use.
 
-AgentProbe reveals the specific friction points.
-
-Fix these, and your tool becomes a force multiplier in the AI-native stack.
+AgentProbe shows you the specific friction points to fix.
 
 ## You can use it with Claude Code MAX subscription
 
@@ -94,27 +93,38 @@ Fix these, and your tool becomes a force multiplier in the AI-native stack.
 Fun update: AgentProbe now works with OAuth tokens from Claude Code MAX subscriptions. Test your tools without agent API costs.
 </blockquote>
 
-Users need to save their Claude Code MAX OAuth token to a file:
+Create a token with Claude Code, save it to a file that only you can read, and pass the file to AgentProbe:
 
 ```bash
-echo "your-oauth-token" > ~/.agentprobe-token
+claude setup-token
+(umask 077; echo "your-oauth-token" > ~/.agentprobe-token)
+uvx --from git+https://github.com/nibzard/agentprobe.git agentprobe test vercel --scenario deploy --oauth-token-file ~/.agentprobe-token
 ```
 
 The irony isn't lost on me. I built a tool to test AI agent interactions, and it needs AI agents to run. It's turtles all the way down.
 
-But that's the point. We're building for a world where AI uses our tools as much as humans do. Maybe more.
+But we're building for a world where AI uses our tools as much as humans do. Maybe more.
 
 ## The path forward
 
-AgentProbe is open source because this problem is bigger than any one tool or company. We need collective intelligence on what makes CLIs agent-friendly.
-
-Every test run teaches us something:
+AgentProbe is open source because this problem is bigger than any one tool or company. What the test runs have taught us so far:
 - Explicit is better than implicit
 - Structured output beats human-readable prose
 - Single-step operations outperform multi-step wizards
 - Deterministic behavior trumps flexible options
 
-The tools that embrace these principles won't just survive, they'll thrive in the agent economy.
+## What an agent-friendly CLI looks like in 2026
+
+The numbers above are from July 2025 and describe the Vercel CLI of that time. The current one is a good example of what to copy. From the [Vercel CLI docs](https://vercel.com/docs/cli/deploy) in December 2026:
+
+| Friction in 2025 | What the CLI does now |
+|---|---|
+| Prompts that wait for a human | `--non-interactive` turns them off, and it is the default when the CLI detects an agent |
+| Output written for eyes | `--json` gives one JSON document on stdout |
+| A browser login before the first deploy | `--temporary` deploys without a login and returns a claim URL |
+| "Did it work?" | [Exit codes](https://vercel.com/docs/cli/global-options) separate a failed operation (1) from wrong usage (2) |
+
+You can check your own CLI against those four rows before you run a single test. If an agent has to guess on any of them, start there.
 
 ## Start testing your tools
 
@@ -124,14 +134,19 @@ Run AgentProbe against your CLI without installing it using uvx:
 uvx --from git+https://github.com/nibzard/agentprobe.git agentprobe test vercel --scenario deploy
 ```
 
+One run tells you little, because the variance is the point. Repeat the scenario:
+
+```bash
+uvx --from git+https://github.com/nibzard/agentprobe.git agentprobe test vercel --scenario deploy --runs 5
+```
+
 AgentProbe is currently in early development and needs help from the community. Found issues? Have ideas? [Contribute on GitHub](https://github.com/nibzard/agentprobe) to help build better AI-native tools.
 
 Share your results on X (formerly Twitter) and tag [@nibzard](https://x.com/nibzard). The more data we collect, the better we understand how to build for both human and artificial users.
 
-We're not choosing between human-friendly and agent-friendly anymore.
+The winning tools will be both human-friendly and agent-friendly.
 
-The winners will master both.
+## Related on this site
 
----
-
-*This comes down to tools that communicate fluently, not better agents or better CLIs.*
+- [From Bash script to AI-native Go CLI](/bash-script-to-ai-native-go-cli): the same rules applied to a tool of mine.
+- [Mastering Claude Code](/claude-code): the cheat sheet for the agent that AgentProbe runs.

@@ -1,9 +1,9 @@
 ---
 title: "The Agentic AI Handbook: Production-Ready Patterns"
-description: "A comprehensive guide to 113 production-informed patterns for building reliable AI agents."
-tldr: "113 patterns collected from public write-ups of real systems. Learn the workflows, guardrails, and architecture that make agents useful beyond demos."
+description: "A practical guide to 201 patterns for reliable AI agents: where to start, what each category solves, and what is proven."
+tldr: "201 patterns collected from public write-ups of real systems. Learn the workflows, guardrails, and architecture that make agents useful beyond demos."
 date: 2026-01-15
-updated: 2026-01-21
+updated: 2026-12-25
 tags: [AI, AGENTS, PATTERNS, PRODUCTION, ENGINEERING]
 draft: false
 featured: true
@@ -36,7 +36,7 @@ This post is a **production-minded guide** to the pattern library behind:
 - Not a claim that every pattern is universally correct, necessary, or stable.
 - Not a promise that you can bolt an "agent mode" onto any workflow and instantly ship faster.
 
-If you've tried agents and felt like it was "banging rocks together," you're not alone. A recurring theme in developer discussions is that tooling and workflow often fail before the model does: confusing "change stacks," context management friction, and agents making the same edit repeatedly. This post explicitly addresses those failure modes.
+If you've tried agents and felt like it was "banging rocks together," you're not alone. A recurring theme in developer discussions is that tooling and workflow often fail before the model does: confusing "change stacks," context management friction, and agents making the same edit repeatedly.
 
 ---
 
@@ -53,6 +53,19 @@ If you want the pattern names before the full walkthrough, here is the whole lib
 7. [Learning & adaptation](#7-learning--adaptation) — what the system keeps between runs.
 8. [Security & safety](#8-security--safety) — blast radius, secrets, and failure containment.
 
+The library had 113 patterns when I first published this post in January 2026. It had 201 on December 25, 2026:
+
+| Category | Patterns |
+|---|---|
+| Orchestration & control | 62 |
+| Reliability & eval | 31 |
+| Security & safety | 26 |
+| Context & memory | 23 |
+| Tool use & environment | 22 |
+| UX & collaboration | 14 |
+| Feedback loops | 13 |
+| Learning & adaptation | 10 |
+
 If you keep only two of these, make them orchestration and feedback loops. Most production incidents trace back to one of the two.
 
 ---
@@ -66,7 +79,7 @@ But "agentic" workflows only start paying off when you adopt two habits:
 1. **Diff-first**: every change is reviewed as a diff (git, patch view, PR)
 2. **Loop-first**: the agent runs a loop with clear exit conditions (tests pass, lint clean, eval threshold met)
 
-Here's a simple on-ramp you can run in 30 minutes on a real repo.
+You can try both in 30 minutes on a real repo.
 
 ### A 30-minute agent workflow that actually works
 
@@ -121,22 +134,20 @@ Agents are usually worth it when:
 - the work is repetitive (migrations, boilerplate updates, large renames)
 - you can constrain scope (tools, files, permissions)
 
-Keep this framing in mind as you read the patterns below. Most "agent failures" are not model failures, they're loop design failures.
+Most "agent failures" are loop design failures, not model failures.
 
 ---
 
 ## Why interest spiked in late December 2025
 
-The "Awesome Agentic Patterns" repo accelerated sharply during the holiday season and reached roughly the low-thousands of stars by January 2026. (As of mid-January 2026 it sits around ~2.8k stars.) The companion site traffic appeared to mirror that attention.
+The "Awesome Agentic Patterns" repo accelerated sharply during the holiday season and reached roughly the low-thousands of stars by January 2026. (It had about 2.8k stars in mid-January 2026 and passed 5,100 in December.) The companion site traffic appeared to mirror that attention.
 
 It's tempting to turn that into a single-cause story ("the holidays changed everything"), but spikes like this usually come from multiple factors:
 - visibility on Hacker News and social feeds
 - a maturing ecosystem of CLI/IDE agent tools
 - more people finally spending enough uninterrupted hours to build muscle memory
 
-The most defensible conclusion is simple:
-
-Agents reward time-in-seat. They have a learning curve, especially around constraints, context, and review loops.
+The most defensible conclusion is that agents reward time-in-seat. They have a learning curve, especially around constraints, context, and review loops.
 
 ---
 
@@ -146,19 +157,19 @@ Four public signals helped "normalize" agentic workflows:
 
 ### Linus Torvalds: AI-assisted coding for a hobby project, not for critical systems
 
-Torvalds experimented with AI-assisted "vibe coding" on a personal audio-related project (AudioNoise) over the holidays, while also expressing skepticism about using these techniques in the Linux kernel. The takeaway isn't "Linus loves agents." It's that AI assistance can be useful in low-risk, self-contained contexts, and even enthusiasts draw a hard line at high-stakes infrastructure.
+Torvalds experimented with AI-assisted "vibe coding" on a personal audio-related project (AudioNoise) over the holidays, while also expressing skepticism about using these techniques in the Linux kernel. AI assistance can be useful in low-risk, self-contained contexts, and even enthusiasts draw a hard line at high-stakes infrastructure.
 
 ### Tobias Lütke (Shopify): AI usage as a baseline expectation
 
-Lütke published an internal memo externally arguing that reflexive AI usage is now a baseline expectation at Shopify, with access to multiple tools provided internally. That matters less as "hype" and more as a signal that organizations are budgeting time for adoption and experimentation.
+Lütke published an internal memo externally arguing that reflexive AI usage is now a baseline expectation at Shopify, with access to multiple tools provided internally. It signals that organizations are budgeting time for adoption and experimentation.
 
 ### Armin Ronacher: engaged, critical, and explicitly recommending "holiday time" to try it
 
-Ronacher has been both enthusiastic and sharply critical in public posts about agentic coding. Notably, he explicitly suggested that AI hold-outs who have time off during Christmas should try a paid Claude Code subscription as a "gift" to themselves, directly aligning with the "time-in-seat" adoption curve.
+Ronacher has been both enthusiastic and sharply critical in public posts about agentic coding. He explicitly suggested that AI hold-outs who have time off during Christmas should try a paid Claude Code subscription as a "gift" to themselves, directly aligning with the "time-in-seat" adoption curve.
 
 ### Ryan Dahl: "the era of humans writing code is over"
 
-Dahl, creator of Node.js and cofounder of Deno, declared that while SWEs still have work, "writing syntax directly is not it." This represents a stronger-than-most stance, even within the AI-positive community, that the fundamental activity of software engineering has shifted.
+Dahl, creator of Node.js and cofounder of Deno, declared that while SWEs still have work, "writing syntax directly is not it." That is a stronger stance than most, even within the AI-positive community.
 
 Not everyone agrees. But serious, respected engineers are publicly articulating a worldview where code authorship is no longer the primary human activity, even as they acknowledge judgment, architecture, and oversight remain essential.
 
@@ -207,7 +218,7 @@ The pattern library aims for:
 
 ## The eight categories of agentic patterns
 
-The patterns cluster into eight categories. Treat these as a map of problem types.
+Treat these as a map of problem types.
 
 ### 1. Orchestration & control
 How the loop decides what to do, when to stop, and how to recover.
@@ -242,7 +253,7 @@ How to get better outputs through iteration and checks.
 
 Examples:
 - [Reflection Loop](https://agentic-patterns.com/patterns/reflection/)
-- [Coding Agent CI Feedback Loop](https://agentic-patterns.com/patterns/coding-agent-ci-feedback-loop/)
+- [Background Agent with CI Feedback](https://agentic-patterns.com/patterns/background-agent-ci/)
 - [Rich Feedback Loops > Perfect Prompts](https://agentic-patterns.com/patterns/rich-feedback-loops/)
 - [Graph of Thoughts](https://agentic-patterns.com/patterns/graph-of-thoughts/)
 
@@ -276,6 +287,25 @@ Examples:
 - [Lethal Trifecta Threat Model](https://agentic-patterns.com/patterns/lethal-trifecta-threat-model/)
 - [PII Tokenization](https://agentic-patterns.com/patterns/pii-tokenization/)
 - [Deterministic Security Scanning](https://agentic-patterns.com/patterns/deterministic-security-scanning-build-loop/)
+
+---
+
+## What the library learned in 2026
+
+The first version of this post was mostly about getting one agent loop to behave. The patterns added since then are about what happens next: agents that run for days, serve many customers, and act without someone watching.
+
+| The problem | The pattern |
+|---|---|
+| The agent that does the work also decides that it is done | [External Completion Arbiter](https://agentic-patterns.com/patterns/external-completion-arbiter/): something outside the agent decides |
+| A crash in the middle of a run repeats an email or a charge | [Durable Execution & Step Checkpointing](https://agentic-patterns.com/patterns/durable-execution-step-checkpointing/) |
+| You approve one action and a different one runs | [Exact-Action Authorization Binding](https://agentic-patterns.com/patterns/exact-action-authorization-binding/) |
+| One customer's data leaks through a shared cache or index | [Multi-Tenant Agent & Memory Isolation](https://agentic-patterns.com/patterns/multi-tenant-agent-isolation/) |
+| The agent says that it canceled the order, and it did not | [Trajectory & State-Invariant Evaluation](https://agentic-patterns.com/patterns/trajectory-and-state-invariant-evaluation/): grade the environment, not the answer |
+| Memory keeps the old fact next to the new one | [Memory Consolidation, Decay & Contradiction Resolution](https://agentic-patterns.com/patterns/memory-consolidation-decay-contradiction/) |
+| The code compiles and the page is still broken | [Rendered UI Finish Gate](https://agentic-patterns.com/patterns/rendered-ui-finish-gate/) |
+| The bill grew and nobody knows which work caused it | [Intent-Level Cost Attribution](https://agentic-patterns.com/patterns/intent-level-cost-attribution/) |
+
+The first row is the one to read first. Most of the others are the same idea applied to a different place: do not let the agent grade its own homework.
 
 ---
 
@@ -550,7 +580,7 @@ A practical security model for agentic systems: the risky overlap of
 
 If your agent has all three, prompt injection becomes a data breach waiting to happen.
 
-The production move is not "better prompting." It's removing at least one circle in any execution path:
+Better prompting won't fix that. Remove at least one circle in any execution path:
 
 * no external network egress
 * no direct access to secrets
@@ -586,10 +616,7 @@ To prevent hairballs:
 * require a human-owned design note for structural changes
 * prefer refactors that reduce surface area, not increase it
 
-Think of agents as a power tool:
-
-* they multiply your output
-* they also multiply your mistakes unless constrained
+Agents are a power tool. They multiply your output, and your mistakes too unless constrained.
 
 ---
 
@@ -597,7 +624,7 @@ Think of agents as a power tool:
 
 ### Step 1: Pick three patterns
 
-Don't adopt 113 patterns. Pick three that match your current pain.
+Don't adopt 201 patterns. Pick three that match your current pain.
 
 **If you're starting from copy/paste**
 
@@ -642,26 +669,22 @@ Your advantage isn't knowing a pattern name; it's knowing:
 
 ## Methodology and maturity (how to interpret the library)
 
-Not all patterns are equally validated. Treat maturity labels as guidance, and define criteria.
+Not all patterns are equally validated, so each one carries a status. The library uses four:
 
-A practical maturity rubric:
+| Status | What it means | Patterns |
+|---|---|---|
+| **proposed** | 0 or 1 public implementation | 55 |
+| **emerging** | 2 or more independent implementations, or 1 detailed production write-up | 89 |
+| **production** | proven in several independent production systems, with known failure modes | 41 |
+| **foundational** | the default choice whenever its conditions apply | 16 |
 
-* **proposed**: plausible, but limited evidence
-* **emerging**: at least one serious implementation write-up
-* **established**: multiple independent references and common usage
-* **validated-in-production**: public evidence of real deployments + observed failure modes
-* **best-practice**: convergent consensus across multiple credible sources
-
-If you're building production systems, bias toward:
-
-* established / validated / best-practice
-  and treat emerging patterns as experiments.
+If you build production systems, start with the 57 patterns in the last two rows. Treat the rest as experiments. That is most of the library, and I would rather say so than pretend that all 201 are proven.
 
 ---
 
 ## Conclusion: patterns don't ship, loops do
 
-The reason agentic work feels "magical" for some people and "useless" for others is rarely the model. It's the loop.
+When agentic work feels "magical" for some people and "useless" for others, the reason is usually the loop, rarely the model.
 
 Production agents need:
 
@@ -671,7 +694,7 @@ Production agents need:
 * safe tool boundaries
 * observability and stop conditions
 
-The 113 patterns in this library are a vocabulary and a toolbox. The real work is applying them to *your* constraints, *your* repo, and *your* risk tolerance.
+The 201 patterns in this library are a vocabulary and a toolbox. The real work is applying them to *your* constraints, *your* repo, and *your* risk tolerance.
 
 If you want a next step:
 
@@ -680,8 +703,6 @@ If you want a next step:
 * keep the diff small
 * enforce a real check
 * write down what broke
-
-That's how you move from demos to production.
 
 ---
 

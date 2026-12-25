@@ -1,7 +1,8 @@
 ---
 title: "The Real Bottleneck in AI Development: Humans"
-description: "Why the future belongs to agent orchestration, not faster typing."
+description: "Agents now run in parallel by the dozen, and people still review one result at a time. Three bets from 2025, checked in 2026."
 date: 2025-09-23
+updated: 2026-12-25
 tags: [AI, ORCHESTRATION, FUTURE, AGENTS]
 tldr: "We're transitioning from linear AI coding assistants to orchestrated agent systems. The future isn't about humans using AI tools--it's about humans orchestrating AI processes."
 draft: false
@@ -14,7 +15,9 @@ answers_questions:
   - How do you observe and manage complex multi-agent workflows?
 ---
 
-I've had a front-row seat to the AI orchestration challenge that most developers don't see coming.
+Humans are the bottleneck in AI development. An agent can write code faster than you can read it, and most workflows still run through one person who prompts, waits, and reviews.
+
+I wrote this in September 2025, when running several agents at once was a stunt. It is a menu option now, so I added [a check of my three bets](#december-2026-how-the-bets-look) at the end.
 
 Software development has a classic three-act structure. We're living through Act Two, and most people don't realize it yet.
 
@@ -51,11 +54,9 @@ graph LR
     B4 --> C1
 ```
 
-Most of the industry is still thinking in Act Two terms.
-
 ## The linear trap
 
-Current AI coding tools follow the same pattern: one human, one agent, one linear process. You prompt, the agent responds, you iterate. Even the most sophisticated tools, and I've worked with most of them over the past year in dev tools, operate within this single-threaded paradigm.
+Current AI coding tools follow the same pattern: one human, one agent, one linear process. You prompt, the agent responds, you iterate. Even the most sophisticated tools, and I've worked with most of them over the past year in dev tools, are single-threaded in this way.
 
 Humans are really bad at multitasking. I've lived through months of **Agent Maxing** (running as many agents and burning as many tokens as possible), but there's an upper limit and painful risk of burnout. It can be done, but it takes a special type of human effort.
 
@@ -80,13 +81,13 @@ graph TD
 
 ## Beyond human-scale processes
 
-From my work with engineering companies across B2C and B2B contexts, I've observed something consistent: development is never actually individual work. It's orchestrated process work: multiple people, steps, handoffs, verification loops.
+In the engineering companies I've worked with, B2C and B2B, development is never actually individual work. It's an orchestrated process: multiple people, steps, handoffs, verification loops.
 
 We have Kanban boards, JIRA workflows, code review processes, CI/CD pipelines, all attempts to systematize complexity beyond what any single person can manage. But these processes were designed for human constraints: limited working memory, sequential attention, communication overhead.
 
 What if we removed those constraints?
 
-Agent orchestration is more than "multiple AI assistants." It means rethinking development workflows for systems that can:
+Agent orchestration means rethinking development workflows for systems that can:
 - Process multiple contexts simultaneously
 - Maintain perfect working memory across tasks
 - Coordinate without communication overhead
@@ -131,16 +132,16 @@ Current single-agent tools sidestep this by keeping everything human-supervised.
 
 ## The orchestration infrastructure race
 
-This is where the industry gets interesting. Across AI development tools, we're seeing evolution from simple assistants to agent orchestration suites, at a development velocity unlike anything we've seen in dev tools.
+AI development tools are evolving from simple assistants to agent orchestration suites, faster than anything we've seen in dev tools.
 
-Leading platforms aren't just building faster autocomplete. They're building infrastructure for coordinated agent workflows:
+Leading platforms are building infrastructure for coordinated agent workflows:
 
 * **Multiple agents, isolated contexts**: parallel execution without collision, each agent working in separate contexts but coordinating through shared understanding.
 * **Plan-first architecture**: before any code changes, establish shared understanding of scope, requirements, verification criteria. Create a contract that multiple agents can execute against simultaneously.
 * **Observability throughout**: task dashboards showing real-time progress across parallel workstreams. Systems that explain what changed and why. Verification reports confirming each subtask meets its acceptance criteria.
 * **Interface evolution**: multiple interfaces reflecting different orchestration needs, from IDE extensions to standalone orchestration platforms. The interfaces will evolve, but the core insight about systematic process management remains.
 
-This isn't perfect yet; it's early-stage infrastructure for a future that most developers haven't internalized. But the architectural decisions across the industry reflect genuine understanding of the orchestration challenge.
+This is early-stage infrastructure and far from perfect. But the architectural decisions across the industry show that the builders understand the orchestration problem.
 
 ## Three bets that shape the future
 
@@ -157,11 +158,28 @@ Current AI coding tools require post-generation security review. Orchestrated sy
 
 ## Why orchestration matters
 
-The most forward-thinking teams in AI development have been building toward Act Three since day one. Their execution velocity and systematic approach to the observability problem suggest they understand the transition we're navigating.
+Some teams in AI development have been building toward Act Three since day one. They expect development teams to orchestrate AI processes rather than use AI tools, with compute that scales exponentially and human oversight that stays strategic rather than tactical.
 
-They're building toward a future where development teams orchestrate AI processes rather than use AI tools. Compute scales exponentially, human oversight stays strategic rather than tactical, and complexity multiplication creates genuine competitive advantages rather than just faster typing.
-
-It's still early. There's significant execution risk across the industry. The interfaces will evolve. But the fundamental insight about orchestration-first development feels directionally correct for the industry transition we're experiencing.
+It's still early. There's significant execution risk across the industry, and the interfaces will evolve. But orchestration-first development feels directionally correct.
 
 Most of the industry is still optimizing for Act Two. The teams preparing for Act Three will have exponential advantages when the infrastructure matures.
 
+## December 2026: how the bets look
+
+The tools for Act Three exist now. Claude Code lists [five ways to run agents in parallel](https://code.claude.com/docs/en/agents), and its [dynamic workflows](https://code.claude.com/docs/en/workflows) are built for dozens to hundreds of agents in one run. Amp shipped [spaces](https://ampcode.com/news/spaces) in November: one agent whose job is to start and coordinate other agents.
+
+| Bet from 2025 | What I see now |
+|---|---|
+| Process complexity will explode | Yes, with limits. A workflow runs up to 16 agents at a time by default, and Claude Code's agent teams are still experimental and off by default. |
+| Interfaces matter more than models | Half right. The interfaces did move up a level. But Amp, which hid the model on purpose, [brought back a model selector](https://ampcode.com/news/bye-bye-dial) in November, because the model also decides who pays. |
+| Security becomes systematic | Too early to call. Isolation got better, with separate worktrees and cloud sandboxes. Isolation is only a part of security. |
+
+The headline did not change. When Honeycomb moved its engineers to several agents at once, a growing number said that they were [losing track of the code their team was shipping](https://ampcode.com/notes/amp-at-honeycomb).
+
+Writing the code got cheap. Knowing what you shipped did not.
+
+## Related on this site
+
+- [The agentic AI handbook](/agentic-handbook): 201 patterns, with orchestration as the largest category.
+- [The orchestrated mind](/orchestrated-mind): the far end of this idea, and how much of it exists.
+- [Why AI code still needs human nudges](/nudges): what the human in the loop is for.
