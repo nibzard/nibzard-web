@@ -14,17 +14,15 @@ answers_questions:
   - "How do you stop AI from producing plausible but fragile fixes?"
 ---
 
-The interesting thing about Pretext is not text layout. It is the loop.
+The interesting thing about Pretext is the loop, not the text layout. I already wrote a broader version of that argument in [The Agent is The Loop](/theloop). What Pretext did was reinforce a stricter version of it, one that is much less romantic and a lot more useful.
 
-This is not some brand new revelation for me. I already wrote a broader version of that argument in [The Agent is The Loop](/theloop). What Pretext did was reinforce a stricter version of it, one that is much less romantic and a lot more useful.
-
-Pretext is, as [Cheng Lou described it](https://x.com/_chenglou/status/2037713766205608234?s=46&t=2kH6NEAzM04KicGZW68bSg), a fast, accurate, comprehensive text measurement algorithm in pure TypeScript that can lay out web pages without leaning on DOM measurement and reflow. You can see the actual work in the [Pretext repository](https://github.com/chenglou/pretext). Fine. That is the obvious part. The part I keep coming back to is what it shows about using AI coding agents on problems that are messy, empirical, and dangerously easy to overfit.
+Pretext is, as [Cheng Lou described it](https://x.com/_chenglou/status/2037713766205608234?s=46&t=2kH6NEAzM04KicGZW68bSg), a fast, accurate, comprehensive text measurement algorithm in pure TypeScript that can lay out web pages without leaning on DOM measurement and reflow. You can see the actual work in the [Pretext repository](https://github.com/chenglou/pretext). I keep coming back to what it shows about using AI coding agents on problems that are messy, empirical, and dangerously easy to overfit.
 
 A lot of AI coding talk still boils down to: pick a strong model, write a careful prompt, let it cook, then clean up whatever comes back.
 
 That can work on toy tasks. It falls apart once the real problem sits in the gap between "this should work" and "the browser still disagrees."
 
-Pretext feels like a better pattern. The architecture is pinned down. The engine gets measured against real browser behavior. Broad failures get cut into tiny repros. Mismatches get names. Most fixes do not survive. That, to me, is the useful part.
+Pretext feels like a better pattern. The architecture is pinned down. The engine gets measured against real browser behavior. Broad failures get cut into tiny repros. Mismatches get names. Most fixes do not survive.
 
 ## Start with a hard constraint
 
@@ -40,9 +38,7 @@ The stronger the invariant, the less room the model has to bluff.
 
 ## Give the model an oracle
 
-This is the second thing Pretext gets very right.
-
-It does not trust theory alone. It does not trust Unicode neatness. It definitely does not trust a demo that "looks fine on my machine." It checks itself against real browser behavior in Chrome, Safari, and Firefox.
+Pretext does not trust theory alone. It does not trust Unicode neatness. It definitely does not trust a demo that "looks fine on my machine." It checks itself against real browser behavior in Chrome, Safari, and Firefox.
 
 That changes the role of the model completely. The agent is no longer trying to derive the correct text engine from first principles. It is working inside an empirical loop: suggest a change, run the browser check, inspect the mismatch, keep it or throw it away.
 
@@ -58,7 +54,7 @@ A mismatch shows up in a big sweep? Good. Do not patch the sweep. Cut it down to
 
 AI agents are genuinely useful here. They are good at cranking through experimental chores: building a tiny probe page, running a narrow script, comparing extractors, sweeping five widths instead of five thousand, printing the first divergent line, summarizing what changed after a patch.
 
-That is the part people miss. When the question is fuzzy, the answer is usually not a bigger prompt. It is a smaller problem.
+When the question is fuzzy, the answer is usually a smaller problem, not a bigger prompt.
 
 ## Name the failure mode
 
@@ -72,21 +68,13 @@ Without that taxonomy, every red row looks like a request for more code. And the
 
 ## Use AI for throughput, not authority
 
-This is where I think a lot of teams still get confused. They want the model to be the principal engineer.
-
-That is not where the best leverage is.
-
-In a project like this, the agent is most useful as an engine for throughput. Let it build probes, wire diagnostics, run checks, compare outputs, refresh snapshots, and test narrow hypotheses quickly. That is already a lot.
+A lot of teams still want the model to be the principal engineer. In a project like this, the agent is most useful as an engine for throughput. Let it build probes, wire diagnostics, run checks, compare outputs, refresh snapshots, and test narrow hypotheses quickly. That is already a lot.
 
 But the acceptance standard has to come from somewhere sturdier than the model itself. In Pretext, that bar comes from the architecture and the browser oracle. The human still has to decide whether a fix is semantic or accidental, durable or flattering, broad or obviously overfit. That is basically the harness argument again, just in a harsher environment than the one I wrote about in [What Makes a Great Coding Agent](/great-coding-agent).
 
-That division of labor feels right to me. The agent speeds up the science. The human still owns the bar.
-
 ## Reject more than you keep
 
-One of the healthiest things about Pretext is how much of the work gets thrown away.
-
-That is not a side effect. That is the method.
+One of the healthiest things about Pretext is how much of the work gets thrown away. That is the method.
 
 The project tried things and dropped them: more runtime measurement in the hot path, larger correction schemes, broader shaping-aware experiments, local fixes that looked great until they hit a broader sweep. Good. That is how this kind of work should feel.
 
@@ -102,8 +90,6 @@ Pretext does not bet everything on one test. It has small invariant tests, brows
 
 That stack is what makes fast iteration safe. If all you have are unit tests, the model can satisfy them while drifting from reality. If all you have are benchmarks, it can chase the number while missing the behavior. If all you have is visual inspection, you will miss regressions until much later, usually after you have convinced yourself everything is fine.
 
-Layered validation is what lets you move quickly without kidding yourself.
-
 ## The real loop
 
 The common fantasy about AI coding is still something like:
@@ -116,8 +102,8 @@ Pretext points to a better loop:
 
 That is the part I would copy: the loop itself, not the specific text rules or the browser quirks.
 
-If I had to boil the whole thing down into one sentence, it would be this:
+In one sentence:
 
 > The AI does not make the engineering rigorous. The loop does.
 
-That is the part worth carrying into other projects. The model can help you run the loop faster, but it cannot replace the part that makes the loop trustworthy in the first place.
+The model can help you run the loop faster, but it cannot replace the part that makes the loop trustworthy in the first place.

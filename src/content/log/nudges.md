@@ -40,8 +40,6 @@ What AI misses:
 - The "why" behind coding principles
 - Context that extends beyond the current file
 
-The difference shows up immediately in real codebases.
-
 Ask AI to add user authentication to three different pages, and you can honestly expect to get three different implementations. Ask a human developer, and they'll create a reusable auth component first.
 
 AI sees the task. Humans see the system.
@@ -126,8 +124,6 @@ export const Footer = () => (
 import { Footer } from '../components/Footer'
 ```
 
-The AI solved the immediate problem. The human nudge solved the systemic problem.
-
 ## Pre-ship reality check
 
 Before accepting AI-generated code, run through this five-point checklist:
@@ -138,8 +134,6 @@ Before accepting AI-generated code, run through this five-point checklist:
 4. Check if it creates technical debt
 5. Ask: "Will future-me thank present-me for this?"
 
-This isn't about perfect code, it's about sustainable code.
-
 ## The collaboration sweet spot
 
 The most productive AI-assisted development happens when you:
@@ -149,18 +143,10 @@ The most productive AI-assisted development happens when you:
 - Review outputs with maintainability in mind
 - Iterate based on feedback rather than trying to perfect initial prompts
 
-AI handles the typing. You handle the thinking.
-
 ## What this means for your workflow
 
-The future of development is AI amplifying developers who know how to guide it effectively.
-
-The skill to develop is systems thinking.
-
-That means understanding when to let AI run freely and when to step in with strategic nudges, knowing which principles matter for your specific context, and building intuition for what makes code sustainable rather than just functional.
+The skill to develop is systems thinking. That means knowing when to let AI run freely and when to nudge it, knowing which principles matter for your context, and building intuition for what makes code sustainable rather than just functional.
 
 The developers who master this collaboration will build better software faster than either humans or AI could alone.
 
 The ones who don't will be debugging AI-generated spaghetti code for years to come.
-
-The choice is yours. Make it consciously.

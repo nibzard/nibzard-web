@@ -37,11 +37,9 @@ A recipe adapts to the project in front of it:
 
 > If the project uses layout A, write the file here. If layout B, there. If neither, ask. If a dependency is missing, install it using the detected package manager. If auth runs locally, load credentials from env. Then verify with the typechecker.
 
-That isn't a plugin. It's an installation script written in natural language, designed to be executed by an agent.
+It's an installation script written in natural language, for an agent to run.
 
 It works because agents can make judgment calls that conventional tooling can't. "Pick the right location based on project layout." "Don't improve this file; write it verbatim because it matches a published contract." "The user owns the provider lifecycle; this connector only adapts an already-initialized resource."
-
-Extensibility happens at the level of *project semantics*, not file copying.
 
 ## The connector as translator
 
@@ -62,8 +60,6 @@ Besides runtime code, a connector has another consumer: a *coding agent*. Markdo
 The registry doesn't need an npm package per provider. It can host agent instructions. A markdown file. A contract description. A set of steps.
 
 Instead of publishing `@acme/sandbox-adapter`, `@otherco/sandbox-adapter`, `@startup/sandbox-adapter` (each with their own package, versioning, compatibility matrix) you publish a recipe: "here's the `SandboxApi` contract, here's how to adapt any provider that matches this shape."
-
-One recipe, many providers. The agent handles local adaptation.
 
 ## Bring your own lifecycle
 
@@ -120,4 +116,4 @@ Without those constraints, you've just invented a very expensive way to write ba
 
 I keep coming back to this: the extension is the whole process. Understanding project structure, making local changes, installing dependencies, respecting auth models, choosing import paths, running verification, explaining next steps.
 
-A future connector registry isn't a package registry. It's a library of capability installation recipes. Plugins extend apps by adding code. Agent connectors extend apps by teaching agents how to adapt capabilities into the app's contracts. I think that distinction is worth getting right early.
+A future connector registry will be a library of installation recipes. Plugins extend apps by adding code. Agent connectors extend apps by teaching agents how to adapt capabilities into the app's contracts. I think that distinction is worth getting right early.

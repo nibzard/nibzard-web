@@ -17,19 +17,15 @@ answers_questions:
 
 I was staring at my server logs, watching as AI agents crawled my site alongside human visitors. They were all getting the same content, but they were consuming it differently. Humans wanted rich HTML with interactive components. AI agents wanted clean markdown they could parse efficiently.
 
-That's when I realized: content delivery architecture needed an upgrade for the AI era.
+So I changed how the site delivers content.
 
 ## The problem with traditional content delivery
 
-Most websites today make a fundamental mistake: they optimize content for one audience and hope others adapt. Either you serve beautiful HTML for humans (making AI parsing difficult) or you serve plain text for machines (making the human experience sterile).
-
-But what if you could serve the perfect format for each audience while maintaining complete content parity?
-
-Nothing is hidden: no restricted endpoints, no cloaking, just delivery based on what each visitor actually needs.
+Most websites today optimize content for one audience and hope others adapt. Either you serve beautiful HTML for humans (making AI parsing difficult) or you serve plain text for machines (making the human experience sterile).
 
 ## The dual-format solution
 
-My solution was surprisingly simple: serve the same underlying content in two different formats, letting each audience choose what works best for them.
+I serve the same underlying content in two different formats, letting each audience choose what works best for them.
 
 ### HTML version: the human experience
 
@@ -41,8 +37,6 @@ When you visit `/some-article`, you get:
 - Author bio with social links and newsletter signup
 - Interactive animated tags and smooth transitions
 - Beautiful typography and responsive design
-
-Everything you'd expect from a modern web experience.
 
 ### Markdown version: the AI experience
 
@@ -76,7 +70,7 @@ Each file includes rich metadata: title, description, date, tags, tldr, author, 
 
 ### The middleware magic
 
-The secret sauce is in the middleware (`src/middleware.ts`). It analyzes each request and decides the best format:
+The middleware (`src/middleware.ts`) analyzes each request and decides the best format:
 
 ```typescript
 const prefersMarkdown = isMdUrl ||
@@ -101,11 +95,11 @@ const posts = await getCollection('log', ({ data }) => {
 });
 ```
 
-This ensures consistency across all endpoints; no content accidentally slips through.
+No draft accidentally slips through.
 
 ## Accessibility and crawlability: no hidden content
 
-The principle is simple: everything is discoverable.
+Everything is discoverable:
 
 - HTML content: All `/{slug}` URLs with rich formatting
 - Markdown content: Direct access via `/{slug}.md` URLs
@@ -138,22 +132,18 @@ The core content is identical across both formats:
 | Markdown | AI metadata header | Machine-readable context |
 | Both | Author info, navigation, related posts | Complete information access |
 
-No content is restricted or hidden between formats. Every piece of information is available in both versions.
-
 ## Performance optimization
 
-The system includes smart caching:
+Caching works like this:
 
 - `Cache-Control: public, max-age=3600` for content
 - `Vary: Accept` for proper content negotiation
 - Build-time optimization with static generation
 - Dynamic content negotiation at request time
 
-This means fast delivery for humans and efficient parsing for AI agents.
-
 ## Standards compliance
 
-The implementation follows industry standards:
+The implementation follows:
 
 - HTTP Content Negotiation (RFC 7231)
 - llms.txt specification for AI-friendly content
@@ -163,7 +153,7 @@ The implementation follows industry standards:
 
 ## Why this matters for the AI era
 
-As AI agents become more sophisticated readers of web content, we need to rethink how we deliver information. The old model of "optimize for humans, let machines figure it out" is no longer sufficient.
+The old model of "optimize for humans, let machines figure it out" is no longer sufficient.
 
 AI agents need:
 - Clean, parseable content
@@ -177,13 +167,11 @@ Humans still need:
 - Rich media and visual design
 - Responsive, accessible experiences
 
-My architecture delivers both without compromise.
-
 ## Lessons learned
 
 ### Start with content parity
 
-The most important principle is identical core content across all formats. Don't create different information for different audiences. Create different presentations of the same information.
+Keep the core content identical across all formats. Change the presentation, never the information.
 
 ### Be explicit about format detection
 
@@ -199,15 +187,11 @@ Content negotiation can add complexity, but it shouldn't slow down delivery. Pro
 
 ## The future of content delivery
 
-This architecture also prepares for a future where content consumption is increasingly diverse and multi-format.
-
-Imagine:
+The same setup could later serve:
 - Voice assistants requesting structured data
 - AR/VR browsers needing spatial layouts
 - Educational platforms wanting curriculum-aligned content
 - Research tools requiring citation-ready formats
-
-By building a flexible content negotiation system now, you're future-proofing your content delivery strategy.
 
 ## Getting started
 
@@ -223,20 +207,14 @@ The code is all open source and the patterns are transferable to any static site
 
 ## Beyond technical architecture
 
-This approach also changes the relationship between content creators and their audiences.
-
 When you optimize for both humans and AI agents, you're forced to be more intentional about:
 - Clear structure and organization
 - Proper attribution and context
 - Consistent information delivery
 - Accessibility across different consumption methods
 
-These changes go beyond the technical. They make your content better for everyone, regardless of how they're accessing it.
+That makes your content better for everyone, however they access it.
 
 ## The human element
 
-This is still about connecting with people. Whether they're reading your content directly through a browser or having an AI agent summarize it for them, the goal is the same: share valuable ideas and insights.
-
-The architecture I've built removes the friction between these consumption methods. The same ideas, the same stories, the same insights, delivered in the format that works best for each reader, human or machine.
-
-And isn't that what the web has always been about? Making information accessible to everyone, in whatever way they need to consume it.
+This is still about connecting with people, whether they read your content in a browser or have an AI agent summarize it for them.

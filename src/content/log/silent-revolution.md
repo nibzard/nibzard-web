@@ -25,11 +25,9 @@ answers_questions:
   - How will AI agents reshape employment in the next 1-5 years?
 ---
 
-The boundaries between technical and non-technical roles are dissolving before our eyes.
+The line between technical and non-technical roles is dissolving. AI agents are going from coding assistants to autonomous digital workers, and that changes who can build software and how quickly.
 
-AI agents are evolving fast from coding assistants into autonomous digital workers, and that is changing how software gets built, who can build it, and how quickly ideas become reality.
-
-Based on insights from Replit CEO [Amjad Masad](https://x.com/amasad) and AI agent pioneer [Yohei Nakajima](https://x.com/yoheinakajima) at a recent [Village Global](https://www.villageglobal.vc/) event, here's what stands out about AI agents right now, and what it means for the future of building technology.
+Replit CEO [Amjad Masad](https://x.com/amasad) and AI agent pioneer [Yohei Nakajima](https://x.com/yoheinakajima) talked about this at a recent [Village Global](https://www.villageglobal.vc/) event. Here's what stands out.
 
 <div class="alert alert-warning">
   NOTE: This article was generated with assistance from Gemini 2.5 Pro and Claude 4 Sonnet with light human editing.
@@ -51,11 +49,11 @@ People think of computer use as something like an operator, but actually it is m
 That question goes to the agent, the agent formulates the searches in the form of tool calls. So it'll search the Web, it'll search some existing index or what have you, and it'll iterate until it's sort of satisfied with the amount of information that it gets, and then summarizes the output for you.
 </blockquote>
 
-What's remarkable is how quickly they're improving: the cycle time for meaningful capability jumps has compressed from years to months, sometimes weeks.
+Both are improving quickly: the cycle time for meaningful capability jumps has compressed from years to months, sometimes weeks.
 
 ## The coherence breakthrough no one is talking about
 
-The most underappreciated development in AI agents is their growing ability to maintain coherence over extended periods. This is the difference between a toy and a true collaborator.
+The most underappreciated development in AI agents is how much longer they can stay coherent.
 
 <blockquote class="featured-quote accent">
 Every seven months, we're actually doubling the number of minutes that the AI can work and stay coherent, and this is such a crucial thing for agents, because some tasks simply will need to take hours.
@@ -63,15 +61,13 @@ Every seven months, we're actually doubling the number of minutes that the AI ca
 
 Early AI agents would "glitch out" after just 3-5 minutes of work, sometimes literally "start talking in Chinese" as Amjad colorfully described. The latest models can maintain coherence for hours.
 
-That is a qualitative shift, and it enables entirely new categories of work.
+That makes entirely new categories of work possible.
 
 If this trend continues (recent developments suggest it might accelerate), we'll soon have agents that can work coherently for days or weeks on complex projects.
 
-The implications for complex, multi-stage knowledge work are profound.
-
 ## Who thrives in this new landscape? (not who you think)
 
-Perhaps the most counterintuitive insight is that technical expertise isn't the primary predictor of success with AI agents. The traits that matter most differ from what software development has traditionally valued:
+Technical expertise isn't the primary predictor of success with AI agents, which may be the most counterintuitive point here:
 
 <blockquote class="featured-quote primary">
 We've been at Replit thinking a lot about what makes a great Replit user. It's actually a very tough question, because if you try to split it by how technical it is, it's not clear-cut... We have doctors and nurses that are not very technical, but have obviously very intelligent, have good systems thinking capabilities, are able to kind of break down problems and have some amount of grit.
@@ -90,7 +86,7 @@ Being too technical can even be a disadvantage. Technical people often try to mi
 If you become a little too technical, they actually start to struggle to use the agent, because they're trying to force it to do certain technical decisions, whereas Replit agent is sort of programmed in a way to have more freedom.
 </blockquote>
 
-This inverts the traditional power dynamics in software development, where technical knowledge has been the primary gatekeeping mechanism.
+Technical knowledge used to be the main gatekeeper in software development. Here it can get in the way.
 
 ## The democratization is real (this time)
 
@@ -108,23 +104,23 @@ Or this example from a non-technical operations team member:
 One of my ops people who has no technical background, who was managing all of our data on Notion... built a custom dashboard that pulls in all the data from different parts of our Notion, like, into all the stuff that I need to see in one place.
 </blockquote>
 
-The barrier to entry for creating software has fallen dramatically, not through simpler programming languages or better IDEs, but through agents that can translate natural language intent into working code.
+The barrier to creating software has fallen dramatically because agents can turn a plain-language request into working code.
 
 ## The enterprise opportunity is bigger than anyone realizes
 
-While consumer applications get most of the attention, the enterprise impact of AI agents may be even more transformative. Consider these [real-world examples](https://x.com/billyjhowell/status/1927874359584051210):
+Consumer applications get most of the attention, but the enterprise impact of AI agents may be even bigger. Take this [real-world example](https://x.com/billyjhowell/status/1927874359584051210):
 
 <blockquote class="featured-quote secondary">
 Yesterday, I was looking at what I called an arbitrage opportunity—someone's company was quoted from NetSuite $150,000 to build a NetSuite extension. He decided to build it in Replit. It cost him $400, and he sold it to his employer for $32,000.
 </blockquote>
 
-That is a rewrite of the economics of enterprise software development. When the implementation cost of custom software drops by two orders of magnitude, what's worth building changes completely.
+When the implementation cost of custom software drops by two orders of magnitude, what's worth building changes completely.
 
 Every department with a workflow bottleneck now has the potential to solve it themselves rather than waiting for scarce engineering resources or expensive consultants.
 
 ## The moat question: where's the durable value?
 
-The question of where durable value will accrue remains open. Amjad's take on moats is clear-eyed:
+It's still an open question. Amjad on moats:
 
 <blockquote class="featured-quote accent">
 In Silicon Valley, the word moat is overloaded to the point that it's often useless. Sometimes people will say 'Our moat is X, Y, and Z,' and specifically they're saying we have a feature.
@@ -162,7 +158,7 @@ I don't know any robot mechanics, but I'm assuming there'll be plenty of those, 
 
 ## Where we go from here
 
-The AI agent revolution is already here. The most successful organizations will be the ones that:
+The most successful organizations will be the ones that:
 
 1. Recognize that systems thinking and problem formulation are now more valuable than implementation expertise
 
@@ -172,7 +168,7 @@ The AI agent revolution is already here. The most successful organizations will 
 
 4. Build a culture of grit: persistence through imperfect early drafts, toward increasingly capable solutions
 
-The ultimate competitive advantage won't be having the best AI; it will be having the best humans who know how to work with AI.
+The biggest advantage will come from having the best people who know how to work with AI, not from having the best AI.
 
 For individual professionals, the advice is simple: start building with AI agents now, even if the results are imperfect.
 

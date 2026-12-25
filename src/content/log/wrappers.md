@@ -17,9 +17,7 @@ answers_questions:
 
 While building a pile of personal autonomous loops, I kept coming back to the simplest version: [Looper](https://github.com/nibzard/looper).
 
-Not because it was the coolest one. Usually it wasn't.
-
-I kept coming back because it held up once the novelty wore off.
+It usually wasn't the coolest one, but it held up once the novelty wore off.
 
 These notes are mostly for me. I wanted one place I can come back to before I start the next loop project and talk myself into needless complexity again. But if you are building one too, treat this as both a memo and a prompt for a coding agent. When I say "build me a new loop," this is more or less what I mean.
 
@@ -64,9 +62,7 @@ That split is why the setup feels solid instead of spooky.
 
 The biggest mistake I see in autonomous wrappers is starting from the mental model of an ongoing chat.
 
-Great for humans. Bad for unattended automation.
-
-In an unattended loop, you do not want context accumulation, conversational drift, half-remembered instructions, or a process that has been "thinking" for three hours and is now operating on its own private mythology.
+That works for humans. In an unattended loop, you do not want context accumulation, conversational drift, half-remembered instructions, or a process that has been "thinking" for three hours and is now operating on its own private mythology.
 
 You want something you could explain to yourself half asleep:
 
@@ -86,8 +82,6 @@ If a run goes bad, you kill it.
 If the machine reboots, you recover from disk.
 
 If the model drifts, the drift dies with the process.
-
-It matters more than most people admit.
 
 ## Bash is the control plane
 
@@ -109,8 +103,6 @@ If I had to reduce the pattern to a handful of moving parts, I would keep the sa
    Paths for interrupted runs, malformed output, invalid state, or missing files.
 8. `completion logic`  
    The rule that says the loop is actually done.
-
-That's the engine.
 
 The domain bits are smaller than they look. You swap in a different task schema, different prompt text, different selection policy, maybe a few different hooks. The skeleton stays the same whether you are fixing bugs, triaging issues, drafting sections, or chewing through support queues.
 
@@ -202,11 +194,9 @@ You want two artifacts from every run:
 1. the raw event stream for debugging
 2. the canonical final message for state transitions
 
-That's why JSONL logs matter. Not for observability theater. For the very practical difference between "something weird happened" and "I know exactly which iteration lied to me."
+That's why JSONL logs matter. They are the very practical difference between "something weird happened" and "I know exactly which iteration lied to me."
 
 ## Build arrays, not strings
-
-This sounds like fussy Bash advice. It isn't.
 
 If you build one huge command string, quoting bugs will eventually eat you alive. Spaces in paths, optional flags, model arguments, prompt piping, shell escaping, all of it.
 
@@ -243,9 +233,7 @@ Normalize at the dispatcher layer. Let each runner speak its own dialect underne
 
 ## Validate before you mutate state
 
-The wrapper is not a passive log collector. It is the scheduler.
-
-So the wrapper, not the agent, decides whether a state transition is allowed.
+The wrapper is the scheduler. It decides whether a state transition is allowed, not the agent.
 
 The agent says what happened.
 
@@ -260,13 +248,7 @@ Only then should it touch the task file.
 
 Keep that separation. Otherwise the control plane starts leaking into the model and you end up trusting the most failure-prone part with the most sensitive job.
 
-The right split is simple:
-
-- the agent reports
-- the wrapper validates
-- the wrapper applies
-
-Deterministic state mutation is what makes loops resumable instead of mystical.
+Deterministic state mutation is what makes loops resumable.
 
 ## Recovery is part of the product
 
@@ -291,9 +273,7 @@ So build the recovery paths before you need them:
 - Cap iterations and retries.
 - Add an explicit final review pass and a real done marker.
 
-You feel the difference fast. One is a neat demo. The other is something you will trust while you go make coffee.
-
-A loop that only works while you are watching it is not autonomous. It is just a brittle demo with better branding.
+Then you can trust it while you go make coffee. A loop that only works while you are watching it is a brittle demo with better branding.
 
 ## The whole shape is small
 
@@ -332,15 +312,11 @@ while true; do
 done
 ```
 
-Not some giant orchestration framework.
-
 It's just a deterministic loop with a replaceable worker.
-
-Which is exactly why it keeps working.
 
 ## Reuse the engine, swap the domain
 
-This is the part future-me keeps forgetting, so I am writing it down as bluntly as possible.
+Future-me keeps forgetting this, so I am writing it down as bluntly as possible.
 
 Do not reinvent the loop for every new project.
 
@@ -365,8 +341,6 @@ Customize these parts:
 - completion criteria
 - external hooks
 
-That's really it.
-
 The same wrapper pattern can drive autonomous feature work, bug-fix queues, article drafting, inbox triage, support ticket processing, documentation migrations, review queues, and refactor campaigns.
 
 I know that because I have used it that way.
@@ -379,17 +353,7 @@ The durable pattern is not "use AI in Bash." It is: use Bash as the deterministi
 
 Every time I get tempted to build something more ornate, I end up back here.
 
-One task.
-
-Fresh process.
-
-JSON contract.
-
-Deterministic state apply.
-
-Recovery.
-
-Done condition.
+One task, a fresh process, a JSON contract, deterministic state apply, recovery, and a done condition.
 
 Usually that's enough to build the next loop.
 

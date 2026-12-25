@@ -14,19 +14,17 @@ answers_questions:
   - What patterns make content more likely to be mentioned by LLMs?
 ---
 
-Something fundamental has changed in how content gets discovered.
-
-Across ChatGPT, Claude, and Perplexity, I've observed how AI models answer questions about developer tools, AI agents, and technical solutions. Traditional SEO success doesn't predict what gets cited anymore.
+I've been watching how ChatGPT, Claude, and Perplexity answer questions about developer tools, AI agents, and technical solutions. Traditional SEO success doesn't predict what gets cited anymore.
 
 The models aren't ranking pages. They're **citing** specific sources as raw material for synthesized answers. Some content becomes the go-to reference, while other well-optimized content remains invisible.
 
-This isn't SEO anymore. I call it **mention engineering**: the content-side cousin of prompt engineering. Just as prompt engineers craft inputs to get better outputs from AI, mention engineers craft content that becomes the ideal citation material for AI models.
+I call this **mention engineering**: the content-side cousin of prompt engineering. Prompt engineers craft inputs to get better outputs from AI. Mention engineers craft content that AI models want to cite.
 
-The patterns below aren't theoretical strategies. They're behaviors observed from analyzing AI responses across different platforms.
+The patterns below come from analyzing AI responses across those platforms.
 
 ## The mention stack
 
-One mental model emerges from analyzing AI behavior: **The Mention Stack**, three layers that determine whether your content becomes citation material.
+I think of it as **The Mention Stack**, three layers that determine whether your content becomes citation material.
 
 1. **Accessibility**: Can the AI find and read your content?
 2. **Attributability**: Can the AI safely cite you without hallucinating or looking wrong?
@@ -36,9 +34,9 @@ Every pattern below maps to one of these layers.
 
 ## Pattern 1: citations flow to embedded brand proof
 
-The first observation: AI models prefer content where the brand name and the proof point are inseparable.
+AI models prefer content where the brand name and the proof point are inseparable.
 
-The content that gets cited most often isn't the best-written or the most comprehensive. It's structured like this:
+The content that gets cited most often is structured like this:
 
 "Cursor's agent generated 2,500 lines of production code for [company] in under an hour."
 
@@ -46,30 +44,28 @@ Not like this:
 
 "Our agent can write complete features autonomously."
 
-In the first example, you can't extract the proof without the brand name. The citation is the attribution. When AI models synthesize answers, they're pulling these self-contained brand-proof units wholesale.
-
-These are called "citation hooks": content fragments designed to travel intact through AI synthesis.
+In the first example, you can't extract the proof without the brand name. When AI models synthesize answers, they pull these units wholesale. These are called "citation hooks": content fragments designed to travel intact through AI synthesis.
 
 ## Pattern 2: crawler visibility became a strategic choice
 
-The second observation: companies that get mentioned most have made deliberate decisions about crawler visibility.
+Companies that get mentioned most have made deliberate decisions about crawler visibility.
 
-Looking at brands that appeared frequently in AI citations, crawler access was never accidental. Some explicitly whitelisted AI crawlers. Others left them open by default. But the decision was conscious.
+For the brands that appeared frequently in AI citations, crawler access was never accidental. Some explicitly whitelisted AI crawlers, and others left them open by default, but the decision was conscious.
 
-Brands absent from AI answers often had blocked crawlers months earlier, usually at Legal's request to protect IP. They were invisible by design, without realizing the strategic implications.
+Brands absent from AI answers often had blocked crawlers months earlier, usually at Legal's request to protect IP. They were invisible by design, and didn't realize it.
 
 This is what I call the **visibility spectrum**: a choice between two positions:
 
 - **Maximum exposure**: Feed the models, become citation material, give away IP
 - **Maximum protection**: Block crawlers, protect IP, disappear from AI answers
 
-What's striking is how few teams realize they're making this choice. Most crawler blocks happen at the infrastructure level without cross-functional alignment. The companies winning at mention engineering coordinate between Legal, Growth, and Product before setting crawler policies.
+Few teams realize they're making this choice. Most crawler blocks happen at the infrastructure level without cross-functional alignment. The companies winning at mention engineering coordinate between Legal, Growth, and Product before setting crawler policies.
 
 ## Pattern 3: AI models extract atomic context nodes
 
-Third observation: AI models don't cite pages. They extract self-contained fragments.
+AI models don't cite pages. They extract self-contained fragments.
 
-Analyzing cited content shows AI models pull paragraph fragments, tables, and answer blocks completely out of context. Long-form content rarely appears intact. Instead, AI models extract what I call **atomic context nodes**: standalone units that make sense without surrounding text.
+They pull paragraph fragments, tables, and answer blocks completely out of context. Long-form content rarely appears intact. Instead, AI models extract what I call **atomic context nodes**: standalone units that make sense without surrounding text.
 
 The best insight buried deep in a paragraph has low mention frequency. The same insight formatted as a callout or standalone paragraph appears far more often.
 
@@ -90,23 +86,23 @@ The second format survives recontextualization. The first doesn't.
 
 ## Pattern 4: LLM recall rate is the new ranking metric
 
-Fourth observation: mention frequency across AI platforms has become a measurable business metric.
+How often AI platforms mention you is now something you can measure.
 
 Traditional analytics track keyword rankings and SERP features. Those metrics still exist, but they no longer predict business impact. What matters now is **LLM recall rate**: how often your brand appears when relevant queries run across ChatGPT, Claude, Perplexity, and Google AI Mode.
 
 Brands with high recall rates appear in 60-80% of relevant AI-generated answers. Brands with low recall might appear in 5-15%, despite strong traditional SEO performance.
 
-The gap suggests AI models have preferences. They favor certain sources over others, even when multiple sources contain similar information.
+The gap suggests AI models favor certain sources over others, even when multiple sources contain similar information.
 
 Tracking recall rate requires monitoring AI platforms systematically, essentially building dashboards that answer "where are competitors mentioned but we're invisible?" Those gaps become the content and PR roadmap.
 
-This isn't speculation anymore. Companies are building internal tools to track mention frequency across platforms, treating it like they once treated Google rankings.
+Companies are building internal tools to track mention frequency across platforms, treating it like they once treated Google rankings.
 
 ## Pattern 5: conversational query patterns replaced keyword targeting
 
-Fifth observation: AI citations favor content that answers constraint-heavy, contextual questions.
+AI citations favor content that answers constraint-heavy, contextual questions.
 
-Traditional SEO targets keywords like "AI coding assistant" or long-tail variations. But analyzing how people actually query AI models reveals different patterns. They ask questions like:
+Traditional SEO targets keywords like "AI coding assistant" or long-tail variations. But people ask AI models questions like:
 
 "What's the best AI coding agent for refactoring legacy Python codebases with complex dependency chains and minimal test coverage?"
 
@@ -114,15 +110,13 @@ These queries include constraints, context, technical requirements, and workflow
 
 Content that gets cited most often directly addresses **conversational query patterns**: questions that sound like how developers actually talk.
 
-The shift reveals why traditional keyword research no longer predicts AI citation behavior. AI models seek pages that match the full query context, not just the core keyword. Content optimized for "AI coding assistant" loses to content answering "AI agent for refactoring Python + legacy code + minimal tests."
+This is why traditional keyword research no longer predicts AI citations. AI models seek pages that match the full query context, not just the core keyword. Content optimized for "AI coding assistant" loses to content answering "AI agent for refactoring Python + legacy code + minimal tests."
 
-This explains the citation advantage some brands have: they're writing for how developers ask questions, not how they type keywords.
+Some brands get cited more because they write for how developers ask questions, not how they type keywords.
 
 ## Pattern 6: specificity beats comprehensiveness
 
-Sixth observation: narrow, deep pages get cited far more than broad, comprehensive ones.
-
-Traditional content strategy builds comprehensive hub pages: one "Features" page, one "Integrations" page, one "Use Cases" page. But analyzing citation patterns shows AI models consistently favor narrow, specific pages over comprehensive ones.
+Traditional content strategy builds comprehensive hub pages: one "Features" page, one "Integrations" page, one "Use Cases" page. But narrow, deep pages get cited far more than broad ones.
 
 Query: "Which AI coding agents support autonomous test generation for React components with TypeScript?"
 
@@ -139,7 +133,7 @@ This architectural choice (many narrow pages versus few comprehensive ones) appe
 
 ## Pattern 7: AI models cite low-risk authority signals
 
-Seventh observation: content with clear authority signals gets cited more in high-stakes technical domains.
+Content with clear authority signals gets cited more in high-stakes technical domains.
 
 LLMs appear risk-averse when synthesizing answers about topics where wrong information could break production systems or compromise security. In these domains, citation patterns strongly favor content with explicit authority signals.
 
@@ -163,11 +157,9 @@ Other high-value authority signals in cited content:
 - Security audit results
 - Named engineers with systems they built
 
-This pattern suggests AI models perform implicit risk assessment when selecting sources. Content that makes attribution easy and reduces liability gets preferentially cited.
+This suggests AI models do some implicit risk assessment when they select sources.
 
 ## The governance question
-
-One pattern worth noting: mention engineering isn't just a marketing function anymore.
 
 The companies doing this well have cross-functional teams making decisions that used to live entirely in SEO departments. When crawler visibility is a C-level choice, when Legal needs to weigh in on what content gets fed to models, when Product teams design information architecture for AI citation, that's a different organizational structure.
 
@@ -175,20 +167,12 @@ There's also the question of whether brands should even want to be the raw mater
 
 Some companies are betting that brand presence in AI answers is worth more than the lost traffic. Others are blocking crawlers and accepting invisibility. Neither position seems obviously right yet.
 
-Beyond content strategy, this is about how companies position themselves in an ecosystem where AI models become the primary interface to information.
-
 ## The technical foundation
 
-While this analysis focuses on patterns and strategy, implementing these changes requires proper technical infrastructure. Content needs to be accessible and well-structured for AI crawlers to consume effectively.
-
-For the technical implementation of serving AI-optimized content formats, check out the guide on [Serving Humans and AI Through Content Negotiation](/architecture), which covers the architecture for dual-format content delivery.
+Content also needs to be accessible and well structured for AI crawlers. For the implementation, see [Serving Humans and AI Through Content Negotiation](/architecture), which covers the architecture for dual-format content delivery.
 
 ## What this means
 
-The shift from SEO to mention engineering is structural, not cosmetic. Success used to mean ranking high and getting clicks. Now it means being the source that AI models cite by name when synthesizing answers.
+Success used to mean ranking high and getting clicks. Now it means being the source that AI models cite by name when synthesizing answers.
 
-The patterns above are observations about what's already happening, not strategies to implement. AI models have preferences. They favor certain content structures, certain authority signals, certain levels of specificity. The question is whether to adapt to those preferences or remain invisible.
-
-The models are already reading your content and making decisions about you. Those decisions are shaping what users learn about your brand, your product, your space.
-
-You can engineer for those decisions, or let them happen by default.
+The models are already reading your content and making decisions about you. Those decisions shape what users learn about your brand and your product. You can engineer for those decisions, or let them happen by default.

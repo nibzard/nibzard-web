@@ -37,7 +37,7 @@ fn updateFREParameters(self: *TrueFrontierReductionEngine) void {
 }
 ```
 
-No runtime overhead, no memory allocations, just mathematical computation translated directly to machine code.
+No runtime overhead, no memory allocations.
 
 ## Key implementation decisions
 
@@ -178,7 +178,7 @@ The automatic selection heuristic helps but isn't perfect. Profile your specific
 
 ## Conclusion
 
-FRE represents meaningful progress on a fundamental problem. The implementation required solving practical issues the paper didn't address, but the theoretical foundation is sound.
+FRE is real progress on an old problem. The implementation required solving practical issues the paper didn't address, but the theoretical foundation is sound.
 
 For large sparse graph workloads, the performance improvement is substantial and measurable. The algorithm deserves wider adoption in graph processing systems.
 

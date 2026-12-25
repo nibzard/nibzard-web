@@ -24,7 +24,7 @@ Around the same time, I had a great chat with [Geoffrey Huntley](https://ghuntle
 
 In September, when [Z.ai released GLM-4.5](https://z.ai/subscribe?ic=61HSE9HVY6) (referral link that feeds my loops), I built `loop.sh`: the first version of a simple looping script that used skills to move work forward. It worked, but it was still missing something.
 
-Now, with **Codex 5.2 in xhigh mode**, everything clicked. The new Looper is built entirely around it: observability through logs, traceability through a JSON task list, and script flags for tail and status. It's an auditable workflow, not just an autonomous coder.
+Now, with **Codex 5.2 in xhigh mode**, everything clicked. The new Looper is built entirely around it: observability through logs, traceability through a JSON task list, and script flags for tail and status. You can audit the whole workflow.
 
 Look, I know how this sounds. Others are off building entire orchestration systems. Steve Yegge's Gas Town is basically Kubernetes mated with Temporal, with seven worker roles, a tmux UI, and concepts called "Beads" and "Molecules." It's designed for running 20–30 Claude Code instances at once. That's cool, but I wanted something very simple: true to the rough idea of just running a loop, but with some fancy bells and whistles.
 
@@ -34,11 +34,11 @@ Other companies are building their own harnesses too: Charm's [Crush](https://gi
 
 Most AI coding tools give you a chatty assistant that's helpful but forgetful, that re-explains context you've already established, that drifts when tasks get complex.
 
-I wanted something else. So I built Looper.
+So I built Looper.
 
 ## What Looper actually is
 
-At its core, Looper is a tiny bash wrapper around Codex that enforces a strict loop:
+Looper is a tiny bash wrapper around Codex that enforces a strict loop:
 
 - **One task per iteration**: no partial work, no multitasking, no drift
 - **JSON backlog as source of truth**: the plan and the audit surface are the same file
@@ -56,8 +56,6 @@ When you're juggling two dozen Claude Code instances, you can't actually follow 
 
 I want to move at a speed where I can *still intervene* while the system runs in complete autonomy. A day or two for a project? That's bearable. It gives me space to do other stuff, let Looper chug away, and check in periodically with enough context to redirect if needed. If it's been coding for 48 hours and I realize the direction is wrong, I can stop it and pivot. It hasn't gone so far that everything is a loss.
 
-Slow enough to follow. Fast enough to ship.
-
 This speed mirrors the **flow state** formula: too fast causes anxiety and loss of control; too slow causes boredom and disengagement. A successful looper keeps the challenge level just barely above your ability to intervene manually, which is precisely where optimal experience lives.
 
 ## Why a backlog changes everything
@@ -66,7 +64,7 @@ This speed mirrors the **flow state** formula: too fast causes anxiety and loss 
 Most AI tools make you the bottleneck—constantly feeding them the next instruction. A backlog removes you from the critical path.
 </blockquote>
 
-Here's the problem with free-form AI coding: you become the project manager. You're breaking down tasks, checking completeness, deciding what's next. The AI is smart, but you're doing the orchestration.
+In free-form AI coding, you become the project manager. You're breaking down tasks, checking completeness, deciding what's next. The AI is smart, but you're doing the orchestration.
 
 A backlog inverts this. The AI pulls tasks, completes them, and then, crucially, *runs a review pass* that either adds new work or marks the project complete.
 
@@ -95,15 +93,11 @@ When every task is explicit and every update flows through a schema, you get tra
 
 You can always answer: what changed, why, and in which iteration?
 
-It's honest.
-
 ## From prototype to production
 
 The first Looper prototype was built with Claude. You can see the [original gist here](https://gist.github.com/nibzard/a97ef0a1919328bcbc6a224a5d2cfc78). The [live repo is on GitHub](https://github.com/nibzard/looper).
 
 I wrapped the release flow into a project skill and a helper script so the whole process is repeatable: test, bump version, tag, push, publish release, update the Homebrew formula.
-
-Because production is what you ship, not what you demo.
 
 ## What this all means
 
@@ -113,15 +107,11 @@ If you're building with AI, don't give it free-form leeway. Give it:
 - **A schema**: so the updates are mechanical
 - **A review gate**: so completion is honest
 
-Looper is the smallest working proof that this style is not only possible, it's reliable.
-
-The magic is in the constraints.
+Looper is the smallest working proof that this style is reliable.
 
 ## What's next: model interleaving
 
-It's increasingly clear that **iteration beats perfection**.
-
-A non-SOTA model that can iterate will outperform a SOTA model that can't. The loop matters more than the model.
+**Iteration beats perfection.** A non-SOTA model that can iterate will outperform a SOTA model that can't. The loop matters more than the model.
 
 [GLM-4.7](https://z.ai/subscribe?ic=61HSE9HVY6) (referral link) is impressive: the speed, the interleaved thinking pattern, the token efficiency. I'm adding a feature to let you choose: use GLM for task iterations, then run the review pass with Codex xhigh.
 
@@ -131,7 +121,7 @@ Cursor 2.0's multi-model ensemble approach points the same way: **combining pred
 
 The future of Looper is multiple models, interleaved strategically, each covering the others' weaknesses.
 
-Because reliability comes from having the best *system*, not the best model.
+Reliability comes from having the best *system*, not the best model.
 
 ## Looper Go: the next iteration
 

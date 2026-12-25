@@ -30,9 +30,7 @@ The wrong response is to grip harder. Disequilibrium isn't stress to manage; it'
 
 ## AI amplifies everything, including your bottlenecks
 
-Most people talk about AI like it's a better hammer. A better hammer makes you hit nails faster.
-
-But that's not what's happening. AI is turning effort into a **multiplier**, in a concrete sense: you can now run more experiments per week, explore more branches of a decision tree, and ship more variants of a thing.
+Most people talk about AI like it's a better hammer that makes you hit nails faster. I think AI is turning effort into a **multiplier**, in a concrete sense: you can now run more experiments per week, explore more branches of a decision tree, and ship more variants of a thing.
 
 And when you multiply, you don't just get "more good." You get more *bad* (faster mistakes), more *noise* (more output that feels like progress), more *fragility* (more surface area), more *variance* (wildly different outcomes from similar inputs).
 
@@ -53,7 +51,7 @@ Most teams are still running ["assistant era"](/ai-bottleneck) processes with ["
 
 In the assistant era, you're still doing the work. AI is a power tool: one human, one agent, one linear process. In the orchestration era, you're designing the system that does the work. AI is labor.
 
-That's a psychological shift as much as a technical one. And it explains why so many companies feel "stressed" around AI. They're trying to bolt on assistants while still running assistant-era processes: human-sized sprints, human-sized reviews, human-sized planning. Meanwhile, the work is trying to become parallel.
+That explains why so many companies feel "stressed" around AI. They're trying to bolt on assistants while still running assistant-era processes: human-sized sprints, human-sized reviews, human-sized planning. Meanwhile, the work is trying to become parallel.
 
 When code is "cheap" in the new sense, when you can get a working feature stub in a day instead of a month, something else happens. The team doesn't ship 10× faster. They ship maybe 2× faster. Or they ship 10× more stuff but only 1× more *impact*.
 
@@ -77,13 +75,11 @@ We live inside translation gaps:
 
 In older eras, you could be bad at translation and still survive because the environment changed slowly. Misunderstandings had time to heal. In disequilibrium, misunderstandings compound.
 
-Strip away the metaphors and the core niche is simple: **build translators that let you move at the new speed without becoming fragile**.
+So the niche is to **build translators that let you move at the new speed without becoming fragile**. It's also why ["anti-playbooks"](/anti-playbook-ai-dev-tools-growth-strategy) are emerging: playbooks are basically translation layers for stable markets, and stable markets are not what we have.
 
-That's a market niche. It's also a strategy. And it's why ["anti-playbooks"](/anti-playbook-ai-dev-tools-growth-strategy) are emerging: because playbooks are basically translation layers for stable markets, and stable markets are not what we have.
+When AI is involved, the gap between users and approvers widens. Usage is easier (so more people try), but the downside is scarier (because the system can act, not just suggest). So the most important GTM move is **trust design**, not a funnel.
 
-When AI is involved, the gap between users and approvers widens. Usage is easier (so more people try), but the downside is scarier (because the system can act, not just suggest). So the most important GTM move isn't a funnel. It's **trust design**.
-
-Trust design is measurable value quickly, clear boundaries, visible failure modes, reliable curves. In the agent era, your competitor is not "another tool." Your competitor is the default: "we don't need this, and it might leak our code."
+Trust design is measurable value quickly, clear boundaries, visible failure modes, reliable curves. In the agent era, your competitor is the default: "we don't need this, and it might leak our code."
 
 ## Building reliable curves
 
@@ -109,10 +105,6 @@ Many companies built in stable times struggle because their processes assume sta
 
 In stable worlds, incumbents win. In disequilibrium, speed wins, because disequilibrium makes the world plastic.
 
-Plastic worlds reward speed, translation, loops, trust, assurance. The winners won't be the ones with the best models. They'll be the ones who enable speed *without becoming fragile*.
+The winners will be the ones who enable speed *without becoming fragile*, not the ones with the best models.
 
-If you feel overwhelmed, it doesn't mean you're failing.
-
-It means you're awake.
-
-And if you read this far, you're exactly the kind of founder who should [talk to Disequi](https://disequi.com/).
+If you feel overwhelmed, it means you're awake. And if you read this far, you're exactly the kind of founder who should [talk to Disequi](https://disequi.com/).

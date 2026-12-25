@@ -17,7 +17,7 @@ answers_questions:
 
 Everyone building agents asks the same thing first: which model should I use?
 
-Wrong first question. Understandable, but wrong.
+Understandable, but it's the wrong first question.
 
 I build browser agents. I also ask this question more often than I should. It feels productive. You look at the board, find the current winner, plug it in, and pretend you made an architecture decision.
 
@@ -48,13 +48,13 @@ That stuff is the agent. The model is inside the loop. The loop is the product.
 
 ## What the benchmark screenshot hides
 
-This is the thing benchmark screenshots mostly hide from you. You see "82% on OSWorld" and your brain files it as: *model X is 82% good.*
+You see "82% on OSWorld" and your brain files it as: *model X is 82% good.*
 
 Nope.
 
 It's model X, inside harness Y, on task set Z, scored by methodology Q, on some date, with some source, probably with a few caveats hiding in a PDF nobody read. Change any one of those and the 82 becomes a different number.
 
-This is why the same model can show up multiple times on the same leaderboard with different scores. People flag this as an error. It's not. It's the most honest thing on the page. That's the harness talking.
+This is why the same model can show up multiple times on the same leaderboard with different scores. People flag this as an error, but it's the most honest thing on the page. That's the harness talking.
 
 "Which model is best?" is usually a cope question. It sounds concrete because model names are concrete. Claude this, GPT that, Qwen something, Gemini something, whatever is winning the timeline this week.
 
@@ -64,8 +64,6 @@ The only benchmark that gets a vote is your own workflow.
 
 ## The practical version
 
-So the practical version is:
-
 **Find the benchmark that looks like your work.** Not the biggest number. The closest work.
 
 **Read how it scores a pass.** "Pass" is not a universal word. It barely means the same thing across rows.
@@ -74,7 +72,7 @@ So the practical version is:
 
 **Then run your own agent and watch where it breaks.**
 
-That last part is the actual work. Annoying, I know. Would be much nicer if a leaderboard could absolve us from thinking. It can't.
+Annoying, I know. Would be much nicer if a leaderboard could absolve us from thinking. It can't.
 
 A leaderboard can orient you. It can show what has been pulled off, by whom, under what conditions. It can save you from 15 tabs of model cards, papers, launch posts, Discord screenshots, and random benchmark archaeology. But it cannot tell you what survives contact with your production loop.
 
@@ -104,8 +102,6 @@ One result did jump the line for launch: Claude Opus 4.8 hit #1 on OSWorld at 83
 The leaderboard is not the answer. It's a map of where to start digging.
 
 Use it to orient. Use it to see which harnesses are working. Use it to understand where the field is moving. Then go break your own thing on real work.
-
-That's where the useful numbers are.
 
 ---
 

@@ -34,7 +34,7 @@ Four of them, specifically.
 
 An agent can write a feature. Can it write a *correct* feature? Not "compiles and tests pass" correct. Correct for edge cases you haven't thought of, for users who do things you'd never do, for failure modes that only show up at 3am on a Saturday.
 
-Here's the thing about agent-written tests: they share the same blind spots as the code. The agent imagines a happy path, writes the code for it, then writes tests that confirm the happy path works. Everything is green. The PR gets merged. Then a user hits the edge case nobody modeled, and the system breaks in exactly the way the tests were designed not to catch.
+Agent-written tests share the same blind spots as the code. The agent imagines a happy path, writes the code for it, then writes tests that confirm the happy path works. Everything is green. The PR gets merged. Then a user hits the edge case nobody modeled, and the system breaks in exactly the way the tests were designed not to catch.
 
 I've seen this enough times now that it doesn't surprise me anymore. What surprises me is how *convincing* the green test suite looks right up until it doesn't matter.
 
@@ -48,7 +48,7 @@ You know this from human codebases. Legacy code, different authors, shifting req
 
 Agents make it worse because they're fast and they don't have architectural taste. An agent asked to add caching will add the best caching layer for *this module*, blissfully unaware that three other modules already have caching layers implemented three different ways. Locally optimal, globally incoherent. The codebase works today. Six months from now, nobody can reason about it.
 
-I think the answer is that the architect agent becomes the most important role. Not the agent that writes code. The one that *rejects* code. It maintains a living architecture doc, reviews every PR at the system design level, and pushes back when a worker agent introduces a fourth way to do something you already do three ways.
+I think the answer is that the architect agent becomes the most important role: the one that *rejects* code. It maintains a living architecture doc, reviews every PR at the system design level, and pushes back when a worker agent introduces a fourth way to do something you already do three ways.
 
 Encoding architectural taste is genuinely hard. I don't want to hand-wave that. But the cost of *not* encoding it compounds in ways you don't notice until the codebase is a mess and everyone's afraid to touch anything.
 

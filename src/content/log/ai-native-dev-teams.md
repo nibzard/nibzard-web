@@ -72,9 +72,7 @@ The biggest gains for AI-native teams right now are usually not in greenfield co
 - generating documentation
 - assembling known-good components from stable building blocks
 
-Software delivery is mostly not typing code.
-
-It is taking ambiguity and turning it into coordinated action. Agents are already pretty good at that layer when the inputs have enough structure.
+Software delivery is mostly taking ambiguity and turning it into coordinated action, not typing code. Agents are already pretty good at that layer when the inputs have enough structure.
 
 It also explains why you get the same split reaction to AI on different teams.
 
@@ -89,9 +87,7 @@ It's not the "fully autonomous software engineer" story. Fine by me. It is much 
 
 ## Make the work legible
 
-Once you stop chasing the demo, the requirements get boring in a very useful way.
-
-You want the model inventing less, not more.
+Once you stop chasing the demo, the requirements get boring in a very useful way. You want the model inventing less, not more.
 
 One workshop line captured the sequencing well: "AI can assemble it like LEGO after that."
 
@@ -129,9 +125,7 @@ Bad move.
 
 In the workshops, there was pushback on automating requirement intake too aggressively, and the pushback was right. If you remove the human layer too early, you do not just optimize the process. You make the service worse.
 
-Clients are not paying for pure throughput.
-
-They are paying for translation, confidence, framing, tradeoff navigation, and trust.
+Clients are not paying for pure throughput. They are paying for translation, confidence, framing, tradeoff navigation, and trust.
 
 One line I wrote down was blunt and exactly right: "Why am I paying you? I want that human connection."
 
@@ -174,11 +168,7 @@ The boring order is still the right order:
 
 If you skip the early layers, the later layers do not become autonomous. They become chaotic.
 
-And that leads to the real organizational question. It is not only "How do we get people to coordinate better?" anymore. It is also "How do we make the work machine-legible without making it dead?"
-
-That's the design problem.
-
-Not "Which model should we use?"
+The organizational question used to be "How do we get people to coordinate better?" Now it is also "How do we make the work machine-legible without making it dead?"
 
 Model choice matters. But it sits downstream of the operating system around it.
 
@@ -195,5 +185,3 @@ You have model access.
 The teams that win here will not be the ones with the best autonomous demos. They will be the ones willing to do the less glamorous work first.
 
 AI is not a substitute for operational clarity. It is the thing that exposes where you do not have it.
-
-And if a team is willing to do that work, the upside is real. Not because the model got magical. Because the organization finally became legible.

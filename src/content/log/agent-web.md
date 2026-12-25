@@ -30,7 +30,7 @@ This is the thesis that made it obvious:
 
 > **Steel is the translation layer that turns the human web into an agent-operable substrate; it's an agent lab disguised as infrastructure, because infrastructure is the only credible way to earn the traces, trust, and distribution needed to make digital labor reliable.**
 
-That’s a mouthful. It’s also the whole game.
+That’s a mouthful.
 
 ---
 
@@ -40,11 +40,7 @@ Most people still talk about “agents” as if they’re a slightly smarter cha
 
 OpenAI’s own framing is much closer to the truth: agents are “**systems that independently accomplish tasks on behalf of users**.” ([OpenAI](https://openai.com/index/new-tools-for-building-agents/))
 
-Those lines are polite, corporate ways of saying something that makes people uncomfortable:
-
-Software is turning into labor.
-
-Not metaphorically. Economically.
+That’s a polite, corporate way of saying something that makes people uncomfortable: software is turning into labor, in the economic sense.
 
 The unit of value shifts from:
 
@@ -52,15 +48,11 @@ The unit of value shifts from:
     to:
 - _outcomes_ (booked, filed, reconciled, shipped, deployed, resolved)
 
-This is why the definitions that matter aren't philosophical; they're operational. After much struggle, Simon Willison nailed the most useful one:
+So the definition has to be operational. After much struggle, Simon Willison nailed the most useful one:
 
 > **An LLM agent runs tools in a loop to achieve a goal.** ([Simon Willison](https://simonwillison.net/2025/Sep/18/agents/))
 
-That loop is everything. The loop is where value is created, and where value collapses when the system becomes brittle.
-
-If you can’t replay the loop, inspect the loop, and improve the loop… you don’t have an agent.
-
-You have a demo.
+The loop is where value is created, and where value collapses when the system becomes brittle. If you can’t replay it, inspect it, and improve it, you don’t have an agent. You have a demo.
 
 > The difference between LLM in a loop and a system you can delegate real work to is the remaining 10%: relentless integration polish, enterprise edge cases, and the unglamorous reliability work that turns a demo into a coworker.
 
@@ -68,15 +60,11 @@ You have a demo.
 
 ## The browser is the frontier because the world refuses to become an API
 
-The web is not “content.” The web is workflows.
+For agents, the web is workflows, and they need interfaces that behave like tools.
 
-Agents don’t need prettier UIs. They need interfaces that behave like tools.
+Every dashboard, form, checkout flow, admin panel, billing portal, and B2B back-office UI is a frozen procedure: “how work gets done” encoded into clicks.
 
-Every dashboard, form, checkout flow, admin panel, billing portal, B2B back-office UI: these are not web pages. They’re frozen procedures. They’re “how work gets done” encoded into clicks.
-
-And most of it will never get a clean API.
-
-Not because it’s hard. Because it’s _organizationally expensive_.
+Most of it will never get a clean API, because that’s _organizationally expensive_.
 
 The last 20 years of software produced a planet‑scale layer of human-oriented interfaces. And that layer is the most valuable training ground for agents precisely because it’s ugly: inconsistent UI, flaky state, anti-bot measures, permission ambiguity, login flows that behave differently every third Tuesday.
 
@@ -84,7 +72,7 @@ This is why “computer use” matters. OpenAI’s computer-using agent is expli
 
 This is the correct direction because it aligns with how the world actually works. But OpenAI’s own evals also show the hard truth: current general agents are simultaneously impressive and far from production-grade reliability in messy environments (e.g., results like **38.1%** on OSWorld and **58.1%** on WebArena are both proof-of-viability _and_ a loud alarm bell). ([OpenAI CUA](https://openai.com/index/computer-using-agent/))
 
-So the bottleneck isn’t whether the model can see pixels. It’s whether the system can execute reliably in the world we already have. That’s not a model problem; it’s a systems problem: the loop, the orchestration, the trust.
+So the bottleneck is whether the system can execute reliably in the world we already have. That’s a systems problem, not a model problem: the loop, the orchestration, the trust.
 
 ---
 
@@ -94,11 +82,7 @@ Steel started as browser infrastructure because that’s the wedge the market wi
 
 And yes, Steel is extremely good at that.
 
-But what matters is what happened next.
-
-A new cohort emerged: builders from the “AI agent world” who are using Steel as the execution substrate for agents that act on behalf of users.
-
-That distribution isn’t random.
+Then a new cohort emerged: builders from the “AI agent world” who are using Steel as the execution substrate for agents that act on behalf of users.
 
 It’s an adoption ladder.
 
@@ -108,21 +92,17 @@ It’s an adoption ladder.
 
 This is the same inversion I watched all year: product-first teams beat model-first teams because they own the workflow trace. Infra is the quiet way to own the trace.
 
-This is the same pattern we’ve seen in every platform shift: capability arrives as a tool, becomes a workflow, then becomes labor.
-
 Steel’s positioning means it gets to sit _inside_ the transition instead of chasing it.
 
 And that’s why Steel is an agent lab disguised as infrastructure. ([As I've written before](/agent-labs), agent labs ship product first and work their way down, turning traces into compounding reliability.)
 
-Not because “agent lab” is a better buzzword.
-
-Because the _mechanics_ force it.
+The _mechanics_ force it.
 
 ---
 
 ## The translation loop: human web → agent web
 
-I want to anchor the rest of this piece on one diagram, because it captures what’s actually happening and what must be built next.
+This diagram captures what’s happening and what must be built next.
 
 ![The Human Web → Agent Web Translation Loop](/images/20260202_translation-loop-human-to-agent-web.jpeg)
 
@@ -144,15 +124,7 @@ Around it are the components that make agent execution real:
 
 And on the right side is the compounding engine: a **trace reservoir**, the compounding moat.
 
-This is the part most people miss.
-
-They think the product is the agent UI.
-
-In the agent era, execution is the product.
-
-And traces are what make execution improve.
-
-Because traces give you:
+Most people think the product is the agent UI. In the agent era, execution is the product, and traces are what make execution improve. They give you:
 
 - success/failure labels
 - drift events
@@ -160,11 +132,7 @@ Because traces give you:
 - cost/latency profiles
 - replayable evidence
 
-Traces are not “logs.” They are training signals.
-
-Traces are how you turn stochastic systems into reliable systems.
-
-Traces are how you build what I’ve been calling **reliable curves**: predictable success rate improvements over time, not just viral demos.
+They’re training signals. They turn stochastic systems into reliable ones, and they’re how you build what I’ve been calling **reliable curves**: predictable success rate improvements over time, not just viral demos.
 
 If you want to know why I believe in Steel, it’s because Steel is structurally positioned to produce that trace reservoir as a byproduct of doing real work.
 
@@ -176,19 +144,13 @@ Anthropic stated the core law plainly:
 
 > **Agents are only as effective as the tools we give them.** ([Anthropic](https://www.anthropic.com/engineering/writing-tools-for-agents))
 
-This is the unsexy truth behind most agent hype.
-
-The browser is the richest tool surface humans ever built. Which means browser infrastructure is not “headless browsing.” It’s agent tooling.
-
-And tooling quality becomes agent quality.
+The browser is the richest tool surface humans ever built. That makes browser infrastructure agent tooling, and tooling quality becomes agent quality.
 
 This is why Steel's infrastructure primitives matter so much. For example, Steel's Sessions API frames a session as a controlled, isolated lifecycle boundary, "like a fresh incognito window," but running in the cloud and controlled through code. ([Steel Docs](https://docs.steel.dev/overview/sessions-api/overview))
 
 That sounds like implementation detail until you try to build real agents.
 
-Agents don’t just need a page.
-
-They need:
+Beyond a page, agents need:
 
 - state continuity
 - cookie/session stability
@@ -197,17 +159,13 @@ They need:
 - lifecycle control
 - concurrency without chaos
 
-At scale, clicking is the easy part.
-
-Everything around clicking is the product.
+At scale, clicking is the easy part. Everything around clicking is the product.
 
 ---
 
 ## The moat isn’t models. The moat is outcomes.
 
-The market loves to argue about models. It’s the laziest argument because it’s legible.
-
-But model advantage decays fast.
+The market loves to argue about models. It’s the laziest argument because it’s legible. But model advantage decays fast.
 
 The moat that compounds is **workflow ownership** and **outcome visibility**.
 
@@ -215,9 +173,7 @@ This is why swyx’s “Agent Labs” framing resonated so hard with me:
 
 > **Agent labs ship product first, and then work their way down.** ([swyx](https://www.swyx.io/cognition))
 
-That’s not a vibe. That’s a strategy under uncertainty.
-
-You ship product first because product generates:
+That’s a strategy under uncertainty. You ship product first because product generates:
 
 - distribution
 - revenue
@@ -229,11 +185,7 @@ Then you “work your way down” because only then do you understand what you s
 
 Cursor forked VSCode, spent two years understanding users, then built the model. ([latent.space](https://www.latent.space/p/agent-labs))
 
-Agent labs don’t win by having a model.
-
-They win by owning the loop.
-
-Steel is set up to own the most important loop on earth: **the loop that operates the web.**
+Agent labs win by owning the loop, not by having a model. Steel is set up to own the most important loop on earth: **the loop that operates the web.**
 
 ---
 
@@ -251,9 +203,7 @@ And the security risks are not theoretical. Simon Willison’s “lethal trifect
 
 Anthropic explicitly warns that prompt injection is one of the biggest security challenges for browser-based agents. ([Anthropic](https://www.anthropic.com/research/prompt-injection-defenses))
 
-So the path forward is not “full autonomy everywhere.”
-
-The path forward is what the diagram calls **supervised autonomy**: checkpoints, audits, explicit permissions, reversible actions, and clean handoff between agent and human.
+So the path forward is what the diagram calls **supervised autonomy**: checkpoints, audits, explicit permissions, reversible actions, and clean handoff between agent and human.
 
 This is why I care so much about the “trust design” layer in the diagram:
 
@@ -264,27 +214,15 @@ This is why I care so much about the “trust design” layer in the diagram:
 
 OpenAI’s own agent deployments reflect this principle: systems that request permission before sensitive actions, keep users in control, and constrain the agent’s operating environment. ([OpenAI agent tools](https://openai.com/index/new-tools-for-building-agents/), [OpenAI ChatGPT agent](https://openai.com/index/introducing-chatgpt-agent/))
 
-This is not a temporary compromise.
-
-It’s the product.
-
-Trust design is how you move from novelty to delegation.
+I don’t see this as a temporary compromise. It’s the product. Trust design is how you move from novelty to delegation.
 
 ---
 
 ## The endgame: web twins and action models
 
-Once you see the loop, the endgame becomes obvious.
+If you run enough browser sessions, you start seeing patterns: the same actions, failures, drift, verification checks, and approvals, over and over.
 
-If you run enough browser sessions, you stop seeing sessions.
-
-You start seeing patterns.
-
-Repeated actions. Repeated failures. Repeated drift. Repeated verification checks. Repeated approvals.
-
-That repetition is the raw material for something bigger than “automation scripts.”
-
-It’s the raw material for **web twins**: learned, organization-specific proxies that can operate the web the way your organization operates it.
+That repetition is the raw material for **web twins**: learned, organization-specific proxies that can operate the web the way your organization operates it.
 
 DeepMind’s Project Mariner hints at this direction explicitly: once agents learn a task, they can replicate the workflow in the future with minimal input. ([DeepMind Project Mariner](https://deepmind.google/technologies/project-mariner/))
 
@@ -297,17 +235,11 @@ The UX of the next decade will serve humans, but it will be designed so agents c
 
 And as traces compound, you get the possibility of **action models**: narrow, execution-focused models trained not on internet text, but on successful task completions and verified workflows.
 
-This is the “agent lab” part of Steel’s thesis.
-
-Not because Steel wants to cosplay as a research lab.
-
-But because the economics force a move up the stack:
+This is the “agent lab” part of Steel’s thesis. Steel doesn’t want to cosplay as a research lab, but the economics force a move up the stack:
 
 1. Provide infra people pay for,
 2. Capture traces + build evals (reliability becomes measurable),
 3. Turn policies + action models into dependable outcomes.
-
-That’s a compounding mechanism.
 
 ---
 
@@ -327,7 +259,7 @@ What’s the cost of not joining?
 
 When the answer became “the cost is missing the most important loop of the decade,” the decision was already made.
 
-I also made the decision under a constraint I can’t pretend isn’t real: I’m now effectively locked in for 2026. My job at Steel will be to help set up growth, team, and momentum. Not to dabble. That constraint is clarifying. It forces me to choose a thesis that can compound, not a project that needs constant reinvention.
+I also made the decision under a constraint I can’t pretend isn’t real: I’m now effectively locked in for 2026. My job at Steel will be to help set up growth, team, and momentum. The constraint is clarifying. It forces me to choose a thesis that can compound, not a project that needs constant reinvention.
 
 ---
 
@@ -337,7 +269,7 @@ I’m joining Steel as a foundational growth lead, but I don’t mean “growth�
 
 I’ve said it bluntly before: growth is value flow, not dashboards.
 
-In the agent era, distribution is not “channels.” It’s trust design + community + proof.
+In the agent era, distribution is trust design + community + proof.
 
 Content shifts too: less keyword SEO, more ‘citation-worthiness.’ You win by becoming the thing agents and humans reference as the reliable path.
 
@@ -349,19 +281,13 @@ If you want the world to delegate work to software, you need:
 - measurable outcomes
 - reliable curves
 
-So the plan is not “market harder.”
+So the plan is to make Steel legible as the execution substrate for real agent work, and to build the ecosystem around it.
 
-The plan is to make Steel legible as the execution substrate for real agent work, and to build the ecosystem around it.
-
-2026, for us, is not “the year of agent demos.”
-
-It’s the year of **browser agent labs**: translating human UI into agent-operable workflows, and turning execution traces into compounding reliability.
+2026, for us, is the year of **browser agent labs**: translating human UI into agent-operable workflows, and turning execution traces into compounding reliability.
 
 ---
 
 ## The punchline
-
-Here’s the simplest version of my belief:
 
 **The web won’t be replaced. It will be operated.**
 
@@ -376,4 +302,3 @@ And 2026 is the year we stop asking “do agents work?” and start asking:
 ---
 
 [^1]: Three years ago, I was invited to help turn around **[Codeanywhere](https://codeanywhere.com/)**. After a year of experiments, what appeared to be a struggling B2C CDE product was actually something different, an opportunity for a fresh new startup that became **[Daytona](https://daytona.io/)**. Today it has over 50k GitHub stars and a rapidly growing customer base.
-

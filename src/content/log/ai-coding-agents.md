@@ -45,11 +45,9 @@ It’s tempting to chase the “best agent.” But in practice, it’s the *fit*
 
 ## The pattern
 
-Every generation of tools diverges instead of converging.
+Every generation of tools diverges instead of converging. Someone solves formatting, another builds tools, others scale, someone nails interaction design.
 
-Innovation happens in the edges: someone solves formatting, another builds tools, others scale, someone nails interaction design. Together, they form a toolkit, not a monolith.
-
-The winners won’t be the ones stacking the strongest all-inclusive offer. They’ll be the ones who orchestrate across niches.
+The winners will be the ones who orchestrate across niches, not the ones stacking the strongest all-inclusive offer.
 
 ## Go deeper
 

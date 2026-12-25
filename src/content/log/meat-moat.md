@@ -28,9 +28,7 @@ answers_questions:
 
 Software is getting structurally cheaper.
 
-Code generation, reusable components, managed infra, and AI coding agents are collapsing the cost of shipping something decent. The old SaaS halo was simple: we wrote the software, therefore we win.
-
-That halo is fading.
+Code generation, reusable components, managed infra, and AI coding agents are collapsing the cost of shipping something decent. The old SaaS halo, "we wrote the software, therefore we win," is fading.
 
 If features can be cloned in weeks, what still defends a business?
 
@@ -39,8 +37,6 @@ The answer is the **meat moat**: advantage rooted in the parts of the product th
 The hard problem is getting humans and institutions to treat your system as legitimate, canonical, and safe to depend on.
 
 ## The clone test
-
-Use this practical test:
 
 Assume a new entrant has a perfect AI dev loop and can ship a feature-complete clone in two weeks.
 
@@ -67,9 +63,7 @@ The product includes:
 
 Automation can execute a workflow. It cannot shortcut institutional memory.
 
-You still have to pass procurement. Survive audits. Operate safely at scale. Show up when something breaks at 2 a.m.
-
-That is operating history.
+You still have to pass procurement, survive audits, operate safely at scale, and show up when something breaks at 2 a.m.
 
 ## Liability is the real API
 
@@ -88,8 +82,6 @@ In high-stakes markets, the winning vendor is often the one that can absorb risk
 - credible escalation paths
 
 A vibe-coded clone can copy workflows. It cannot instantly copy risk-bearing capacity.
-
-Zero marginal code cost is not zero marginal risk.
 
 ## Systems of record are social truth machines
 
@@ -110,9 +102,7 @@ Some products depend on dense human networks:
 - communities with curation and moderation norms
 - channels with built-in dispute resolution
 
-You can copy the surface. You cannot copy network trust overnight.
-
-Distribution, incentives, governance, and reputation are all meat.
+You can't copy that trust overnight. Distribution, incentives, governance, and reputation are all meat.
 
 ## Where meat moats are weak (and strong)
 
@@ -135,9 +125,7 @@ If a task has high cost-of-error, delayed ground truth, and multiple stakeholder
 
 ## Operator playbook for SaaS founders
 
-If you run a SaaS business in 2026, the implication is direct:
-
-Stop treating software as the moat. Treat operations as the product.
+If you run a SaaS business in 2026, stop treating software as the moat. Treat operations as the product.
 
 Invest in:
 
@@ -154,8 +142,4 @@ Then price around outcomes and risk absorption, not seats and clicks.
 
 Meat moat is not the only moat. Running intelligence can be one too.
 
-But most people need the reminder: even in an AI-first world, credibility is still earned in human institutions.
-
-Code got cheaper.
-
-Consequences did not.
+But even in an AI-first world, credibility is still earned in human institutions.

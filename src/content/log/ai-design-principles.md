@@ -17,13 +17,13 @@ answers_questions:
 
 Software is no longer a noun, it's a verb.
 
-This shift changes everything about how we design products. The impulse is no longer "find the right app" but "make the environment do what I need, now." Value sits in task completion velocity, not in the artifact.
+That changes how we design products. The impulse is no longer "find the right app" but "make the environment do what I need, now." Value sits in task completion velocity, not in the artifact.
 
 The primary design question becomes: What form does this need to be in to be useful next?
 
 People explore possibilities first, and only later decide whether something "matters." Control, reversibility, and portability matter more than polish. "How was this produced?" becomes as important as "what does it do?"
 
-Think of this as a 2026 design constitution for AI-native products where agents act as builders, judges, collaborators, or maintainers, not just assistants.
+Think of this as a 2026 design constitution for AI-native products where agents act as builders, judges, collaborators, or maintainers.
 
 <blockquote class="featured-quote primary">
 AI-native products should feel less like machines that answer questions and more like environments that adapt to human intent.
@@ -33,7 +33,7 @@ AI-native products should feel less like machines that answer questions and more
 
 *The principle*: Assume users will want to reshape the system, not master it.
 
-Instead of building fixed workflows, enable transformations. Let users express intent ("make this clearer," "compare these") rather than navigate feature trees. AI agents should propose structural changes, not just content edits.
+Instead of building fixed workflows, enable transformations. Let users express intent ("make this clearer," "compare these") rather than navigate feature trees. AI agents should propose structural changes as well as content edits.
 
 *Anti-pattern*: "Here's the correct way to do this" with rigid pipelines that punish deviation.
 
@@ -43,7 +43,7 @@ Instead of building fixed workflows, enable transformations. Let users express i
 
 *The principle*: Every user interaction is potentially a design act.
 
-Treat outputs as editable prototypes, not final answers. Let users save, tweak, fork, and discard AI outputs with near-zero friction. Coding agents should generate living artifacts, not one-off results.
+Treat outputs as editable prototypes, not final answers. Let users save, tweak, fork, and discard AI outputs with near-zero friction. Coding agents should generate artifacts that people can keep changing.
 
 *Anti-pattern*: One-way generation (prompt → answer → dead end) or "export and rebuild elsewhere" workflows.
 
@@ -155,6 +155,4 @@ Start simple, but allow depth to emerge. Advanced controls appear only when need
 AI-integral products succeed when users feel more capable, more in control, more articulate, and less constrained—not because the AI is powerful, but because the user's agency has expanded.
 </blockquote>
 
-These principles aren't about adding AI features to existing products; they're about reimagining products from first principles in a world where software is a verb, not a noun.
-
-The shift is fundamental: from designing perfect artifacts to designing adaptable environments, from rigid workflows to fluid collaborations, from command interfaces to conversational partnerships.
+Use these principles to rethink a product from scratch, not to add AI features to an existing one. You're designing an environment that adapts, where you used to design an artifact and a fixed workflow.

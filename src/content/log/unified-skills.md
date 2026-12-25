@@ -22,24 +22,20 @@ answers_questions:
 
 I've been using multiple AI code assistants for a while now: Claude and Codex, each with their own strengths. Both support custom skills: reusable prompts and workflows that extend their capabilities.
 
-But here's where things got messy: each tool wants its skills in a different location.
+But each tool wants its skills in a different location.
 
 - `~/.claude/skills/`: Claude-specific skills
 - `~/.codex/skills/`: Codex-specific skills
 
-I had useful skills I wanted both assistants to have access to: git conventional commits, release runbooks, todo management. So I did what any pragmatic developer would do: I copied the files.
-
-Big mistake.
+I had useful skills I wanted both assistants to have access to: git conventional commits, release runbooks, todo management. So I did what any pragmatic developer would do and copied the files. Big mistake.
 
 Every time I improved a skill, I had to remember to update it in both places. Sometimes I'd forget. Sometimes the versions would drift apart in subtle ways. One assistant would get the improved version, the other would be stuck with the old buggy one.
 
-It was manual, error-prone work. The kind of thing automation exists to solve.
-
 ## The single source of truth
 
-The solution hit me like most good solutions do: why am I duplicating this at all?
+Then I asked why I was duplicating this at all.
 
-I already keep my dotfiles in a git repository. That's the single source of truth for my entire development environment. Why shouldn't AI skills live there too?
+I already keep my dotfiles in a git repository. Why shouldn't AI skills live there too?
 
 So I created a unified directory structure:
 
@@ -56,7 +52,7 @@ But how do both assistants find them?
 
 ## Enter GNU Stow
 
-GNU Stow is this neat little tool that manages symlinks for you. Instead of manually creating a web of symlinks, you give it a directory structure and it figures out the rest.
+Stow is this neat little tool that manages symlinks for you. Instead of manually creating a web of symlinks, you give it a directory structure and it figures out the rest.
 
 Here's the setup:
 
@@ -82,21 +78,15 @@ The assistants don't know and don't care that they're looking at a symlink. They
 
 ## The pattern scales
 
-This is the part I really like: adding a new skill is trivial.
-
-Just drop a folder in the unified directory. No symlinks to create manually, no copies to keep in sync, no configuration files to update. The assistants pick it up automatically.
+Adding a new skill is trivial. Just drop a folder in the unified directory. No symlinks to create manually, no copies to keep in sync, no configuration files to update. The assistants pick it up automatically.
 
 I've since added more skills to the shared directory: workflow helpers, project management tools, custom prompts. Each one is available to both assistants instantly.
 
-The interface is a contract. Each assistant expects skills at a specific path. As long as you honor that contract, they don't care whether it's a real directory or a symlink pointing somewhere else entirely.
-
 ## The bigger lesson
-
-This pattern goes beyond AI skills: recognize when you're fighting duplication, and pick the simpler path.
 
 Whenever you find yourself maintaining multiple copies of the same thing (config files, scripts, prompts), ask yourself: can I have a single source of truth instead?
 
-Symlinks are cheap. Version control is powerful. Your future self, who forgot which copy they updated, will thank you.
+Your future self, who forgot which copy they updated, will thank you.
 
 ---
 

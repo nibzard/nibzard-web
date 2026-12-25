@@ -42,7 +42,7 @@ As the effort was spread over a month, it's hard to judge exact time invested, m
 
 ## What AI augmented research actually looks like
 
-The process taught me something about where we are with SOTA models: they can *think* about research problems in ways that feel genuinely novel.
+The process taught me that SOTA models can *think* about research problems in ways that feel genuinely novel.
 
 The AI research workflow:
 - **Conception**: AI suggested research angles I hadn't considered (o3, gemini 2.5 pro, sonnet 3.7)
@@ -55,7 +55,7 @@ The AI research workflow:
 
 ![AI Research Process and Findings](/images/20250606-arxiv-paper-2.png)
 
-At each stage, the AI contributed intellectual value beyond execution. It caught methodological issues I missed, suggested statistical approaches I hadn't considered, and identified patterns in the data that sparked new questions.
+The AI did more than execute. It caught methodological issues I missed, suggested statistical approaches I hadn't considered, and identified patterns in the data that sparked new questions.
 
 <blockquote class="featured-quote secondary">
     SOTA models are really good for this. They can tap into deep knowledge and "think" of new approaches.
@@ -63,13 +63,11 @@ At each stage, the AI contributed intellectual value beyond execution. It caught
 
 ## The reproducibility revolution
 
-When AI handles your research infrastructure, full reproducibility becomes the mandatory standard.
+When AI handles your research infrastructure, full reproducibility becomes the mandatory standard, because it's actually easier than the alternative.
 
-Not because you're trying to be a good citizen of science, but because it's actually easier than the alternative.
+When AI generates your analysis code, builds your survey tools, and manages your data pipelines, making it reproducible is trivial. The AI naturally creates clean, documented, version-controlled workflows because that's how it "thinks" about problems.
 
-When AI generates your analysis code, builds your survey tools, manages your data pipelines; making it reproducible is trivial. The AI naturally creates clean, documented, version-controlled workflows because that's how it "thinks" about problems.
-
-The [code repository](https://github.com/nibzard/agent-perceptions) for this project isn't an afterthought or a compliance checkbox. It documents exactly how every result was generated, because the AI built it that way from the start.
+The [code repository](https://github.com/nibzard/agent-perceptions) for this project documents exactly how every result was generated, because the AI built it that way from the start.
 
 Traditional academic research treats reproducibility as an extra burden. AI-native research treats it as the foundation.
 
@@ -86,7 +84,7 @@ AI handles the entire mechanical layer of academic publishing:
 - Figure generation and placement
 - Reference cross-checking
 
-This is cognitively liberating. When you're not fighting with tooling and processes for the hundredth time, your mental energy goes to the ideas that actually matter.
+When you're not fighting with tooling and processes for the hundredth time, your mental energy goes to the ideas.
 
 <blockquote class="featured-quote accent">
     LaTeX, conversions, translations, debugging = solved and abstracted.
@@ -94,13 +92,11 @@ This is cognitively liberating. When you're not fighting with tooling and proces
 
 ## Concurrent research production
 
-The biggest shift: concurrent research production.
-
 Traditional academic research is fundamentally serial. You conceive a study, execute it, analyze results, write it up, submit, revise, resubmit. Each phase blocks the next.
 
 AI enables genuine concurrency. While one study is in data collection, AI can be analyzing preliminary results and drafting methodology sections. While you're thinking through implications of Study A, AI can be designing Study B and identifying relevant literature for Study C.
 
-The bottleneck shifts from execution to strategic thinking. Which is exactly where human cognitive energy should be focused.
+The bottleneck shifts from execution to strategic thinking, which is where human energy should go.
 
 ## The open science multiplier effect
 
@@ -108,7 +104,7 @@ AI should indirectly boost open science efforts, and the reason is simple: witho
 
 AI research assistants are only as good as the data they can access. When researchers hoard datasets behind email requests and institutional barriers, AI can't help. When data is openly available with clear documentation, AI can immediately start finding patterns and generating insights.
 
-The competitive advantage flows to research communities that embrace open practices. Not out of altruism, but out of pragmatic efficiency.
+The competitive advantage flows to research communities that embrace open practices, whether or not they do it out of altruism.
 
 Open data → Better AI assistance → Faster research cycles → Competitive advantage
 
@@ -116,7 +112,7 @@ The feedback loop rewards openness in ways traditional incentives never could.
 
 ## Random learnings from the trenches
 
-SOTA models excel at research thinking. Beyond processing information, they make connections, identify gaps, and suggest novel approaches. The intellectual contribution feels genuine, not just mechanical.
+SOTA models excel at research thinking. They make connections, identify gaps, and suggest novel approaches.
 
 Human-AI collaboration patterns emerge naturally. I found myself falling into a role more like a research director than a hands-on analyst. Setting strategic direction, making judgment calls, providing context and constraints.
 
@@ -126,12 +122,10 @@ The definition of "research skill" is changing. Knowing how to run a regression 
 
 ## The time redistribution
 
-Now imagine you spent a month or couple of months on one research project/paper and just redistribute that effort to thinking about doing stuff better and doing new things.
+Now imagine you spent a month or a couple of months on one research project/paper and could redistribute that effort to thinking about doing stuff better and doing new things.
 
 ![Time Redistribution in AI-Augmented Research](/images/20250606-redistribution-research.png)
 *Author illustration - numbers are just imaginary*
-
-This is the real revolution.
 
 When AI handles the execution layer (data processing, literature review, statistical analysis, writing first drafts), human researchers can focus on:
 - **Problem selection**: What questions actually matter?
@@ -147,7 +141,7 @@ The cognitive work shifts from "how do I implement this analysis?" to "what shou
 
 ## What this means for academic research
 
-We're witnessing the same transformation in research that we've seen in software development. AI isn't replacing researchers; it's changing what research work looks like.
+AI isn't replacing researchers; it's changing what research work looks like.
 
 The successful academics of the next decade won't be those who can run the most complex statistical models or write the most polished prose. They'll be those who can:
 - **Ask the right questions** in a world where answering them becomes trivial
@@ -157,7 +151,7 @@ The successful academics of the next decade won't be those who can run the most 
 
 ## The uncomfortable questions
 
-This raises uncomfortable questions about current academic incentives:
+Most of them are about academic incentives:
 
 If AI can generate research papers, what is the value of publication quantity?
 
@@ -165,18 +159,16 @@ If statistical analysis becomes automated, how do we evaluate methodological com
 
 If literature review can be done instantaneously, what skills distinguish expert researchers?
 
-The answers aren't clear yet. But the questions are becoming urgent.
+The answers aren't clear yet, but the questions are becoming urgent.
 
 ## Looking forward
 
-This experiment represents one data point in a much larger transformation. Academic research is about to go through the same AI-driven revolution we've seen in software development.
+This experiment is one data point. Academic research is about to go through the same AI-driven change we've seen in software development.
 
 The researchers who adapt early (building AI-native workflows, focusing on strategic thinking over execution, embracing open practices that multiply AI effectiveness) will have overwhelming advantages.
 
-The revolution is already here.
-
-The choice isn't whether to use AI in research, but whether to use it effectively before your competitors do.
+The choice now is whether to use AI effectively before your competitors do.
 
 ---
 
-*Want to explore the full study? Check out ["Will Agents Replace Us? Perceptions of Autonomous Multi-Agent AI"](https://arxiv.org/abs/2506.02055) and the [complete code repository](https://github.com/nibzard/agent-perceptions). The future of research is reproducible, AI-augmented, and available now.*
+*Want to explore the full study? Check out ["Will Agents Replace Us? Perceptions of Autonomous Multi-Agent AI"](https://arxiv.org/abs/2506.02055) and the [complete code repository](https://github.com/nibzard/agent-perceptions).*

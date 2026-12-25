@@ -22,7 +22,7 @@ But what if it could just... keep going?
 
 Simon Willison recently added [tool support to LLM 0.26](https://simonwillison.net/2025/May/27/llm-tools/), enabling models to execute functions and access external capabilities. This was the inspiration for taking it one step further.
 
-The [llm-loop-plugin](https://pypi.org/project/llm-loop-plugin/) does something deceptively simple: it gives Simon Willison's incredible llm CLI the ability to loop. To keep working. To iterate until done.
+The [llm-loop-plugin](https://pypi.org/project/llm-loop-plugin/) gives Simon Willison's incredible llm CLI the ability to loop: it keeps working and iterates until it's done.
 
 ![The llm-loop-plugin](/images/20250607-llm-loop.jpeg)
 
@@ -37,19 +37,11 @@ Instead of:
 You get:
 `llm loop "Create a Flask web app with a homepage and about page"`
 
-And it actually does it. File by file. Until it's done.
+And it actually does it, file by file.
 
-This is the difference between a typewriter and a writer, between asking for directions and having a guide.
+The magic is in the loop (well, truth be told, it is in the model). It can persist, iterate, and work toward a goal instead of waiting for the next prompt.
 
-The magic isn't in the AI model. The magic is in the loop. (well, truth be told, it is in the model)
-
-The ability to persist, to iterate, to work toward a goal instead of waiting for the next prompt.
-
-Most AI tools make you the bottleneck, constantly feeding them the next instruction.
-
-The loop removes you from the critical path.
-
-It lets the AI be what it was meant to be: agentic.
+Most AI tools make you the bottleneck, constantly feeding them the next instruction. The loop removes you from the critical path.
 
 Install the [llm-loop-plugin](https://pypi.org/project/llm-loop-plugin/) and give your [LLM CLI](https://llm.datasette.io/) superpowers:
 
@@ -66,4 +58,4 @@ LLM is just waiting for you to close the loop.
 
 ## Join the Loop
 
-The [llm-loop project is open source on GitHub](https://github.com/nibzard/llm-loop). Whether you want to report bugs, suggest features, or contribute code, your involvement helps make autonomous AI more accessible to everyone.
+The [llm-loop project is open source on GitHub](https://github.com/nibzard/llm-loop). Bug reports, feature ideas, and code are all welcome.

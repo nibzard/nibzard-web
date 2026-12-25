@@ -18,7 +18,7 @@ After shipping a bunch of different projects, I've seen a pattern: teams focus e
 
 More signups, more impressions, more "engagement" - but are these users actually getting value?
 
-This obsession with vanity metrics is why growth has become a dirty word in many circles. Worse, it creates perverse incentives that can corrupt even the purest souls.
+This obsession with vanity metrics is why growth has become a dirty word in many circles. Worse, the incentives can corrupt even the purest souls.
 
 ## Why "growth" got a bad reputation
 
@@ -40,15 +40,15 @@ Here's what I've learned through painful experience:
 
 > **Growth is the discipline of discovering, validating, and scaling how a product creates and captures value for real people.**
 
-Or simply put: it's about finding the thing that makes people's lives better, then making it accessible to more people who need it.
+Or: find the thing that makes people's lives better, then make it accessible to more people who need it.
 
-This framing changes everything:
+With that definition, growth does more:
 
 * It **assesses the potential** for product–market fit (and reveals when it's not there)
 * It's **horizontal**: it connects product, marketing, data, support, ops, sales
 * It's **integrative**: it checks whether the story, the product, and the numbers all line up
 
-When the product is bad, growth *surfaces* that—it can't compensate. When the product is good but invisible, growth fixes discovery and distribution. When acquisition is great but retention sucks, growth focuses on onboarding and value delivery.
+When the product is bad, growth *surfaces* that. It can't compensate. When the product is good but invisible, growth fixes discovery and distribution. When acquisition is great but retention sucks, growth focuses on onboarding and value delivery.
 
 ## The growth mindset vs "growth at all costs"
 
@@ -56,7 +56,7 @@ We tend to equate growth mindset with relentless optimization. It's something mo
 
 > **A growth mindset is a commitment to reality over ego: relentlessly testing how, where, and for whom the product creates sustainable value—and then aligning the whole company around what's true.**
 
-Let me share the principles:
+These are the principles:
 
 ### 1. Truth-seeking, not story-seeking
 
@@ -68,14 +68,14 @@ I've seen many times how metrics can be deceiving. A high signup rate means noth
 
 Signups without activation are noise. Traffic without clear messaging is waste. Features without distribution are dead weight.
 
-Real growth looks at the whole loop: awareness → consideration → activation → value → habit → advocacy. Break any link in that chain and you're not growing—you're leaking.
+Real growth looks at the whole loop: awareness → consideration → activation → value → habit → advocacy. Break any link in that chain and you're leaking.
 
 ### 3. Hypotheses over hacks
 
 Not: "Let's add a referral program because Dropbox did it."
 But: "Our best users come from word of mouth. Hypothesis: lowering friction to invite will increase high-quality signups. How do we test this?"
 
-The difference is subtle but crucial. One is cargo-cult copying; the other is scientific discovery.
+One is cargo-cult copying; the other is scientific discovery.
 
 ### 4. User value as the primary constraint
 
@@ -125,6 +125,6 @@ Growth is the discipline that checks: "Does the value we promise, the value we d
 
 The shift that matters is from "how do we grow?" to "what is value and how does it flow?"
 
-When teams stop trying to hack growth and start trying to understand value, everything changes. Metrics improve because understanding improves. Acquisition gets more efficient because teams know who they're serving, and retention climbs because they focus on what matters.
+When teams stop trying to hack growth and start trying to understand value, metrics improve because understanding improves. Acquisition gets more efficient because teams know who they're serving, and retention climbs because they focus on what matters.
 
 Growth is about building something people want, understanding why they want it, and making it accessible to more people who need it. The tricks and the conversion-point squeezing are the small part.

@@ -15,13 +15,11 @@ answers_questions:
   - How do agent labs capture more value than model labs in the AI stack?
 ---
 
-I've been watching this pattern emerge for months, and it's finally clicking into place. The AI startups that are actually winning aren't building bigger models; they're shipping products that solve real problems.
+I've been watching this pattern for months. The AI startups that are actually winning aren't building bigger models; they're shipping products that solve real problems.
 
 ## The real AI divide
 
 Last week I was testing yet another AI coding tool, and something hit me: *these aren't just wrappers around the latest LLM*. They're different kinds of companies, with different philosophies, timelines, and ways of building value.
-
-There's a split happening in the AI world right now, and it matters whether you're building, investing, or just trying to figure out where this whole thing is going.
 
 **Model labs** are building foundation models. They're in the R&D business, spending years and billions training the next GPT-whatever before they even think about products.
 
@@ -30,8 +28,6 @@ There's a split happening in the AI world right now, and it matters whether you'
 As [Swyx](https://www.swyx.io/cognition) puts it:
 
 > Agent labs ship product first, and then work their way down as they get data, revenue and conviction and deep understanding of their problem domain.
-
-The difference goes beyond the technical: it's cultural, financial, and strategic.
 
 Agent labs are also more realistic about capabilities. As [Karpathy](https://x.com/karpathy/status/1979644538185752935) notes, "My critique of the industry is more in overshooting the tooling w.r.t. present capability."
 
@@ -59,7 +55,7 @@ When Devin builds a feature, they capture the entire development workflow: plann
 
 ### The feedback loop
 
-Agent labs design surfaces that emit metrics worth optimizing. Tests pass, features ship, bugs get fixed. These become reinforcement signals that are impossible to replicate at the model layer.
+Agent labs build products that emit metrics worth optimizing: tests pass, features ship, bugs get fixed. These become reinforcement signals that are impossible to replicate at the model layer.
 
 OpenAI can optimize for next-token prediction. Cursor can optimize for "feature completion rate." Which one do you think drives more business value?
 
@@ -80,13 +76,11 @@ Every successful agent lab I've studied converges on the same core architecture:
 
 Around these cores, they invest in what matters: context engineering, multi-agent orchestration, evaluation frameworks, and observability.
 
-The result is autonomous systems with bounded autonomy that can execute end-to-end workflows, not just better chatbots.
+The result is systems with bounded autonomy that can run end-to-end workflows.
 
 ## The evaluation layer that matters
 
-Something that surprised me: agent labs invest more in evaluation and guardrails than in model improvement.
-
-Why? Because reliability trumps raw intelligence every time.
+What surprised me is that agent labs invest more in evaluation and guardrails than in model improvement. Reliability trumps raw intelligence every time.
 
 I've seen agent systems that fail 30% of the time with brilliant reasoning, and systems that succeed 95% of the time with basic logic. [Customers pay for the 95% success rate](/trust), not the brilliant failures.
 
@@ -144,8 +138,6 @@ The frontier is moving from raw model scaling to agentic orchestration, reliabil
 
 Model labs will continue pushing the boundaries of what's possible. But agent labs will distribute those capabilities to solve real problems.
 
-The result is a new industrial layer of agentic software companies that are lean, fast, and outcome-oriented, transforming work from interaction to execution.
-
 ## What I'm watching next
 
 I'm keeping my eye on several trends:
@@ -158,8 +150,6 @@ I'm keeping my eye on several trends:
 The companies that figure out how to align reasoning, tools, and reward loops around human goals will define the software era ahead.
 
 Model labs gave us intelligence. Agent labs are giving it a job description.
-
-And that's how the software world gets rebuilt—one agent lab at a time.
 
 ---
 

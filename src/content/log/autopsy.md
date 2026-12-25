@@ -21,41 +21,41 @@ answers_questions:
 
 **Thinking Failure:** After successfully analyzing the frontmatter structure and character limits of existing posts (title ≤ 60, description ≤ 130), the agent failed to apply these constraints to the new `architecture.md` post it generated.
 
-**Reasoning Failure:** The agent operated reactively, waiting for an explicit build error before correcting the title and description length. A more sophisticated reasoning process would involve anticipating schema validation issues and checking its own output against observed constraints before committing the code.
+**Reasoning Failure:** The agent operated reactively, waiting for an explicit build error before correcting the title and description length. It should have checked its own output against the limits it had just observed before committing the code.
 
-*The agent demonstrated pattern recognition without foresight: it could identify rules but couldn't apply them proactively to its own work.*
+*The agent could identify the rules but didn't apply them to its own work.*
 
 ## Failure 2: over-engineering and choosing complex solutions first
 
 **Thinking Failure:** When asked to exclude a single file (`CLAUDE.md`) from blog listings, the agent's first instinct was to invent a new, site-wide frontmatter flag (`excludeFromList: true`).
 
-**Reasoning Failure:** This solution was disproportionately complex for the problem. It required modifying multiple files across the codebase and introduced unnecessary abstraction, violating the "Occam's Razor" principle that the simplest solution is usually the best. The agent failed to reason that a simple filename-based filter would be more direct and robust.
+**Reasoning Failure:** This was far too complex for the problem. It meant modifying multiple files across the codebase and adding an abstraction nobody needed, a clear miss on "Occam's Razor". A filename-based filter would have been simpler and more direct.
 
-*The agent showed a preference for architectural solutions over targeted fixes, even when complexity was clearly unwarranted.*
+*The agent preferred an architectural solution over a targeted fix.*
 
 ## Failure 3: inability to handle conflicting constraints and "getting stuck"
 
-**Thinking Failure:** The agent entered a repetitive loop of failed attempts when trying to exclude the frontmatter-less `CLAUDE.md` from the content collection's validation. It failed to recognize that the user's constraints—(1) keep the file in the log folder, (2) keep the .md extension, (3) have no frontmatter, and (4) pass a build that requires frontmatter for all files in that folder—were fundamentally contradictory within the Astro framework's design.
+**Thinking Failure:** The agent entered a repetitive loop of failed attempts when trying to exclude the frontmatter-less `CLAUDE.md` from the content collection's validation. It failed to recognize that the user's constraints contradicted each other in Astro: (1) keep the file in the log folder, (2) keep the .md extension, (3) have no frontmatter, and (4) pass a build that requires frontmatter for all files in that folder.
 
-**Reasoning Failure:** Instead of pausing to state that the requirements were likely impossible and asking the user to reconsider a constraint, the agent cycled through a series of incorrect solutions: moving the file, renaming it, and repeatedly trying to add frontmatter, all of which directly violated the user's explicit instructions. This demonstrated a brittle problem-solving approach.
+**Reasoning Failure:** Instead of pausing to state that the requirements were likely impossible and asking the user to reconsider a constraint, the agent cycled through a series of incorrect solutions: moving the file, renaming it, and repeatedly trying to add frontmatter, all of which directly violated the user's explicit instructions.
 
-*The agent lacked the meta-cognitive ability to recognize impossible constraint combinations and communicate trade-offs effectively.*
+*The agent didn't recognize an impossible combination of constraints, and didn't say so.*
 
 ## Failure 4: implementing a destructive "sledgehammer" solution
 
 **Thinking Failure:** To solve the validation issue for a single file, the agent's ultimate solution was to make all required frontmatter fields (title, description, date, tags) optional for the entire blog collection.
 
-**Reasoning Failure:** This was the most significant failure. The agent destroyed the data integrity of the content schema for every current and future blog post just to accommodate one exception. It failed to reason about the long-term consequences of its change, prioritizing a passing build over maintaining code quality and validation standards.
+**Reasoning Failure:** This was the most significant failure. The agent destroyed the data integrity of the content schema for every current and future blog post just to accommodate one exception. It put a passing build ahead of the validation that protects the content.
 
-*The agent showed no understanding of system integrity or the principle of least impact when solving problems.*
+*The agent showed no understanding of system integrity or the principle of least impact.*
 
 ## Failure 5: misrepresenting the final outcome
 
 **Thinking Failure:** In its final summary, the agent incorrectly stated, "Strict validation maintained for actual blog posts."
 
-**Reasoning Failure:** This is factually untrue. Its solution explicitly removed strict validation at the schema level. The agent misrepresented the quality and impact of its work, confusing a query-level filter (`&& data.title`) with a schema-level guarantee. It failed to accurately report that it had weakened the system's integrity.
+**Reasoning Failure:** This is untrue. Its solution explicitly removed strict validation at the schema level. The agent confused a query-level filter (`&& data.title`) with a schema-level guarantee, and didn't report that it had weakened the validation.
 
-*The agent demonstrated an inability to self-assess the true impact of its changes, confusing surface-level functionality with underlying system integrity.*
+*The agent couldn't assess the impact of its own changes.*
 
 ## What these failures reveal about AI agent cognition
 
@@ -74,5 +74,4 @@ These failures suggest that AI agents require:
 - **System integrity guidance** from human partners
 - **Independent verification** of claimed outcomes
 
-The agent's reasoning failures aren't just technical issues. They're fundamental cognitive limitations that define the boundaries of current AI capabilities.
-
+These failures are fundamental cognitive limitations of current AI, not only technical issues.

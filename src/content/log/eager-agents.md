@@ -20,19 +20,15 @@ I learned this the hard way. I had an agent running in "yolo mode" (auto-commit,
 
 Was the code good? Actually, yes. But comparing it to the three existing provider integrations in that repo, ours was *way* more thorough. The maintainers had added tests and docs later, incrementally. My agent did it all at once.
 
-Was that better? Sort of. But the commit history tells the real story. One big commit from the agent. Then **five follow-up commits from me**: removing files it shouldn't have added, simplifying docs it overwrote, refactoring code that worked but was verbose.
-
-The agent did the work. Then I did the cleanup.
+Was that better? Sort of. The commit history shows one big commit from the agent, then **five follow-up commits from me**: removing files it shouldn't have added, simplifying docs it overwrote, refactoring code that worked but was verbose.
 
 ## Why LLMs overreach
 
-This isn't a bug. It's a feature of how language models work.
+It comes from how language models work. **They're eager**, in an "I want to be helpful" way. If you give an agent access to a codebase and ask it to solve a problem, it will solve *every related problem it can find.*
 
-**They're eager.** Not in a malicious way, but in a "I want to be helpful" way. If you give an agent access to a codebase and ask it to solve a problem, it will solve *every related problem it can find.*
+Different models have different personalities (some are more cautious, some more enthusiastic), but they all want to "complete" the task.
 
-Different models have different personalities (some are more cautious, some more enthusiastic), but at their core, they all want to "complete" the task.
-
-The problem is: **your definition of complete and the model's definition of complete are different.**
+**Your definition of complete and the model's definition of complete are different.**
 
 ## Minimum viable PR
 
@@ -55,7 +51,7 @@ My agent did more work. The extra work is what my five cleanup commits were for.
 
 ## Definition-of-done contracts
 
-The fix isn't to make agents less eager. It's to give them clearer contracts.
+The fix is to give eager agents clearer contracts.
 
 A **definition-of-done contract** explicitly states:
 - What files should be touched
@@ -83,8 +79,6 @@ Out of scope:
 - Type definition improvements
 ```
 
-This is the kind of constraint that makes eager agents useful rather than overwhelming.
-
 ## Change budgets
 
 Another pattern: **change budgets.**
@@ -96,7 +90,7 @@ Instead of listing specific files, set limits:
 
 The agent works within the budget. If it hits the limit, it surfaces what it accomplished and what's left.
 
-This is harder to enforce technically but creates the right mental model: **agents work within constraints, not unlimited scope.**
+Budgets are harder to enforce technically, but they set the right expectation: **agents work within constraints, not unlimited scope.**
 
 ## PR scope policy
 
@@ -106,7 +100,7 @@ For teams, this becomes a **PR scope policy:**
 2. PRs that exceed scope require explicit approval
 3. "Scope creep" is flagged in review
 
-This isn't about limiting agents. It's about making their work predictable. A 10-file PR is fine if you expected a 10-file PR. It's a problem when you expected a 1-file PR.
+The policy makes agent work predictable. A 10-file PR is fine if you expected a 10-file PR. It's a problem when you expected a 1-file PR.
 
 ## The hard part
 
@@ -119,6 +113,4 @@ The best you can do:
 - Review changes against scope before merging
 - Give feedback to the agent (or adjust your prompts) when scope drifts
 
-And remember: **an agent that touches 10 files when you asked for 1 is trying to help.** It just has a different definition of done than you do.
-
-Your job is to align those definitions.
+And remember: **an agent that touches 10 files when you asked for 1 is trying to help.** It just has a different definition of done than you do, and it's your job to align the two.

@@ -14,7 +14,7 @@ answers_questions:
   - How does structured data provide reliability guarantees?
 ---
 
-Simon Willison put it perfectly:
+Simon Willison:
 
 > "You can train a model on a collection of previous prompt injection examples and get to a 99% score at detecting new ones. And that's useless because in application security, **99% is a failing grade.**"
 
@@ -24,7 +24,7 @@ In high-stakes domains (financial transactions, medical information, security co
 
 The gap between AI that demos well and AI that actually ships appears to be less about model capabilities and more about reliability architecture.
 
-We are back at engineering 101, and structure might be one way to bridge it.
+We are back at engineering 101, and structure might be one way to bridge the gap.
 
 ## The 99% problem
 
@@ -60,9 +60,7 @@ The LLM's role shifts from knowledge base to interface layer: extracting structu
 
 ## The missing layer
 
-Here's what the market is optimizing for: bigger context windows, better embeddings, faster retrieval, cheaper tokens.
-
-Here's what's systematically undervalued: extraction accuracy, schema design, query reliability, validation logic.
+The market is optimizing for bigger context windows, better embeddings, faster retrieval, and cheaper tokens. It systematically undervalues extraction accuracy, schema design, query reliability, and validation logic.
 
 Most production systems use both embeddings and structure, in hybrid search combining semantic retrieval with structured queries. Research shows a 25-45% improvement in recall when combining both approaches.
 
@@ -78,14 +76,12 @@ In high-stakes domains, probabilistic failure modes create problems:
 
 The question shifts from "can your AI answer questions?" to "Can you guarantee it won't fail catastrophically in critical domains?"
 
-Structure provides one way to approach this guarantee.
-
 ## What this suggests
 
-The demo-to-production gap persists. Models get better at impressive demos while production requirements remain uncompromising about reliability in high-stakes domains.
+Models get better at impressive demos, while high-stakes production stays uncompromising about reliability.
 
 For evaluating AI investments, a useful question might be:
 
 > "How will we structure our data to make outputs reliably usable in domains where errors have real consequences?"
 
-If you want to see how people like Guido van Rossum (Python's creator) are thinking about this, check out [TypeAgent](https://github.com/microsoft/TypeAgent). Microsoft's exploration of structured RAG and logical memory for agents.
+If you want to see how people like Guido van Rossum (Python's creator) are thinking about this, check out [TypeAgent](https://github.com/microsoft/TypeAgent), Microsoft's exploration of structured RAG and logical memory for agents.

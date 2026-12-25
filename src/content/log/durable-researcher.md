@@ -29,11 +29,11 @@ The first version was good at the wrong thing.
 
 It wrote beautiful overviews. It planned sub-queries, browsed in parallel, took notes, checked its coverage, and produced a polished report. Ask it to survey a field and it shined. Ask it for one number, like a cash-flow figure from a filing, and it handed you a thoughtful essay about the company instead.
 
-So I added a citation verifier. It checked every claim in the report against the agent's notes and triggered a rewrite when the evidence was thin. Clean. Obviously the kind of thing a research agent should have.
+So I added a citation verifier. It checked every claim in the report against the agent's notes and triggered a rewrite when the evidence was thin. Obviously the kind of thing a research agent should have.
 
 The evals said it made things worse. I switched it off.
 
-Build what seems right. Test it on real tasks. Read the failures. And when the data turns on you, quarantine your cleverness until you understand it.
+When the data turns on you, quarantine your cleverness until you understand it.
 
 ## The durable research loop
 
@@ -50,7 +50,7 @@ The stack: Bun and TypeScript, [Pi](https://github.com/earendil-works/pi) for th
 <img src="/images/durable-researcher/durable-researcher-system-architecture.png" alt="System architecture: User, Ink terminal UI, Pi agent loop, Steel browser sessions, Postgres checkpoints, verifier calls, and final report." class="img-light" loading="lazy">
 <img src="/images/durable-researcher/durable-researcher-system-architecture-dark.png" alt="System architecture: User, Ink terminal UI, Pi agent loop, Steel browser sessions, Postgres checkpoints, verifier calls, and final report." class="img-dark" loading="lazy">
 
-None of it is exotic. The product lives in the fit between the pieces.
+None of it is exotic.
 
 Campaign mode pushes the same idea further. Long research runs are split into bounded pulses, each with its own task ID, objective, report, judge decision, usage, and source inventory. That avoids one giant long conversation while preserving the user-visible behavior of one continuous run.
 
@@ -98,7 +98,7 @@ The additional tweak was to lean into what the model already knows: if we alread
 
 Another failure mode: search loops. The agent would fire seventeen searches in a row, tweaking keywords each time, browsing nothing. Every search cost money and taught it almost nothing.
 
-The fix was simple: no more than two searches in a row without a browse. The exact number mattered less than the behavior it named. Searching without browsing is reading the card catalog and never opening a book, and the prompt had to say so.
+The fix: no more than two searches in a row without a browse. The exact number mattered less than the behavior it named. Searching without browsing is reading the card catalog and never opening a book, and the prompt had to say so.
 
 Both rules are one rule with two faces: take the second hop. Read something and let it change what you do next, instead of firing another query into the dark. The Claude Code harness I took apart in part one never takes that hop. Most of this project was teaching mine to.
 
@@ -165,8 +165,6 @@ The rewrite was not wrong in principle. My implementation had specific, findable
 So I fixed the verifier, not the writer: semantic matching, OR scoring for grouped citations, edit-narration stripping, a best-version guard, and a skeptic refuter at the decision boundary.
 
 Then I turned it back on by default.
-
-Switching the losing build off gave me room to see why it lost.
 
 <img src="/images/durable-researcher/durable-researcher-verifier-arc.png" alt="The verifier arc: v1 regressed citation quality by 0.22, was quarantined, three bugs were found during autopsy (verbatim matching, multi-cite AND scoring, edit narration), then v2 was re-enabled with semantic matching and OR scoring." class="img-light" loading="lazy">
 <img src="/images/durable-researcher/durable-researcher-verifier-arc-dark.png" alt="The verifier arc: v1 regressed citation quality by 0.22, was quarantined, three bugs were found during autopsy (verbatim matching, multi-cite AND scoring, edit narration), then v2 was re-enabled with semantic matching and OR scoring." class="img-dark" loading="lazy">
@@ -243,8 +241,6 @@ That became the discipline: plan, diff, review, fix the review. The agent helps 
 Building one agent with help from another collapsed the line between product and tool.
 
 Reading the research agent's outputs carefully turned out to be the same discipline as reading the coding agent's diffs carefully.
-
-Make the work visible. Route before acting. Refuse cheap fixes. Retire features when the evidence turns on them.
 
 Ask me again after some more work lands. Something else will have failed by then, and that is the point.
 

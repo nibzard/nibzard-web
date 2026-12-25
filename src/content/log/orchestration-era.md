@@ -18,17 +18,15 @@ answers_questions:
     The most experienced developers, the ones who've built systems from scratch, debugged the impossible, and shipped products that millions use, are often the most skeptical about AI coding tools. They've seen enough hype cycles to know that a demo isn't a product.
 </blockquote>
 
-Skepticism is healthy. But some workflows with AI coding agents are genuinely productive now, and the difference between productive and frustrating sessions isn't the model or the interface. It's how the agent orchestrates work.
+Skepticism is healthy. But some workflows with AI coding agents are genuinely productive now, and what separates productive sessions from frustrating ones is how the agent orchestrates work, not the model or the interface.
 
 I analyzed hundreds of my AI conversations across multiple projects (web development, plugin systems, pattern documentation, iOS development, and education) to understand what actually works.
 
-The sessions that went well weren't about better prompts. They were about how the agent delegated tasks, coordinated subagents, and verified changes.
+In the sessions that went well, the agent delegated tasks, coordinated subagents, and verified changes. Better prompts weren't the reason.
 
 ## Exploration is delegated; implementation is centralized
 
-Every time the agent spawned subagents, it never delegated final implementation to them.
-
-Subagents were consistently used for exploration and research, never for writing the final code.
+The agent used subagents for exploration and research, and never for writing the final code.
 
 In my web project, the workflow looked like this:
 - Spawn subagent: "Find how the newsletter component works"
@@ -38,9 +36,7 @@ In my web project, the workflow looked like this:
 
 The main agent made many more edits than it created new files: editing existing code, not rewriting from scratch.
 
-The pattern that emerges: delegate understanding, not implementation.
-
-The main agent makes changes. Subagents explore, research, and synthesize so the main agent knows what to change.
+Delegate understanding, not implementation. Subagents explore, research, and synthesize so the main agent knows what to change.
 
 When you try to delegate both exploration and implementation to subagents, you get merge conflicts, lost context, and the sense that the tool is working against you.
 
@@ -75,8 +71,6 @@ User request → Task exploration → Plan → Approval → Implementation
 
 The main agent retains control of the Edit tool. Subagents explore using Read, Grep, and Glob. The main agent makes changes.
 
-Subagents are researchers. The main agent is the writer.
-
 ## Ask before acting
 
 Claude Code's `AskUserQuestion` tool is one of those features that seems obvious in retrospect: let the agent ask clarifying questions instead of making assumptions.
@@ -100,7 +94,7 @@ What the tool enables:
 User request → Task exploration → Agent asks clarifying questions → Plan → Implementation
 ```
 
-This isn't overhead. It's a simple mechanism that prevents wasted work on wrong assumptions. [Boris Cherny noted this feature](https://www.threads.net/@boris_cherny/post/DP6_Rc-k78s) when it launched, and it's since become [one of the most discussed capabilities](https://juejin.cn/post/7589962224796287014) in the Claude Code community.
+It's a simple mechanism that prevents wasted work on wrong assumptions. [Boris Cherny noted this feature](https://www.threads.net/@boris_cherny/post/DP6_Rc-k78s) when it launched, and it's since become [one of the most discussed capabilities](https://juejin.cn/post/7589962224796287014) in the Claude Code community.
 
 ## Never trust an edit without verification
 
@@ -138,21 +132,15 @@ Sessions with more positive feedback had better outcomes.
 
 In my web project, the ratio of positive feedback to corrections was much better than in other projects.
 
-When the agent did something well, saying so wasn't just politeness. It was training data for future interactions.
-
-When you see good behavior, call it out. It improves future sessions.
+When you see good behavior, call it out. Saying so gives the agent something to go on in future interactions.
 
 ## Course-correct early, not late
 
 I interrupted a session mid-workflow once, and it wasted effort: the agent was mid-implementation when I provided new direction.
 
-Course-correct during planning, not implementation.
-
-Approve the plan, not just the code.
+Course-correct during planning, not implementation. Approve the plan as well as the code.
 
 ## What actually works
-
-If you're frustrated with AI coding tools, the problem might not be the model. It might be how the agent orchestrates work.
 
 Subagents explore. Use them for codebase research, not implementation. One task per subagent. If you need multiple things explored, spawn multiple subagents in parallel.
 
@@ -164,10 +152,4 @@ Verify everything. The agent verifies after each Edit.
 
 Reinforce good behavior. When the agent does something well, say so.
 
-The sessions that work well are the ones where:
-- Exploration is delegated, implementation is centralized
-- Changes are verified continuously
-- Questions are asked before action
-- Multiple subagents coordinate in parallel
-
-Better prompts won't fix a broken workflow. The agent's orchestration patterns (delegation, verification, and handoffs) are what matter.
+If you're frustrated with AI coding tools, look at how the agent orchestrates work before you blame the model. Better prompts won't fix a broken workflow.

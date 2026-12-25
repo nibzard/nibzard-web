@@ -23,8 +23,6 @@ When you make one part of a system dramatically faster, you reveal where it was 
 
 At Anthropic, 90% of code is now written by AI. Engineering, once the primary constraint, has been obliterated as a bottleneck.
 
-What emerged in its place?
-
 ## The new constraints
 
 **Decision-making.** What should we build? Who decides? How do we align? When code generation becomes instantaneous, the time spent debating requirements and priorities suddenly dominates the development cycle.
@@ -32,8 +30,6 @@ What emerged in its place?
 **Integration.** The merge queue collapsed under the weight of AI-generated pull requests. Code review processes, designed for human-paced development, crumbled under the volume. Traditional CI/CD pipelines became the chokepoint.
 
 **Context.** The difference between knowing your internal documents, Slack conversations, and domain expertise versus starting from scratch is "entirely the difference between a good answer and a bad answer."
-
-This is the pattern of progress: solve one constraint, amplify the next.
 
 ## Historical echoes
 
@@ -59,7 +55,7 @@ The competitive advantage doesn't come from having the best AI. It comes from gi
 
 ## What this means for organizations
 
-Every company using AI will face this amplification effect. The question isn't whether it will happen, but which constraint will emerge first.
+Every company using AI will face this amplification effect. They differ in which constraint shows up first.
 
 **For Software Companies:**
 - Coding speed → Decision paralysis
@@ -78,41 +74,21 @@ Every company using AI will face this amplification effect. The question isn't w
 
 ## The preparation problem
 
-Most organizations aren't ready for their new bottlenecks.
+Most organizations aren't ready for their new bottlenecks. They hire more engineers when they need better product managers. They invest in faster hardware when they need clearer communication protocols.
 
-They're still optimizing for the old constraint. Hiring more engineers when the real need is better product managers. Investing in faster hardware when the real need is clearer communication protocols.
-
-The winners will be those who anticipate the amplification.
-
-Instead of just implementing AI tools, they'll ask: "When this constraint disappears, what becomes the new limitation? How do we strengthen that now?"
+The winners will be those who anticipate the amplification. They'll ask: "When this constraint disappears, what becomes the new limitation? How do we strengthen that now?"
 
 ## The meta-pattern
 
-The pattern has another layer.
+Every breakthrough reorganizes constraints. The organizations that thrive will be the ones that redesign their systems around the new constraints, not the ones that get the best AI tools first.
 
-Every breakthrough reorganizes constraints. The system doesn't just get faster; it gets fundamentally different.
-
-The organizations that thrive aren't those that get the best AI tools first. They're those that redesign their systems around the new constraint landscape.
-
-When everyone can generate code instantly, competitive advantage flows to those who know what code to generate and why.
-
-When everyone can create content at scale, advantage flows to those who understand what content matters and for whom.
-
-When everyone can analyze data automatically, advantage flows to those who know which questions to ask.
+When everyone can generate code instantly, competitive advantage flows to those who know what code to generate and why. The same goes for content (what matters, and for whom) and for data (which questions to ask).
 
 ## The strategic question
 
-So the question isn't whether AI will make your work faster. It's what bottleneck it will reveal in your organization.
+AI will make your work faster. What bottleneck will it reveal in your organization?
 
-Are you ready for it?
-
-The organizations that answer this question correctly and prepare accordingly will have overwhelming advantages in the AI-native economy.
-
-The rest will find themselves optimizing for constraints that no longer exist while struggling with limitations they never saw coming.
-
----
-
-*Every breakthrough amplifies what comes next. The wise prepare for the bottleneck they can't yet see.*
+The organizations that answer this question correctly and prepare for it will have overwhelming advantages. The rest will keep optimizing for constraints that no longer exist.
 
 ## Related on this site
 

@@ -31,7 +31,7 @@ This wasn't the first time I'd fought my tools over file naming. But this time I
 
 ## The core problem: .md isn't neutral
 
-The moment you name a file `*.md`, you're sending a signal to every tool in your development stack:
+Every tool in your development stack reads `*.md` its own way:
 
 **Static site generators** see content to be published. Astro, Next.js with MDX, Docusaurus, and Jekyll all glob `**/*.md` by default and want to turn your instruction file into a web page.
 
@@ -47,20 +47,20 @@ The moment you name a file `*.md`, you're sending a signal to every tool in your
 
 ## What I wanted vs what I got
 
-What I wanted was simple:
+I wanted:
 - Folder-specific rules for AI agents
 - One instruction file per package when needed
 - Predictable discovery (nearest file wins)
 - Human-readable for code review
 - Zero automatic processing or publication
 
-What I got was a cascade of build failures, content validation errors, and the need to fight my tools at every turn.
+What I got was a cascade of build failures and content validation errors.
 
-The problem is that `.md` carries implicit assumptions. It says "I'm content meant for humans to read, format, and publish." But AI agent instruction files are operational contracts. They're meant for machines to execute, not for humans to consume as content.
+`.md` carries implicit assumptions. It says "I'm content meant for humans to read, format, and publish." But AI agent instruction files are operational contracts. They're meant for machines to execute, not for humans to consume as content.
 
 ## The breakage pattern
 
-Here's exactly what happened when I added `CLAUDE.md` to my Astro project:
+This is what happened when I added `CLAUDE.md` to my Astro project:
 
 1. **Content collection validation failed**: Astro's content collections automatically picked up `CLAUDE.md` and tried to validate it against my blog post schema
 2. **Build errors**: The missing required frontmatter fields (title, description, date, tags) caused the build to crash
@@ -71,13 +71,9 @@ I tried fighting this with exclude globs, schema loopholes, and slug filters. Ea
 
 ## The simple solution: dotfiles
 
-The cleanest solution is to stop using `.md` for agent instruction files.
-
-Use dotfiles with clear names:
+Stop using `.md` for agent instruction files. Use dotfiles with clear names:
 - `.claude` for Claude-specific instructions
 - `.agents` for open format for guiding coding agents [managed by OpenAI](https://agents.md/)
-
-The benefits are immediate:
 
 **Automatic exclusion**: Most glob patterns (`**/*.md`) skip dotfiles by default, which means static site generators, formatters, and other tools won't accidentally process your instruction files.
 
@@ -88,8 +84,6 @@ The benefits are immediate:
 **Predictable behavior**: No custom exclude patterns, no conditional logic, no fighting your tools.
 
 ## Implementation details
-
-Here's what this looks like in practice:
 
 ### File structure
 ```
@@ -128,7 +122,7 @@ This gives you full Markdown syntax highlighting without triggering any of the a
 
 **`.txt` is too generic**: It's difficult to target in ignore patterns and doesn't communicate purpose. Tools might still try to process it, and it lacks the semantic clarity of a purpose-built filename.
 
-**Custom extensions** require configuration**: You'd need to teach every tool about your custom extension, which defeats the purpose of avoiding configuration.
+**Custom extensions require configuration**: You'd need to teach every tool about your custom extension, which defeats the purpose of avoiding configuration.
 
 **Dotfiles are universally understood**: Almost every development tool recognizes that dotfiles are meant for configuration and should be left alone by default.
 
@@ -141,15 +135,11 @@ The same logic applies to any operational file that shouldn't be treated as cont
 - Technical documentation that's meant for reference, not publication
 - Build scripts or deployment instructions in Markdown format
 
-The key insight is that **file extensions carry intent**. `.md` says "publish me," while `.claude` says "execute these instructions."
+**File extensions carry intent**. `.md` says "publish me," while `.claude` says "execute these instructions."
 
 ## What I learned
 
-We're configuring complex toolchains as much as writing code now. File names are how we communicate intent to both humans and machines.
-
 If we rename `CLAUDE.md` to `.claude`, the build errors should disappear. No more schema validation, no more exclude patterns, no more fighting tools. The file becomes what it was meant to be: operational instructions for AI agents, not content for human consumption.
-
-Sometimes the best solution is to align with the conventions your tools already understand.
 
 ## Reader feedback: the case for `.filename.md`
 
@@ -159,15 +149,11 @@ The logic is appealing: dot prefixes give automatic exclusion while `.md` extens
 
 It's an elegant approach if we think of agent instructions as Markdown content. But I'm hesitating because these files aren't really blog posts or documentation. They're evolving toward becoming multi-format containers that might hold Markdown alongside JSON schemas, code examples, or structured metadata.
 
-The question becomes: are we writing Markdown files that happen to contain instructions, or instruction files that happen to use Markdown syntax? I'm leaning toward the latter.
+Are we writing Markdown files that happen to contain instructions, or instruction files that happen to use Markdown syntax? I'm leaning toward the latter.
 
 ## Bottom line
 
-`.md` is not a neutral container for text. It's a signal that triggers a cascade of automatic processing: publishing, formatting, compiling, and indexing.
-
-AI agent instruction files need the opposite. They should be predictable, stable, and left alone by default.
-
-Give them a distinct filename or use a dotfile. Keep the content readable and Markdown-like for editors, but let the filename communicate their true purpose.
+AI agent instruction files should be predictable, stable, and left alone by default. Give them a distinct filename or use a dotfile. Keep the content readable and Markdown-like for editors, but let the filename communicate their true purpose.
 
 ## Related on this site
 

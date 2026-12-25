@@ -126,9 +126,9 @@ So you now have two parallel Claude CLIs:
 
 ### My experience with the Max plan
 
-I treated myself to the Max yearly plan for Christmas 2025 during that promotion. After 24 hours with three parallel agents running, I'd used about 40% of the 5-hour quota window—plenty for my workflow.
+I treated myself to the Max yearly plan for Christmas 2025 during that promotion. After 24 hours with three parallel agents running, I'd used about 40% of the 5-hour quota window, plenty for my workflow.
 
-The speed is the real difference: GLM-4.7 does 55+ tokens/second. The Max Plan gets you ~2,400 prompts every 5 hours, or about 3× the Claude Max (20x) allowance.
+The difference is speed: GLM-4.7 does 55+ tokens/second. The Max Plan gets you ~2,400 prompts every 5 hours, or about 3× the Claude Max (20x) allowance.
 
 ---
 
@@ -137,8 +137,6 @@ The speed is the real difference: GLM-4.7 does 55+ tokens/second. The Max Plan g
 GLM-4.7 introduces interleaved thinking, a reasoning pattern that interleaves thoughts with actions and responses. Instead of generating all thinking at once, the model can now reason iteratively and refine its approach in real time as it interacts with tools.
 
 ### Interleaved thinking
-
-The key improvement is the ability to interleave reasoning with tool calls and responses across multiple turns:
 
 ![Interleaved Thinking Pattern](https://z-cdn-media.chatglm.cn/prompts-rich-media-resources/4.7-blog/upload_058e166eb117f1c394d0505429b6248c.png)
 

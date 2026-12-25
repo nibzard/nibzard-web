@@ -26,7 +26,7 @@ Lately that's meant Convex for auth, exa.ai for search, ESP32-P4 for hardware. E
 
 The AI agent flailed. It made assumptions. It hallucinated APIs. We burned time debugging things that would have been obvious if the model had ever seen the documentation before.
 
-But some projects worked anyway. And the difference wasn't the tool. It was the workflow.
+But some projects worked anyway. The difference was the workflow, not the tool.
 
 ## The chasm
 
@@ -40,9 +40,9 @@ Fast-moving startups change their products, interfaces, and surfaces constantly.
 
 The biggest issue was simply that the CLI expected human input. What we needed was a flow built for agents, a better agent experience.
 
-To their credit, Convex gets this. They've since built dedicated AI tooling: downloadable `.cursorrules`, an `LLM Leaderboard`, and AI-specific components for agents. They're not just claiming AI-friendliness; they're evaluating and publishing results. That's how you bridge the gap.
+To their credit, Convex gets this. They've since built dedicated AI tooling: downloadable `.cursorrules`, an `LLM Leaderboard`, and AI-specific components for agents. They evaluate it and publish the results.
 
-Once the project is bootstrapped and everything works, it becomes easier. But getting there? Painful.
+Once the project is bootstrapped and everything works, it becomes easier. But getting there was painful.
 
 <blockquote class="featured-quote secondary">
     The bridge across the chasm is simple: strong feedback loops.
@@ -58,11 +58,9 @@ Every change got compiled, flashed to the device, and monitored via serial logs.
 
 The ESP32-P4 is outside the weights. But the **feedback loop** made it irrelevant. The agent learned from reality, not from pre-trained knowledge.
 
-Strong feedback loops beat pre-trained knowledge every time.
-
 ## GitHub issues as task management
 
-Something that surprised me: using GitHub issues for task management actually works.
+To my surprise, using GitHub issues for task management actually works.
 
 I created a skill that takes an idea, analyzes the project's current state, and creates a GitHub issue with all the details. I just dump thoughts into the system and it figures out:
 
@@ -70,7 +68,7 @@ I created a skill that takes an idea, analyzes the project's current state, and 
 - What context is missing
 - How to break it down into tractable work
 
-This became the central nervous system for Scribe. Ideas flowed in, issues got created, work happened.
+Scribe ran on this. Ideas flowed in, issues got created, work happened.
 
 The AI doesn't need to know everything about the project. It just needs to be able to read the issues and understand what to do next.
 
@@ -90,13 +88,9 @@ I needed to research leads, people who had reached out to me. Could have built s
 
 Instead, I pointed a pure CLI agent to Exa.ai API and [Steel.dev](https://steel.dev/) API and let it figure it out.
 
-No complex flow. No fragile scraping infrastructure. Just an agent with a browser and a goal.
-
 Agentic scraping beats complex flows because the agent can adapt when the site changes. Complex flows break when the HTML shifts. Agents just look for the new pattern.
 
 ## The LESSONS_LEARNED.md trick
-
-This one's simple but powerful.
 
 I add one line to my `AGENTS.md` or `CLAUDE.md`:
 
@@ -106,7 +100,7 @@ Always read LESSONS_LEARNED.md before starting work.
 
 The file contains a few bullet points about what's been learned on this project: gotchas, patterns that don't work, things to avoid.
 
-The agent checks it before every task. It catches mistakes before they happen. It's not a comprehensive documentation file. It's just enough to keep us on the right track.
+The agent checks it before every task. It catches mistakes before they happen. It's just enough to keep us on the right track.
 
 <blockquote class="featured-quote unattributed">
     LESSONS_LEARNED.md is gold.
@@ -114,13 +108,13 @@ The agent checks it before every task. It catches mistakes before they happen. I
 
 ## The configuration mess
 
-Here's what sucks right now: `.claude` vs `.codex` vs `.agents` vs everything else.
+What sucks right now: `.claude` vs `.codex` vs `.agents` vs everything else.
 
 Skills marketplaces are confusing. Vercel has one. There's a skill for finding skills. Everyone has their own format, their own discovery mechanism, their own installation process.
 
 I mostly use agents to create and update skills at this point. I manage different agents with different configurations. It works, but it's messy.
 
-The ecosystem is still figuring itself out. We're in the messy middle: innovation outpaces standardization.
+The ecosystem is still figuring itself out.
 
 ## What works
 
@@ -139,5 +133,3 @@ Agents beat complex flows for scraping, research, and exploration: give an agent
 LESSONS_LEARNED.md is a simple force multiplier: a few bullet points save hours of wrong turns.
 
 The skills ecosystem is messy. We're in early days; use agents to create agents until the tooling catches up.
-
-The tools are getting better. The workflows are getting clearer. But the fundamental lesson remains: when you're working outside the weights, build systems that learn from reality rather than relying on what the model already knows.

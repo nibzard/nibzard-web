@@ -98,9 +98,7 @@ Finally, it writes a natural-language response grounded in what it retrieved.
 
 ## The evidence in your GSC
 
-Now the SEO-relevant part.
-
-That 31-word query I showed you? It has clear signatures of AI origin:
+That 31-word query has clear signatures of AI origin:
 
 - **Tool/code-like vocabulary**: "github repository", "implementation architecture"
 - **Long structured text**: 31 words, comma-separated clauses
@@ -118,11 +116,9 @@ And it's not alone. Here are more examples from real GSC data:
 | "playwright connect_over_cdp documentation python" | Underscore method name + language, very specific |
 | "which headless browser api should i integrate if i want an http endpoint my bots and llm agents can call on demand?" | Full question as query, 24 words |
 
-These queries have **zero clicks** but **impressions**. Why? Because they're so specific, they match few pages, but when they do match, your page shows up.
+These queries have **zero clicks** but **impressions**. They're so specific that they match few pages, but when they do match, your page shows up.
 
 ## Why this matters for SEO
-
-There are three practical implications here.
 
 ### 1. New keyword patterns are emerging
 
@@ -132,7 +128,7 @@ AI-generated queries are:
 - More specific (exact method names, versions, documentation paths)
 - Question-shaped but keyword-dense
 
-If you're seeing these in GSC, it's not spam. It's a new kind of traffic source.
+If you're seeing these in GSC, treat them as a new kind of traffic source, not as spam.
 
 ### 2. Content should match AI query patterns
 
@@ -182,9 +178,7 @@ When you ask ChatGPT a question, it doesn't just "know" the answer. It:
 
 Your content can appear in step 2, even if the human never visited Google directly.
 
-This is the new SEO frontier: **optimizing for AI rewriters**, not just human searchers.
-
-The evidence is already in your GSC. You just have to know what you're looking at.
+So SEO now includes **optimizing for AI rewriters** as well as human searchers. The evidence is already in your GSC.
 
 ## See this live
 

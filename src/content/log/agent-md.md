@@ -126,7 +126,7 @@ if !target → next()
 return buildMarkdownResponse(...)            // read file, prepend metadata, set headers
 ```
 
-One small piece that matters: a `RESERVED_ROOT_SEGMENTS` set so paths like `/about`, `/cv`, `/projects`, `/log/`, `/tags/` don't get resolved as content slugs. Otherwise the regex `/^\/([^/]+)$/` will happily try to serve `/about` as a log post. Reserve those upfront.
+You also need a `RESERVED_ROOT_SEGMENTS` set so paths like `/about`, `/cv`, `/projects`, `/log/`, `/tags/` don't get resolved as content slugs. Otherwise the regex `/^\/([^/]+)$/` will happily try to serve `/about` as a log post. Reserve those upfront.
 
 ## 3. The `Link: rel="alternate"` header
 

@@ -17,7 +17,7 @@ answers_questions:
 
 I was watching the [Clojure documentary](https://www.youtube.com/watch?v=Y24vK_QDLFg) this weekend. Rich Hickey talking about simplicity, immutability, the whole thing. And while it played on one screen, I got a training run going on my phone.
 
-Not because anyone asked for it. Just because I could.
+Nobody asked for it. I did it because I could.
 
 Firing off an 8B fine-tune on [Thinking Machines Tinker](https://www.thinkingmachines.ai/) from your phone while watching a documentary about that language is where we are now.
 
@@ -31,19 +31,19 @@ I ran three frontier models (GPT-5.4, GPT-5.4-mini, Opus 4.7) on the full 558 Mu
 
 415 out of 558 tasks had at least one passing solution. One solution per task, best model wins. No over-representation.
 
-The remaining 115 tasks—all three models failed—got recovered with a fix loop. Take the best failing candidate, send it back to GPT-5.4-mini with the error message, iterate up to 3 rounds. That produced both direct pairs and fix-mode pairs (prompt + broken code + error → fixed code).
+The remaining 115 tasks (all three models failed) got recovered with a fix loop. Take the best failing candidate, send it back to GPT-5.4-mini with the error message, iterate up to 3 rounds. That produced both direct pairs and fix-mode pairs (prompt + broken code + error → fixed code).
 
-Then I padded it out with synthetic data: multi-sample pairs from best-of-K runs (~1,440), evol-instruct rewrites (~425), and 52 4Clojure problems. Same bar—must pass verification.
+Then I padded it out with synthetic data: multi-sample pairs from best-of-K runs (~1,440), evol-instruct rewrites (~425), and 52 4Clojure problems. Same bar: must pass verification.
 
 The core dataset is 2,459 pairs. After holding out 111 tasks for evaluation (matched by function name, both kebab and snake case to prevent leakage), the training set was 2,059 pairs.
 
-How selective? Not very. Pure functional correctness—syntax + lint + tests pass. No code quality scoring, no style filtering, no manual review, no redundancy pruning beyond one-solution-per-task dedup. If the tests passed, it went in.
+How selective? Not very. Pure functional correctness: syntax + lint + tests pass. No code quality scoring, no style filtering, no manual review, no redundancy pruning beyond one-solution-per-task dedup. If the tests passed, it went in.
 
 LoRA rank 32 on Qwen3-8B-Base, 3 epochs, cosine schedule, max seq 2048. Nothing exotic. Then RLVR with GRPO on top. [Full training code here](https://github.com/nibzard/clojure-llm).
 
 Baselines: Opus 4.7 at 45% pass@1. GPT-5.4 at 64% pass@1.
 
-The goal was pass@1—can the model solve it in one shot, no retries, no hints.
+The goal was pass@1: can the model solve it in one shot, no retries, no hints.
 
 ## The results (on their own terms)
 
@@ -57,7 +57,7 @@ Four hours of RL training for +4.5 points. Did not beat Opus. On its own terms, 
 
 The RL training was ugly. 10 iterations, pass rates bouncing between 43% and 70%. We had to fall back to REINFORCE because GRPO's importance sampling kept breaking on tensor shapes. Noisy loss, not much signal.
 
-But we kept going. A second RLVR run with shaped rewards—syntax check 0.1, clj-kondo lint 0.2, load success 0.1, test pass 0.6—got the 8B to 48.6%. That finally beats Opus. First W.
+But we kept going. A second RLVR run with shaped rewards (syntax check 0.1, clj-kondo lint 0.2, load success 0.1, test pass 0.6) got the 8B to 48.6%. That finally beats Opus. First W.
 
 Then we ran the same pipeline on Qwen3-30B-A3B, a Mixture-of-Experts model (30B total parameters, 3B active per token). Same 2,459 SFT pairs. Same shaped reward RLVR on top.
 
@@ -67,7 +67,7 @@ The model scale did what model scale does. Same data, more capacity, better resu
 
 ## Enter best-of-K
 
-So we—Claude and I—tried best-of-K. Generate K samples, grab the first one that passes.
+So we (Claude and I) tried best-of-K. Generate K samples, grab the first one that passes.
 
 8B SFT model at K=16: 72.1%. At K=8: 64.9%. Already beats GPT-5.4's 64%.
 
@@ -77,7 +77,7 @@ But the 30B model tells a better story. 83.8% best-of-16. 75.7% best-of-8. That 
 
 ## Here's the problem
 
-The 8B SFT-only model—the one with zero RL—also maxes out at 72.1%.
+The 8B SFT-only model, the one with zero RL, also maxes out at 72.1%.
 
 Same number.
 
@@ -85,21 +85,21 @@ RLVR taught the model nothing new. It just made the model a bit more consistent 
 
 To be specific: best-of-2 went from 47.7% to 55.9%. That's real if you're paying per inference call in production. If you're trying to crack problems the model doesn't know how to solve, it's irrelevant.
 
-And then there's the shaped rewards trap. The second RLVR run—the one that hit 48.6% pass@1 and beat Opus? It lowered the best-of-K ceiling from 72.1% to 64.0%. Same thing happened on the 30B model: SFT ceiling was 83.8%, RLVR dropped it to 79.3%.
+And then there's the shaped rewards trap. The second RLVR run, the one that hit 48.6% pass@1 and beat Opus? It lowered the best-of-K ceiling from 72.1% to 64.0%. Same thing happened on the 30B model: SFT ceiling was 83.8%, RLVR dropped it to 79.3%.
 
 Shaped rewards made the model more consistent at what it already knew, but narrowed its solution distribution. The model got better at finding *one* path to the answer, but forgot alternative paths. Binary rewards (pass/fail, nothing in between) preserved diversity better. The ceiling stayed at 72.1%.
 
 This is the kind of thing you only see if you run best-of-K. If you only look at pass@1, shaped rewards look like a clear win. They're not. They're a tradeoff.
 
-The actual ceiling is SFT data quality. 2,459 pairs. The remaining tasks that never pass—those are real gaps. Weird APIs, tricky algorithms, Java interop stuff. More RLVR runs don't move those.
+The actual ceiling is SFT data quality. 2,459 pairs. The remaining tasks that never pass are real gaps: weird APIs, tricky algorithms, Java interop stuff. More RLVR runs don't move those.
 
 ## From benchmark to agent
 
-The whole point wasn't just leaderboard numbers. It was building something you could actually deploy.
+The whole point was to build something you could actually deploy.
 
 Clojure is unusually good for this. The REPL gives you instant feedback. clj-kondo catches issues without running anything. clojure.test handles correctness. And because Clojure compiles per-form, not per-file, a function can fail without taking down the whole module. Python doesn't give you that granularity.
 
-I wired the 30B RLVR model into a pi-mono agent extension. You give it a task, it writes code, runs it through the verifier stack, and iterates until something passes. The test runner isn't just the eval anymore, it's the product.
+I wired the 30B RLVR model into a pi-mono agent extension. You give it a task, it writes code, runs it through the verifier stack, and iterates until something passes.
 
 JVM startup latency is real though. 2-3 seconds versus Python's 50ms. Java stack traces are harder for an agent to parse than Python tracebacks. You only run into this stuff when you go from "can the model pass tests?" to "can an agent actually ship code?"
 
@@ -111,7 +111,7 @@ JVM startup latency is real though. 2-3 seconds versus Python's 50ms. Java stack
 
 Shaped rewards are a tradeoff, not a free lunch. They raise pass@1 but lower the diversity ceiling. If your verifier only gives you pass/fail, that's probably fine. If you're building a graded reward signal, watch what it does to best-of-K, not just pass@1.
 
-SFT did most of the heavy lifting. Model scale multiplied it. RLVR helped at the margins. Data was the bottleneck from day one. 2,459 pairs gets you far, but the ceiling is set by what the model has seen, not how many RL iterations you run on top.
+SFT did most of the heavy lifting, model scale multiplied it, and RLVR helped at the margins. Data was the bottleneck from day one. 2,459 pairs gets you far, but the ceiling is set by what the model has seen, not how many RL iterations you run on top.
 
 The verifier loop is the product. The training was research.
 

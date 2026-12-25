@@ -23,11 +23,11 @@ Intent in, evidence out. One real-browser run returns one of three outcomes, alw
 
 So Anthropic shipped [dynamic workflows](https://x.com/trq212/status/2061907337154367865). Mostly, it validated two months of work. They got to "orchestrate separate Claudes with their own context windows" from the coding side, with a clean framework and the names for why. I'd been feeling toward the same thing from the browser side, with far less clarity. The post is what gave me the words.
 
-Here's what it nails, what shipping against it this week cost us, and three things I'd add from a place where the substrate bites back.
+This is what it nails, what shipping against it this week cost us, and three things I'd add from a place where the substrate bites back.
 
 ## The three failure modes are real, and now they have names
 
-The sharpest thing in the post isn't the API. It's the taxonomy. Long single-context runs fail in three specific ways:
+The sharpest thing in the post is the taxonomy. Long single-context runs fail in three specific ways:
 
 - **Agentic laziness**: the agent declares victory after partial progress. Twenty of fifty review items, then "done."
 - **Self-preferential bias**: ask it to grade its own work against a rubric and it grades on a curve it set.
@@ -94,7 +94,7 @@ The manifesto already said it in plain English: when one more run can answer a r
 
 The post frames quarantine as a triage move: let the agents reading untrusted public content use read-only tools, and let a separate privileged actor act on their structured summaries. It's pitched as a nice-to-have.
 
-For a browser agent it's load-bearing. Reading adversarial untrusted content is the entire job. Every page is potential prompt injection; a site can try to steer the agent the second it loads. If the context that ingests a hostile page also holds the "submit payment" or "delete account" button, you've wired the attack surface straight to the trigger.
+A browser agent can't work without it. Reading adversarial untrusted content is the entire job. Every page is potential prompt injection; a site can try to steer the agent the second it loads. If the context that ingests a hostile page also holds the "submit payment" or "delete account" button, you've wired the attack surface straight to the trigger.
 
 So we're pulling quarantine up the stack, from triage trick to default posture. A reader context that ingests page content can't take privileged actions; it can only emit a structured summary. A separate actor context acts on the summary, never the raw page.
 
@@ -114,7 +114,7 @@ One smaller thing in the same spirit. The post's "one verifier per rule" diagram
 
 None of this makes the browser easy. It makes failure useful, which is the only thing we've ever promised. Dynamic workflows are a means to that. A run is complete not because the agent says so, but because the evidence proves what happened. And when it didn't happen, the evidence says why, and what to try next.
 
-The post gave that instinct a vocabulary and an API. We gave it a substrate that doesn't forgive sloppiness. Put together, the position is simple:
+The post gave that instinct a vocabulary and an API. We gave it a substrate that doesn't forgive sloppiness. Put together:
 
 > Make the browser real. Make the core small. Make actions inspectable. Make failures useful. Make lessons durable.
 
@@ -124,4 +124,4 @@ Branch. Compare. Reject. Keep the receipts.
 
 ---
 
-*Wire is a zero-weight browser agent built on [Steel](https://steel.dev). The repo is still private — we're hoping to open it up soon. The classifier, branching, and verification work above is real; the experiment-divergence and default-verification changes shipped internally this week.*
+*Wire is a zero-weight browser agent built on [Steel](https://steel.dev). The repo is still private. We're hoping to open it up soon. The classifier, branching, and verification work above is real; the experiment-divergence and default-verification changes shipped internally this week.*

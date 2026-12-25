@@ -43,9 +43,7 @@ When you work with teams that move very fast, their problems force you to move f
 
 Slow customers teach you slowly. Fast customers with real urgency can teach you in weeks what would take a year to figure out internally.
 
-So for an early platform company, the most important strategic question is often simpler than "what should we build?":
-
-**Who do we want to learn from?**
+So for an early platform company, the most important strategic question is often "who do we want to learn from?", not "what should we build?"
 
 Exposure to many companies and use cases helps, but it also makes it tempting to treat every conversation as another piece of the platform you'll eventually need.
 

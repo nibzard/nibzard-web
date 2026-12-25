@@ -21,7 +21,7 @@ X's recommendation algorithm got a significant rewrite. The core system now uses
 The in-network posts, out-of-network ML retrieval, and two-stage ranking system have been rearchitected around Grok's transformer model.
 </blockquote>
 
-Elon open-sourced the code last week, called it "dumb," and admitted the algorithm has been flooding feeds with irrelevant junk. Which is exactly why I updated my playbook.
+Elon open-sourced the code last week, called it "dumb," and admitted the algorithm has been flooding feeds with irrelevant junk. So I updated my playbook.
 
 I used Claude Code AI agents to analyze the newly open-sourced code and compare it with the previous algorithm. The agents worked through the implementation directly and updated the guide to reflect what's actually happening under the hood.
 
@@ -40,8 +40,6 @@ The engagement signal hierarchy has changed. The ranking logic is different. Eve
 - What creators can actually do about it
 
 Same Edward Tufte design, with ET Book typography, sidenotes, and a print-first layout, but with completely fresh content based on the January 2026 release.
-
-Technical documentation should show you what's real, not what marketing claims.
 
 ## Update, December 2026: X published the weights
 

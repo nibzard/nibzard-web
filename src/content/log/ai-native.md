@@ -17,7 +17,7 @@ answers_questions:
 
 When you run `claude code` or use Cursor's agent mode or any of the growing fleet of AI coding assistants, those agents do more than chat with you: they execute commands, parse output, make decisions, and retry when things fail.
 
-And most of our tools? They're designed for humans.
+Most of our tools are designed for humans.
 
 ## The problem with "Hooray!"
 
@@ -67,7 +67,7 @@ Better yet, use a **single envelope shape** across all commands:
 }
 ```
 
-Now the agent writes one parser. One. Every command follows the same shape.
+Now the agent writes one parser, because every command follows the same shape.
 
 ### 3. Make success/failure unambiguous
 
@@ -79,7 +79,7 @@ Every failure should include:
 - **Retryable**: true or false
 - **Hint**: bounded guidance on what to try next
 
-Not "something went wrong." But *what* went wrong, *why*, and *what to do about it*.
+Say *what* went wrong, *why*, and *what to do about it*.
 
 ### 4. Design for recovery, not perfection
 
@@ -141,23 +141,15 @@ If you implement only these, you get most of the benefit:
 5. **Explicit session policy** + idempotency + timeouts
 6. **Non-interactive by default** in agent mode (`--yes`, no spinners)
 
-The synthesis in short: clarity + structure + determinism + recovery.
-
 ## Why this matters now
 
 I've been working with AI coding agents non-stop for the last 12 months, and I notice the friction points. The commands that work beautifully from a human terminal but confuse an agent. The tools that require interactive prompts. The outputs that need natural language parsing to extract meaning.
 
 The tools that *do* work well with agents feel almost boring, predictable, reliable. They give you the same envelope shape every time. They tell you exactly what went wrong. They make it easy to retry.
 
-AI agents are becoming power users of your tools.
-
-Right now, today: every time someone runs an AI assistant to execute commands, that's an agent using your interface.
-
-The question isn't whether to design for agents but whether you'll do it intentionally or discover the friction points one confusing output at a time.
+Every time someone runs an AI assistant to execute commands, that's an agent using your interface. You can design for that intentionally, or discover the friction points one confusing output at a time.
 
 ## A mental model
-
-Think of it this way:
 
 Human users want delight. Clear explanations, helpful hints, friendly messages, progress indicators.
 
@@ -167,9 +159,7 @@ You can support both. `--output text` for humans, `--output json` for agents. `-
 
 But the agent path has to be first-class, not an afterthought or a hack.
 
-Because agents don't complain. They just fail silently, retry uselessly, or hallucinate workarounds.
-
-And that's worse.
+Agents don't complain. They fail silently, retry uselessly, or hallucinate workarounds, and that's worse.
 
 ## Putting it into practice
 

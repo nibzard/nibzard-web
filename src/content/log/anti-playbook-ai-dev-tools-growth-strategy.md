@@ -18,7 +18,7 @@ answers_questions:
 
 The traditional SaaS playbook is dead, at least when it comes to AI developer tools. Cold outreach? Marketing automation? Aggressive sales tactics? Throw them out the window. You're not selling to marketers or sales teams who love a good pitch deck. You're selling to developers who can smell BS from a mile away and have already installed three competing tools before breakfast.
 
-The market for AI coding tools isn't one market. It's three overlapping universes with different physics, and you need to navigate all of them without looking like you're trying too hard.
+The market for AI coding tools is really three overlapping universes with different physics, and you need to navigate all of them without looking like you're trying too hard.
 
 ## The three-layer reality nobody talks about
 
@@ -79,15 +79,15 @@ The largest concentration of developer activity is in private repositories, over
 
 ### The switching cost reality
 
-Here's what keeps engineering leaders up at night: their teams are already using 2-3 different AI coding tools. Nearly half of all engineering teams are in active "evaluation mode," running multiple tools in parallel.
+Teams are already using 2-3 different AI coding tools, and that keeps engineering leaders up at night. Nearly half of all engineering teams are in active "evaluation mode," running multiple tools in parallel.
 
-Why? Because switching is trivially easy. It's a VS Code extension away. It's a different API key (looking at you Kimi, sneaking into Claude Code). It's a team member saying "hey, try this instead" in Slack.
+Switching is trivially easy. It's a VS Code extension, a different API key (looking at you Kimi, sneaking into Claude Code), or a team member saying "hey, try this instead" in Slack.
 
 ## The anti-playbook that actually works
 
 ### 1. Product-led, but make it developer-led
 
-Forget traditional PLG metrics. Your activation isn't about getting users to click three buttons. It's about:
+Forget traditional PLG metrics. Getting users to click three buttons isn't activation. This is:
 
 **The 5-Minute Test**: Can a skeptical senior developer get value from your tool in under 5 minutes without talking to anyone or sharing any data?
 
@@ -135,8 +135,6 @@ Forget traditional PLG metrics. Your activation isn't about getting users to cli
 
 ## The path forward
 
-Success in AI dev tools depends on understanding the unique dynamics of developer adoption in an AI-skeptical, tool-saturated market.
-
 Your growth strategy needs to be as sophisticated as your users. That means:
 - **Activation** through immediate, measurable value
 - **Retention** through continuous improvement and community investment
@@ -157,4 +155,4 @@ The winners in this space won't be the ones with the best marketing. Selling to 
 
 5. **Prepare for the long game**: Developer trust takes months to build and seconds to destroy. What are you doing today that will matter in a year?
 
-Today, the anti-playbook is the only playbook that works. Embrace the chaos, respect the skepticism, and build something developers actually want to use, even if they don't want to admit it yet.
+Embrace the chaos, respect the skepticism, and build something developers actually want to use, even if they don't want to admit it yet.

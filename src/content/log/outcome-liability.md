@@ -28,11 +28,9 @@ Key points:
 
 The Ghostty project's recent discussion about requiring AI disclosure in pull requests captures the current moment. Mitchell Hashimoto's rationale is sound: transparency helps maintainers "assess how much attention to give a PR." It's a reasonable bridge policy for managing today's uncertainty.
 
-But bridges are temporary.
-
 ## Why Agents Will Abstract Development
 
-Economic gravity is simple: most code is boilerplate, integration, and refactoring. Autonomous agents that turn specs → working services → ops will be cheaper and faster. Cost wins.
+Most code is boilerplate, integration, and refactoring. Autonomous agents that turn specs → working services → ops will be cheaper and faster. Cost wins.
 
 We're following the same abstraction pressure that moved us from registers → functions → frameworks → infra-as-code. Agents are the next layer: you specify outcomes, constraints, SLOs, and policies; they synthesize, wire, test, and ship.
 
@@ -42,15 +40,11 @@ As agents pair with property tests, fuzzing, type systems, and formal verificati
 
 The assembly → HLL shift was deterministic. Compilers are predictable. Agents are stochastic planners.
 
-Liability follows from that difference.
-
 When a compiler generates machine code, the process is reproducible. When an agent generates code, it's planning under uncertainty. The meaningful artifact is the assurance evidence: tests, proofs, evaluations, runbooks, rollbacks.
 
 Agents won't just write code once. They'll keep editing live systems, optimizing deployments, patching vulnerabilities. Pinning liability to a specific "author" becomes meaningless when the system is constantly evolving. The operator of the system becomes the only stable locus of accountability.
 
 You can't blame a model for system failures. Accountability naturally flows to whoever operates the system. Think product liability: when a car fails, we don't blame the assembly line worker, we examine the manufacturer's processes and quality controls.
-
-The question isn't who wrote the code. It's who owns the outcome.
 
 ## The Likely End State
 
@@ -70,7 +64,7 @@ Pipelines become "assurance factories." The workflow becomes: Spec → generate 
 
 Near term, the Ghostty approach is smart: while agent assurance tooling is immature, disclosure provides signal and helps with risk triage. It acknowledges that AI-generated code might need "heavy supervision," as Hashimoto puts it.
 
-But it's a bridge policy, not the destination. Long-term, we need to replace "who wrote it?" with "what guarantees and operational controls back it?"
+Long-term, we need to replace "who wrote it?" with "what guarantees and operational controls back it?"
 
 The suggestion in that PR for a "standard AI byline that all AI tools can write to" points toward the right infrastructure: comprehensive, automated provenance tracking rather than manual disclosure.
 
@@ -92,10 +86,8 @@ Align contracts properly. Operators own user-facing liability; vendors share it 
 
 Yes, agents will abstract away most development, just like HLLs abstracted assembly. When they do, the sane liability regime is operator/outcome responsibility backed by provable assurance, not perpetual human-authorship liability.
 
-The policy should focus on guarantees, not keystrokes.
-
 The transition will be messy. Some domains will require human oversight longer than others. Critical infrastructure, medical devices, and financial systems will have hybrid models for years.
 
-But the direction is clear. We're moving from a world where humans write code and take responsibility for every line, to one where humans specify outcomes and take responsibility for system behavior.
+But we're moving from a world where humans write code and take responsibility for every line, to one where humans specify outcomes and take responsibility for system behavior.
 
 The sooner we start building the infrastructure for outcome-based liability (attestation systems, assurance pipelines, monitoring frameworks), the smoother this transition will be.

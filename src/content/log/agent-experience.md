@@ -20,7 +20,7 @@ Watch an agent try to use your CLI tool. It reads the help text once, then execu
 
 If your help text is clear, the agent succeeds in one try. If it's ambiguous, the agent burns API calls retrying commands, asking for clarification, or parsing confusing output.
 
-This isn't theoretical. I've watched agents struggle with tools that humans love. A deployment CLI with friendly messages like "Hang tight..." followed by "Hooray! Your site is live!" leaves agents guessing. Did it work? Is there more output coming? Should it wait?
+I've watched agents struggle with tools that humans love. A deployment CLI with friendly messages like "Hang tight..." followed by "Hooray! Your site is live!" leaves agents guessing. Did it work? Is there more output coming? Should it wait?
 
 The same deployment with `--json` output and clear exit codes? The agent nails it every time.
 
@@ -57,7 +57,7 @@ Exit codes:
 
 ## Why CLI beats MCP
 
-[Mario Zechner tested this](https://mariozechner.at/posts/2025-08-15-mcp-vs-cli/). He compared MCP servers against CLI tools across multiple tasks, measuring token usage, time, and success rates. The results were clear: CLIs often outperform MCPs.
+[Mario Zechner tested this](https://mariozechner.at/posts/2025-08-15-mcp-vs-cli/). He compared MCP servers against CLI tools across multiple tasks, measuring token usage, time, and success rates. CLIs often outperform MCPs.
 
 **MCP problems:**
 - Many MCPs "flood the context window with unnecessary output"
@@ -72,7 +72,7 @@ The agent doesn't get frustrated. It just burns your budget.
 
 ## Token efficiency matters
 
-Every word in your help text takes context space. Verbose documentation pollutes the agent's working memory, leaving less room for actual problem-solving. Concise help text means the agent can focus on the task, not parsing unnecessary fluff.
+Every word in your help text takes context space. Verbose documentation pollutes the agent's working memory, leaving less room for actual problem-solving.
 
 ## Three rules for agent-friendly CLIs
 
@@ -143,7 +143,7 @@ Add `--json`, `--quiet`, and `--yes` flags to existing tools. Agents will use th
 
 ## The CLI advantage
 
-Mario's evaluation found that many MCPs produce "much worse results than just letting the agent run the command line tool directly." This isn't surprising when you consider:
+Mario's evaluation found that many MCPs produce "much worse results than just letting the agent run the command line tool directly." A few reasons why:
 
 **CLIs are already in training data:** Models learned CLI patterns from millions of examples. They understand `git status`, `docker ps`, and `npm install` without explanation.
 
@@ -177,6 +177,6 @@ But most of the time, a well-designed CLI is simpler, faster, and more reliable.
 
 ## The bottom line
 
-Good `--help` text isn't just documentation. It's your agent API. Models already know how to use CLI tools. Don't force them to learn a new abstraction layer when the command line works perfectly.
+Good `--help` text is your agent API. Models already know how to use CLI tools. Don't force them to learn a new abstraction layer when the command line works perfectly.
 
 Skip the MCP. Build a better CLI.

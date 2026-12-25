@@ -18,7 +18,7 @@ I've been working with AI coding agents non-stop for over a year now, building h
 
 ## 1) Treat it as a harness, not magic
 
-The agent isn't special. The leverage is in three things:
+Most of the value comes from three things:
 
 **Good defaults.** A prompt that knows what it's doing, a tool set that covers the basics, and safety rails that prevent disaster without being annoying.
 
@@ -30,7 +30,7 @@ The agent isn't special. The leverage is in three things:
 
 The models are getting scarily good. A year ago, we needed careful prompting, chained steps, error recovery logic: all these training wheels because the model would confidently walk off a cliff. Now? The latest models just figure it out. They self-correct. They notice when something's wrong and try a different approach.
 
-The harness's job now is to help *you* understand what happened, trust the result, and intervene when you need to. The model doesn't need hand-holding. You need visibility. The system around the model is built for human confidence.
+The harness's job now is to help *you* understand what happened, trust the result, and intervene when you need to.
 
 ## 2) Make customization first-class (but optional)
 
@@ -40,7 +40,7 @@ Let users add "skills" without forking the whole project. I wrote about this in 
 
 Hooks at key stages matter: before and after tool calls, during planning, in summarization and compaction, when reading or writing memory, on errors, when formatting output. These hooks let power users customize behavior without forcing everyone else to care.
 
-But here's the key: **avoid forcing features on everyone.** Subagents, plan mode, multi-file editing: these should be installable extensions, not mandatory complexity.
+**Avoid forcing features on everyone.** Subagents, plan mode, multi-file editing: these should be installable extensions, not mandatory complexity.
 
 As I argued in *scaffolding is a tax*, every layer of abstraction between your agent and the model becomes a liability when new models drop. Opinionated workflows age like wine. Agent frameworks age like milk.
 
@@ -60,11 +60,11 @@ If users can't see what's happening, they'll distrust it—or feel it's fighting
 
 ## 4) Security: prompts aren't a sandbox
 
-Permission popups degrade into muscle memory. Click enough "allow" dialogs and you stop reading them. That's not security—it's theater.
+Permission popups degrade into muscle memory. Click enough "allow" dialogs and you stop reading them. At that point it's theater.
 
 Better approaches assume **real sandboxing**: containers, VMs, bwrap, landlock. Technical boundaries that the agent literally cannot cross.
 
-Route tool execution through a **policy layer**: allow/deny rules, audit logging, provenance tracking. But here's the distinction that matters: this is about *unrecoverable* harm prevention, not day-to-day permission gates.
+Route tool execution through a **policy layer**: allow/deny rules, audit logging, provenance tracking. This layer is there to prevent *unrecoverable* harm, not to act as a day-to-day permission gate.
 
 For recoverable mistakes, use **review gates** instead. This is what I wrote about in *YOLO is the only honest agent mode*: let the agent act, but require review before changes become permanent. PRs instead of direct commits. Rollbacks instead of prevention.
 
@@ -82,7 +82,7 @@ Coding work isn't linear. You try approach A, realize it won't work, roll back, 
 
 This is more useful than subagents for most workflows. Subagents are great for parallel execution, but session forking handles the more common case: serial exploration with backtracking.
 
-I touched on this in self-healing agents: the value of traces as a durable substrate. Your session history isn't just a log; it's the foundation for rollback and replay.
+I touched on this in self-healing agents: the value of traces as a durable substrate. Your session history is what makes rollback and replay possible.
 
 ## 6) Planning should exist, but as a workflow you can shape
 
@@ -92,7 +92,7 @@ Two good patterns exist:
 
 **Planning as an extension.** A module that can enforce a protocol—"no edits until spec approved"—without being baked into the core.
 
-The [agentic handbook](/agentic-handbook) covers Plan-Then-Execute extensively, and the lesson is clear: planning matters, but there's no single right way to do it.
+The [agentic handbook](/agentic-handbook) covers Plan-Then-Execute extensively. Planning matters, but there's no single right way to do it.
 
 Don't hard-code a single ideology. Some users want "always plan first." Others want "just do it, ask if you're stuck." Let the workflow shape the planning, not the other way around.
 
@@ -106,9 +106,9 @@ I saw this play out with Codex Spark. It's the "fast" variant: cheaper, quicker,
 
 But paired with sharp, well-scoped tools? It's mind-bogglingly good for the right tasks. File reads, targeted edits, running tests, checking lints: the mechanical stuff that doesn't require deep reasoning but needs to happen fast. Spark doesn't sit there pondering the architecture. It just executes.
 
-The lesson: speed + great tools carves out a real purpose, even for a "lesser" model. Spark isn't trying to be smart. It's trying to be fast at things that don't need smarts. That's a legitimate niche.
+So speed plus great tools carves out a real niche, even for a "lesser" model: being fast at things that don't need smarts.
 
-This is the core insight from [the agent-friendly stack](/agent-stack): winners won't be the most powerful tools. They'll be the most agent-friendly ones. Type safety becomes a communication protocol. Documentation becomes machine-readable contracts. The stack adapts to agents, not the other way around.
+I made the same argument in [the agent-friendly stack](/agent-stack): the winners will be the most agent-friendly tools, not the most powerful ones. Type safety becomes a communication protocol, and documentation becomes machine-readable contracts.
 
 <blockquote class="featured-quote secondary">
 Agents feel "smart" when their tools are reliable, deterministic, and well-scoped.
@@ -126,13 +126,13 @@ If you want the "greatest" agent, it should work in three modes:
 
 This third mode is underrated. If you can't test your agent's tool integrations without calling OpenAI, you can't iterate fast enough. Mock the model, test the harness.
 
-Headless mode is also how agents become infrastructure, not just tools. The agent that only works in a terminal is a dead end. The agent that speaks JSON-RPC is a platform.
+Headless mode is also how agents become infrastructure. An agent that only works in a terminal is a dead end. One that speaks JSON-RPC is a platform.
 
 ## 9) Costs + ToS reality must be designed in
 
 People care a lot about:
 
-**Subscription vs API economics.** The $20/month subscription model breaks down when agents do real work. As I wrote in [what Sourcegraph learned](/ampcode), usage-based pricing isn't a bug—it's a feature. Agents that replace hours of human labor will cost real money — [price your workload before you commit](/tools/llm-cost-calculator).
+**Subscription vs API economics.** The $20/month subscription model breaks down when agents do real work. As I wrote in [what Sourcegraph learned](/ampcode), usage-based pricing is a feature. Agents that replace hours of human labor will cost real money, so [price your workload before you commit](/tools/llm-cost-calculator).
 
 **Provider ToS ambiguity.** Can you use the output commercially? Can you train on the interactions? What happens to your data? These questions matter for production use.
 
@@ -162,11 +162,9 @@ Then let people add web access, issue trackers, PR tools, deployment systems, an
 
 The [eager agents problem](/eager-agents) shows what happens when tools are too powerful: agents over-deliver, touching ten files when you needed one. A constrained default toolset prevents this. Expansion is opt-in.
 
-Small, safe, sharp. Add complexity only when you need it.
+Add complexity only when you need it.
 
 ## The north star spec
-
-Here's the synthesis:
 
 **Minimal core + extension hooks + radical transparency + real sandbox integration + session forking + headless RPC.**
 

@@ -24,9 +24,9 @@ The project itself was a [game challenge](/berghain). I was using mostly Claude 
 alias loop='while :; do cat prompt.md | claude -p --dangerously-skip-permissions; done'
 ```
 
-My idea was simple: create a human-readable record of how the project evolved. Not just the code, the story: how the agent tried one thing, failed, switched to a new algorithm, improved it, created another, and kept iterating. I wanted a narrative version of the repo. Something I could come back to later and instantly understand what had happened.
+I wanted a human-readable record of how the project evolved: how the agent tried one thing, failed, switched to a new algorithm, improved it, created another, and kept iterating. A narrative version of the repo, something I could come back to later and instantly understand what had happened.
 
-So I asked AI to write an article from the repo's history. The result wasn't bad. I got a timeline of algorithms, changes, snippets of code, a detailed account of how the project came together. The downside? It was padded with AI filler: sloppy sentences, too much noise. That was my fault. I'd just said something like, *"go through it and write a super long deep dive article."* With better prompting, I'm sure it would have been sharper. But even so, it worked.
+So I asked AI to write an article from the repo's history. The result wasn't bad. I got a timeline of algorithms, changes, snippets of code, a detailed account of how the project came together. But it was padded with AI filler: sloppy sentences, too much noise. That was my fault. I'd just said something like, *"go through it and write a super long deep dive article."* With better prompting, I'm sure it would have been sharper. But even so, it worked.
 
 I shared the experiment on [Hacker News](https://news.ycombinator.com/item?id=45149330). It quickly picked up 20-something comments and a dozen or so upvotes before it was flagged. The response was mixed. Some people dismissed it. Others saw value in it. I jumped into the thread, adding explanations I hadn't included in the blog post itself. That back-and-forth made me realize the experiment pointed past documentation, toward the future of writing.
 
@@ -62,8 +62,8 @@ This whole process, from running YOLO code with Claude to generating an article 
 
 ## This isn't new
 
-What matters is not hiding it but building systems where the collaboration itself is visible, traceable, and human-approved.
+We should build systems where the collaboration itself is visible, traceable, and human-approved, instead of hiding it.
 
 Andy Weir's The Martian is a great reminder that [this kind of collaboration isn't new](https://www.youtube.com/watch?v=2tfh6OUUYUw&t=317s). He first published the book chapter by chapter on his blog, where readers fact-checked the science and flagged pacing issues. Weir revised, reposted, and refined until the story was sharp enough to self-publish, which snowballed into a publishing deal and a movie.
 
-The pattern is the same: draft, feedback, revision, iteration. Weir had a crowd of readers; today, we have AI. The tools change, but the creative loop, writing as collaboration, stays the same.
+Weir had a crowd of readers; today, we have AI. The tools change, but the creative loop stays the same.

@@ -20,13 +20,13 @@ Getting from lightbulb moment to working code takes weeks of stop-start developm
 
 I've solved this by running 100% autonomous AI agents in VMs. Every shower idea gets spec'd and implemented without me touching a keyboard.
 
-It sounds like science fiction. It's surprisingly straightforward.
+It's surprisingly straightforward.
 
 ## The philosophy: maximize autonomous execution
 
-The core insight is simple: agents run on structure, not supervision. Give them clear objectives, proper tooling, and robust error handling, and they'll outperform traditional development workflows.
+Agents run on structure, not supervision. Give them clear objectives, proper tooling, and solid error handling, and they'll outperform traditional development workflows.
 
-The goal is to eliminate the friction between ideas and implementation. When you remove the overhead of project setup, environment configuration, and todo management, you can focus on the creative and strategic work.
+When you remove the overhead of project setup, environment configuration, and todo management, you can focus on the creative and strategic work.
 
 ## The stack: three tools, maximum impact
 
@@ -34,11 +34,9 @@ The goal is to eliminate the friction between ideas and implementation. When you
 
 **[loop.sh](https://gist.github.com/nibzard/a97ef0a1919328bcbc6a224a5d2cfc78)**: The orchestration engine. This bash script runs Claude Code in fully autonomous mode (e.g. dangerously-skip-commits flag), handling task selection, implementation, git commits, and error recovery. It's designed to run for hours without intervention.
 
-**Specialized Subagents**: The two critical pieces are [task-master](https://gist.github.com/nibzard/d4f97d0cade5b7204afe5ed862e42ae4) for todo file management and [git-master](https://gist.github.com/nibzard/1e5266b86c75418ce836106c607e21de) for version control. These handle the mundane but essential work that keeps projects moving forward.
+**Specialized Subagents**: The two critical pieces are [task-master](https://gist.github.com/nibzard/d4f97d0cade5b7204afe5ed862e42ae4) for todo file management and [git-master](https://gist.github.com/nibzard/1e5266b86c75418ce836106c607e21de) for version control.
 
 ## How it actually works
-
-Here's the real workflow:
 
 1. **Ideation Phase**: Voice dump the entire concept to WisprFlow while walking or in the shower (VoiceInk works too on Mac). No structure needed, just stream of consciousness.
 
@@ -78,7 +76,7 @@ Here's the real workflow:
 
 ## The bigger picture
 
-This approach fundamentally changes how I think about project work. Instead of batching development into dedicated coding sessions, every idea gets immediate implementation. The latency between concept and working prototype drops from weeks to hours.
+Instead of batching development into dedicated coding sessions, every idea gets immediate implementation. The latency between concept and working prototype drops from weeks to hours.
 
 AI agents excel at execution and struggle with ambiguity. Leave them to figure out requirements or handle edge cases, and they'll burn API credits spinning their wheels.
 
@@ -102,11 +100,11 @@ Key behaviors encoded in the system prompt:
 
 ## Results and next steps
 
-Six months in, I've shipped every idea and side project. The removal of development friction unlocks a different kind of productivity: ideas flow directly into working code.
+Six months in, I've shipped every idea and side project.
 
 Next up: multi-agent collaboration. Instead of a single agent working through a todo list, imagine specialized agents for frontend, backend, testing, and documentation working in parallel on different aspects of the same project.
 
-Even the current single-agent approach changes the shape of the work: when implementation becomes as frictionless as having an idea, the bottleneck moves from execution to creativity.
+Even with a single agent, the bottleneck has moved from execution to creativity.
 
 ---
 

@@ -20,11 +20,11 @@ I've made a habit of taking a "sabbatical" every few years to reset and reinvent
 
 I left Daytona in May 2025. Three years: one at Codeanywhere, two at Daytona from day zero. We reached product-market fit with AI runtime infrastructure. The foundations were built, the plane was flying, and it was ready to keep going without me.
 
-So I took the summer off. Not to rest—to experiment.
+So I took the summer off to experiment.
 
 I spent a few months coding full-time with AI. Generated so much AI code that it would probably completely confuse any future models if it ever made its way into a training dataset.
 
-That's when it hit me: the bottleneck was me now, not AI capability.
+The bottleneck was me now, not AI capability.
 
 But let's compress 2025 into something that fits in a context window.
 
@@ -52,7 +52,7 @@ Time to move on.
 
 ### Act Two: The Experimentation (May-Sep)
 
-For the next few months I have dedicated myself full-time to exploring the limits and possibilities of AI coding. One thing became crystal clear: **we'd moved out of the assistant era into the orchestration era.**
+For the next few months I have dedicated myself full-time to exploring the limits and possibilities of AI coding. **We'd moved out of the assistant era into the orchestration era.**
 
 The question changed from "which AI writes the best code?" to **"how do I coordinate multiple AI processes effectively?"**
 
@@ -62,9 +62,9 @@ Oh yeah, and I got to enjoy tons of quality time with family over the summer.
 
 In the meantime I have started advising friends and startups. Steel.dev on growth (cracked team of engineers scaling infinite browser sessions). Profico as AI Engineer in Residence (strategy, architecture, implementation). Verdent, founded by TikTok's former head of algo, was a fun and rewarding short stint.
 
-Somehow, out of the blue, I was invited to join academia as a full-time lecturer. Teaching SWE 101 to 3rd years and Science Engineering to 1st year MSc students revealed something: the next generation needs foundations more than ever. AI can write code, but understanding systems? That still requires wrestling with basics.
+Somehow, out of the blue, I was invited to join academia as a full-time lecturer. Teaching SWE 101 to 3rd years and Science Engineering to 1st year MSc students revealed something: the next generation needs foundations more than ever. AI can write code, but understanding systems still requires wrestling with basics.
 
-Through intense experimentation, I gained a deep understanding of both the potential and the limitations. A privileged glimpse into the future, one that will be largely automated and AI-driven. But also confronted with reality: we're still years, maybe a decade, away from that vision fully materializing.
+Through intense experimentation, I gained a deep understanding of both the potential and the limitations. The future will be largely automated and AI-driven, but we're still years, maybe a decade, away from that vision fully materializing.
 
 ---
 
@@ -106,7 +106,7 @@ The most important strategic insight of the year: product-first AI companies sta
 
 Cursor reported [>$500M ARR](https://cursor.sh/blog/series-c) and "over half of the Fortune 500" usage. Cognition reported Devin ARR growth from $1M (Sep 2024) to [$73M](https://www.cognition.ai/blog/funding) by June 2025.
 
-Cursor, Cognition, and Amp are not trying to build better models; they're building better workflows. They see the entire trace: file changes, tool calls, test results, user approvals. That operational data is their moat.
+Cursor, Cognition, and Amp are building better workflows, not better models. They see the entire trace: file changes, tool calls, test results, user approvals. That operational data is their moat.
 
 As explored in [swyx's "Agent Labs" deep dive](https://www.latent.space/p/agent-labs), this shift reorders the AI value chain: product and workflow intelligence now matters more than raw model capability.
 
@@ -128,7 +128,7 @@ You could now buy "more thinking" with latency, tokens, and money. That's what m
 
 ### Orchestration Became the Bottleneck
 
-Mid-year, the realization struck. AI coding tools had become so capable that humans became the constraint.
+By mid-year, AI coding tools had become so capable that humans became the constraint.
 
 The three-act framework emerged:
 
@@ -142,11 +142,11 @@ Nathan Lambert traces this as: coding has become "the epicenter of AI progress,"
 
 Success is bimodal, though: strong in CLI and structured tools, weak in messy GUIs. OpenAI's CUA scored [38.1% on OSWorld](https://openai.com/research/cua) for full computer use, despite 87% on web navigation tasks. We're still far from the 99.999% reliability required for high-stakes production.
 
-Even Marc Benioff shifted tone. At Davos: "digital labor" optimism. By mid-year: [93% accuracy](https://www.salesforceben.com/marc-benioff-claims-93-ai-agent-accuracy-is-this-good-enough/), "100% not realistic." By year's end: calling AGI ["hypnosis"](https://www.businessinsider.com/marc-benioff-extremely-suspect-agi-hypnosis-2025-8). The arc went from visionary to operational. Reliability isn't assumed; it's built via data quality, guardrails, and measured accuracy ceilings.
+Even Marc Benioff shifted tone. At Davos: "digital labor" optimism. By mid-year: [93% accuracy](https://www.salesforceben.com/marc-benioff-claims-93-ai-agent-accuracy-is-this-good-enough/), "100% not realistic." By year's end: calling AGI ["hypnosis"](https://www.businessinsider.com/marc-benioff-extremely-suspect-agi-hypnosis-2025-8). Reliability has to be built, via data quality, guardrails, and measured accuracy ceilings.
 
 ### AX Emerged Alongside DX
 
-Perhaps the most prescient theme: tools needed to work for AI agents, not just humans.
+Tools needed to work for AI agents, not just humans.
 
 > AI agents don't need fancy MCP. They need good --help.
 
@@ -311,4 +311,4 @@ If you're building in this space and need help, reach out.
 
 ---
 
-*This article synthesizes insights from 44 publications, 7,761 GitHub commits, 608 tweets, and a year of full-time AI experimentation using Claude Code. Each artifact contributed a piece. Together they map how AI and software development evolved over the year.*
+*This article synthesizes insights from 44 publications, 7,761 GitHub commits, 608 tweets, and a year of full-time AI experimentation using Claude Code.*

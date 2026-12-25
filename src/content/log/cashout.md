@@ -29,7 +29,7 @@ A lot of this came from real pain while working on the Steel CLI release. I was 
 
 In my tests at the time, OpenClaw failed every end-to-end flow. That pressure pushed us to redesign the CLI and skill from scratch.
 
-The hard lesson: CLIs are a good surface for coding agents like Claude Code and Codex because they are native to terminal workflows. With a strong model, a capable coding agent, and an agent-friendly CLI contract, you can overcome most web-flow chaos once and codify the winning path into a repeatable script. I wrote more about this in [Making CLIs Agent-Friendly with Loops and Schemas](/agent-ci).
+CLIs are a good surface for coding agents like Claude Code and Codex because they are native to terminal workflows. With a strong model, a capable coding agent, and an agent-friendly CLI contract, you can overcome most web-flow chaos once and codify the winning path into a repeatable script. I wrote more about this in [Making CLIs Agent-Friendly with Loops and Schemas](/agent-ci).
 
 A pattern that worked for me:
 
@@ -42,8 +42,6 @@ One practical addition while testing that made this way of working easier was a 
 ![Steel web session preview during first-run debugging](/images/20260303_bash-article-steel-session.png)
 
 ## The missing layer: agent-native interfaces
-
-This is less about model intelligence and more about interface design.
 
 Browsers are hostile if you only give pixels. A CLI makes the interaction loop explicit:
 
@@ -67,7 +65,7 @@ A "skill" is a capability with a contract. In practice that means a `SKILL.md` t
 - The expected output shape (artifacts, extracted data, evidence)
 - How to handle blockers (timeouts, missing elements, retries)
 
-The win is simple: you keep "how to drive this tool" out of your prompts, and inside a reusable contract.
+You keep "how to drive this tool" out of your prompts, and inside a reusable contract.
 
 
 ## My workflow: explore once, script forever
@@ -187,7 +185,7 @@ It separates discovery, execution, and recovery.
 - Execution should be boring. Same commands, same session discipline, same evidence capture.
 - Recovery stays adaptive. You can run the deterministic script inside an agent, and if the page changes, the agent can resnapshot, patch the step, and continue.
 
-The output isn't a transcript. It's a deterministic, reviewable procedure with a self-healing wrapper.
+The output is a deterministic, reviewable procedure with a self-healing wrapper.
 
 
 ## Skill overlays: the next layer

@@ -53,8 +53,6 @@ Elizabeth Eisenstein, in [*The Printing Press as an Agent of Change*](https://ww
 
 The printing press sharply reduced the cost of reproducing text. But its deepest effects emerged through a slower diffusion process: falling costs, organizational redesign, worker adaptation, trust systems, and infrastructure build-out gradually converting a technical breakthrough into a general-purpose social and economic technology.
 
-Sound familiar?
-
 LLMs are to cognition what the printing press was to copying. They lower the cost of drafting, summarizing, translating, coding, classifying, and recombining language. But the transformation won't happen at the moment of invention. It happens through the long, slow work of institutional adaptation.
 
 ## What the data actually shows
@@ -81,13 +79,13 @@ But capability and affordability are improving faster than institutions can adap
 
 ## The complements are where value accrues
 
-Here's the insight that changed how I think about my own FOMO: the durable winners in the printing press era weren't just the people who owned presses. They were the publishers, the distributors, the educators, the institutions that organized the flood of text.
+What changed how I think about my own FOMO is who won in the printing press era. Beyond the people who owned presses, the durable winners were the publishers, the distributors, the educators, the institutions that organized the flood of text.
 
 With LLMs, the strongest opportunities for early adopters are likely to be in the complements around the models, not the models themselves.
 
 ![Diagram showing generic model access on one side of a seesaw and complements like context, workflow, and trust compounding into larger value accrual on the other](/images/20260310_complements.jpg)
 
-**The context layer.** Firms that organize internal knowledge, permissions, metadata, and retrieval well will get much more reliable AI than firms with messy data. The moat is the context layer around the model, not the model itself. Companies like [Glean](https://glean.com) and [Pinecone](https://www.pinecone.io) are building this infrastructure.
+**The context layer.** Firms that organize internal knowledge, permissions, metadata, and retrieval well will get much more reliable AI than firms with messy data. Companies like [Glean](https://glean.com) and [Pinecone](https://www.pinecone.io) are building this infrastructure.
 
 **Vertical workflow software.** The best businesses will be domain-specific: legal review, tax preparation, underwriting, clinical documentation, procurement. Generic chat is easy to copy; domain workflow is harder. Look at [Harvey.ai](https://harvey.ai) in legal, or how [Tempus](https://www.tempus.com) is transforming clinical workflows.
 
@@ -127,9 +125,7 @@ The printing-press analogy suggests that LLMs will matter most as the foundation
 
 Their diffusion is likely to be uneven, delayed, and shaped by complements: skills, workflows, governance, infrastructure, and trust.
 
-So here's what I tell myself when the FOMO hits:
-
-Stop panicking about model releases. The model is the printing press. You don't need to own it. You need to own the distribution network, the trust infrastructure, the context layer, the workflow integration.
+When the FOMO hits, I tell myself: stop panicking about model releases. The model is the printing press. You don't need to own it. You need to own the distribution network, the trust infrastructure, the context layer, the workflow integration.
 
 The early adopters with the greatest long-term advantage won't be the first to use LLMs. They'll be the first to turn them into dependable systems of production.
 

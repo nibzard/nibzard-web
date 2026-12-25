@@ -24,11 +24,11 @@ We're building products for a future where the primary users are AI agents makin
 
 AI agents can't click "Advanced Settings" buttons. They can't navigate multi-step wizards. They can't interpret hover tooltips. If your product only works through a web interface, you've already lost the agentic future.
 
-Every feature must be accessible via HTTP APIs. If there's a capability that exists only in the UI, that's a leak in your platform abstraction, not a feature.
+Every feature must be accessible via HTTP APIs. A capability that exists only in the UI is a leak in your platform abstraction.
 
 ## Speak user, not infrastructure
 
-Most platforms get this wrong: their APIs echo internal architecture. You see endpoints named after database tables, concepts borrowed from microservice boundaries, workflows that mirror internal implementation details.
+Most platform APIs echo internal architecture. You see endpoints named after database tables, concepts borrowed from microservice boundaries, workflows that mirror internal implementation details.
 
 <blockquote class="featured-quote secondary">
     The API should speak in user terms: resources, workflows, limits—not internal infrastructure concepts.
@@ -40,7 +40,7 @@ An agent doesn't care about your service mesh or your sharding strategy. It care
 
 The UI still matters for visualization, onboarding, and moments when a human needs to understand what's happening. But the UI is no longer the primary interface, or the *complete* one.
 
-When something fails, the UI shouldn't echo the API error. It should explain *why* it failed in human terms, surfacing context that an agent infers but a human needs spelled out. The UI becomes a teacher, not just a controller.
+When something fails, the UI shouldn't echo the API error. It should explain *why* it failed in human terms, surfacing context that an agent infers but a human needs spelled out. The UI becomes a teacher.
 
 ## The agentic litmus test
 

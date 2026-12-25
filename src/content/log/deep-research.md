@@ -39,7 +39,7 @@ This is a [Dynamic workflow](https://code.claude.com/docs/en/workflows), the kin
 
 The header comment says it was "ported from a bughunter architecture," swapping `git` and `grep` for `WebSearch` and `WebFetch`. Someone built a bug-hunting agent, then noticed the same skeleton finds facts about the world as easily as it finds null-pointer dereferences.
 
-Reference code is how patterns spread. People read it to learn the shape, then they ship the shape. So what matters is less what it does than what it teaches everyone who copies it.
+Reference code is how patterns spread. People read it to learn the shape, then they ship the shape.
 
 ## How the deep-research workflow works
 
@@ -70,7 +70,7 @@ Nothing any searcher finds ever changes what gets searched. No agent reads a res
 
 The orchestrator does not loop. Scope happens once. Search happens once. The report is built from whatever that single sweep dragged up off the seabed.
 
-That is the gap between wide and deep, and it fits in one picture.
+That is the gap between wide and deep.
 
 <img src="/images/deep-research/deep-research-wide-vs-deep-mechanism.png" alt="Wide: the question fans into five queries, all derived from the original, through fetch and aggregate to a report in one pass. Deep: each search and read produces a thought that becomes the next query, hop by hop, until the report." class="img-light" loading="lazy">
 <img src="/images/deep-research/deep-research-wide-vs-deep-mechanism-dark.png" alt="Wide: the question fans into five queries, all derived from the original, through fetch and aggregate to a report in one pass. Deep: each search and read produces a thought that becomes the next query, hop by hop, until the report." class="img-dark" loading="lazy">
@@ -102,15 +102,13 @@ The rest line up the same way:
 - **[Gemini](https://ai.google.dev/gemini-api/docs/deep-research)** ships an explicit "Plan, Search, Read, Iterate, Output" loop and calls itself "an iterative, multi-step system, not a single-pass model."
 - **[Perplexity](https://www.perplexity.ai/hub/blog/introducing-perplexity-deep-research)** "reasons about what to do next, refining its research plan as it learns more."
 
-Open source splits down the same seam. [GPT Researcher](https://github.com/assafelovic/gpt-researcher) runs wide fan-out by default, then offers a separate recursive "Deep Research" mode for the tree. [dzhng/deep-research](https://github.com/dzhng/deep-research) puts `breadth` and `depth` right there as knobs and feeds each level's findings into the next level's queries. [LangChain's open_deep_research](https://docs.langchain.com/oss/python/deepagents/deep-research) goes the other way and tells its supervisor to "start with one sub-agent for most queries."
+Open source splits the same way. [GPT Researcher](https://github.com/assafelovic/gpt-researcher) runs wide fan-out by default, then offers a separate recursive "Deep Research" mode for the tree. [dzhng/deep-research](https://github.com/dzhng/deep-research) puts `breadth` and `depth` right there as knobs and feeds each level's findings into the next level's queries. [LangChain's open_deep_research](https://docs.langchain.com/oss/python/deepagents/deep-research) goes the other way and tells its supervisor to "start with one sub-agent for most queries."
 
 The freshest data point landed while I was editing this. Anthropic's [Claude Fable 5 system card](https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf) benchmarks three multi-agent harness shapes head to head on BrowseComp, and the one that most resembles this workflow, an orchestrator that fans out subagents and blocks until they all return, loses to both non-blocking designs on latency *and* tokens. Their diagnosis is structural: every round is gated by its slowest subagent, and each freshly spawned subagent pays to re-establish context. Even at the frontier, the barrier is the tax.
 
 So "wide, not deep" is wrong as a description of the field. What survives is more precise:
 
 > The bundled reference harness is single-pass wide. The systems it superficially resembles are hybrid: wide within a round, deep across rounds. The whole difference is the second hop, and the second hop is the part that costs.
-
-That last clause is the one I keep coming back to.
 
 ## Why the reference stays shallow
 
@@ -174,7 +172,7 @@ Width is neither a free lunch nor a scam. It is a bet that your question sits in
 - **Match topology to difficulty.** Go wide when the angles are independent and the answer is a synthesis of parallel facts. Pay for depth only when the next question genuinely depends on the last answer.
 - **Budget for the second hop.** When you go deep, expect serial latency, a ~15× token bill, and a verification layer that must assume its own votes are correlated.
 
-The frontier is not more width. It is a disciplined second hop: **knowing when to take it, when to quit, and how to trust what you find.** Nobody has cleanly solved that. It is the part we are building toward.
+The frontier is a disciplined second hop, not more width: **knowing when to take it, when to quit, and how to trust what you find.** Nobody has cleanly solved that. It is the part we are building toward.
 
 The harness proved its own ceiling for me. I watched it research this exact question, fan my prompt five ways, and never look back at what it found.
 

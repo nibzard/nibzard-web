@@ -20,7 +20,7 @@ When I first heard that Anthropic acquired Bun, my initial reaction was probably
 
 But then I started digging into what this really means, and I think it's the most interesting strategic move in AI devtools since the release of GitHub Copilot.
 
-This is a fundamental reshaping of what devtools even are: they stopped being tools for developers and became infrastructure for AI agents.
+Devtools stopped being tools for developers and became infrastructure for AI agents.
 
 <blockquote class="featured-quote primary">
 Devtools are no longer a layer on top of the model. They're part of the model stack itself.
@@ -28,7 +28,7 @@ Devtools are no longer a layer on top of the model. They're part of the model st
 
 ## What actually happened
 
-On the surface, this seems straightforward enough:
+On the surface:
 - Anthropic acquires Bun (the fast JavaScript runtime/bundler/test runner)
 - Bun's team joins Anthropic
 - Bun stays open-source and MIT-licensed
@@ -36,7 +36,7 @@ On the surface, this seems straightforward enough:
 
 But read between the lines of Bun's announcement: *"Our job now is to make Bun the best place to build, run, and test AI-driven software."*
 
-That's not "we bought a popular devtool." That's "we bought the runtime layer for our AI stack."
+That reads like "we bought the runtime layer for our AI stack."
 
 Think about what Claude Code actually does:
 - Spins up dev environments
@@ -135,7 +135,7 @@ Labs are under pressure to make agents safe and controllable:
 Pulling from my [anti-playbook for AI devtools growth](/anti-playbook-ai-dev-tools-growth-strategy), here are the principles that consistently map to "something a model vendor would rationally want to own":
 
 ### Agent-first by design
-Agents are not an integration checkbox; they're a primary user. AX isn't left to "whatever the logs say": it needs structured, machine-readable output and stable, deterministic behavior.
+Agents are a primary user. AX isn't left to "whatever the logs say": it needs structured, machine-readable output and stable, deterministic behavior.
 
 ### 5-minute value for skeptics
 Your "5-minute test" still applies: Can a skeptical senior engineer understand and see value without talking to sales or uploading their entire codebase to your cloud?
@@ -173,8 +173,4 @@ If you're building devtools right now, here's what I'd be thinking about:
 3. Design measurement in: How do users prove your tool creates value for both humans and agents?
 4. Consider your acquisition path: Are you building a standalone business or infrastructure for a larger stack?
 
-The uncomfortable truth? The traditional devtools playbook is becoming obsolete. Developer experience matters more than ever, but the user has changed.
-
-The question isn't "how do we make developers more productive?" anymore. It's "how do we make AI agents more productive when they're using our tools to help developers?"
-
-Anthropic's acquisition of Bun is just the beginning. The real shift is that devtools are no longer just for developers. They're for the AI agents that developers use.
+The traditional devtools playbook is becoming obsolete. Developer experience matters more than ever, but the user has changed. The question to ask now is "how do we make AI agents more productive when they're using our tools to help developers?"

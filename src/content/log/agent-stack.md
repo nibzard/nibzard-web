@@ -14,15 +14,13 @@ answers_questions:
   - Which frameworks naturally support AI agent collaboration?
 ---
 
-We're speedrunning through a Cambrian explosion.
+I've pushed fifty-plus projects to GitHub in just a few months, with a different tech stack each time, all while testing AI agents in the wild. What a ride.
 
-Fifty-plus projects pushed to GitHub in just a few months. Different tech stack each time. All while testing AI agents in the wild. What a ride.
-
-The dust is settling, and the pattern is crystal clear: winners won't be the most powerful tools. They'll be the most agent-friendly ones.
+The pattern is clear by now: the winners will be the most agent-friendly tools, not the most powerful ones.
 
 ## The great duality
 
-CLI tools sit at an inflection point that most developers haven't fully grasped yet.
+CLI tools now have two kinds of users.
 
 **Humans want power and flexibility.** We love customization, edge cases, and the ability to bend tools to our will. We want our `git` with 147 flags and also `curl` with infinite possibilities.
 
@@ -32,19 +30,17 @@ CLI tools sit at an inflection point that most developers haven't fully grasped 
 The tools that survive will master this duality.
 </blockquote>
 
-This isn't about dumbing down interfaces for AI. It's about creating tools sophisticated enough to serve both masters, expressive for humans, deterministic for machines.
+You don't have to dumb down the interface for AI. One tool can be expressive for humans and deterministic for machines.
 
 ## Type safety isn't just for humans anymore
 
-Here's something that surprised me: type safety has become how agents understand your intent.
+What surprised me is that type safety has become how agents understand your intent.
 
 When Claude Code generates a FastAPI endpoint, the Python it writes is also a contract that other agents can parse, validate, and build upon. The OpenAPI spec that gets generated automatically becomes the lingua franca for agent collaboration.
 
 React 19 with TypeScript? Perfect guardrails for agents. They know exactly what props are expected, what events are available, what can break.
 
 SQLite with WAL mode? Agents can iterate rapidly without stepping on each other's transactions.
-
-The type system has evolved from a developer productivity tool to an inter-agent communication protocol.
 
 ## Documentation is evolving into a new species
 
@@ -85,11 +81,11 @@ Watched agents spiral for hours on stupid issues. Like Claude playing Pokemon an
 
 **Legacy APIs without machine-readable contracts.** If an agent can't parse your API specification, it can't use your service.
 
-These friction points will kill frameworks faster than any performance benchmark.
+This friction will kill frameworks faster than any performance benchmark.
 
 ## Agents don't care about your favorite paradigms
 
-Biggest surprise from all this experimentation? Agents optimize for working code, not elegant abstractions.
+The biggest surprise from all this experimentation is that agents optimize for working code, not elegant abstractions.
 
 They'll mix procedural, functional, and OOP patterns in ways that make purists weep. They don't have religious preferences about Redux vs. Zustand or tabs vs. spaces.
 
@@ -114,18 +110,10 @@ The workflow flips: agents do the heavy lifting, humans do the crafting.
 
 ## What this means for your next project
 
-Choosing a tech stack is now choosing which tools will amplify human creativity through agent collaboration.
-
-The frameworks that get this right won't just survive, they'll define the next decade of development.
-
 When evaluating your next tool, ask:
 - Can an agent understand its inputs and outputs without human explanation?
 - Does it generate machine-readable contracts automatically?
 - Can agents iterate on it without breaking things?
 - Does it embrace the "let agents rip" workflow?
 
-The Cambrian explosion is far from over. But the selection pressure is already clear: adapt to agents, or become extinct.
-
----
-
-*The revolution is as much about who, or what, is helping us build as about what we're building.*
+Frameworks that adapt to agents will define the next decade of development. The ones that don't will go extinct.
