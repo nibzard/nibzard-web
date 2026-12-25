@@ -305,3 +305,13 @@ Add new entries at the bottom of the table.
 - **2026-12-24: Keep the addresses of service accounts out of the tracked files.** `docs/seo-sprint.md`, the snapshots under `.seo/`, and this file are under version control and reach a public mirror. Write each document that can reach git with a public reader in mind. Name the pass entry, not the address of the account. The address of a service account contains the ID of its Google Cloud project.
 
 - **2026-12-24: A check of a deployment must request the URL form that the deployment keeps.** The watcher of the deployment requested `/tags/AGENTS/` and `/search/`. The new middleware answers each form with a 308, so the body was empty, and the checks for the title and for `noindex` stayed false. Read the canonical URL from the sitemap (`/tags/agents/`) before you write a check. For the proof, request the sitemap URLs on the live site and compare the head tags with the build.
+
+- **2026-12-24: Lighthouse finds defects that a crawl of the head tags does not.** The audit measured titles and links, but not speed. On a phone, `/berghain` scored 46 and `/claude-code` had a Largest Contentful Paint of 4.2 s. `on_page/lighthouse/live/json` costs $0.005 per page. Send the calls at the same time, because each one takes many seconds.
+
+- **2026-12-24: `scripts/optimize-images.mjs` makes the WebP copies and `src/data/image-manifest.json`.** The build runs it as `pnpm run images:sync`. The Markdown plugin and `ImageRenderer.astro` read the manifest. Before this, the plugin gave almost every image the size 800 by 600, so the text moved when an image loaded. The script skips a copy that exists. Delete the `.webp` file when you replace an original. The plugin does not see an `<img>` tag that is raw HTML in a Markdown file.
+
+- **2026-12-24: Open Graph article tags have the prefix `article:`, not `og:article:`.** Each post also sent `og:type` 2 times. `BaseLayout.astro` has the property `ogType` for this. The schema of a post now has `image`, and `dateModified` uses `updated`.
+
+- **2026-12-24: An island in a closed `<details>` needs `client:visible`.** With `client:idle`, the copy button got the full Markdown of the post on each page view. With `client:visible`, it loads when the reader opens the menu.
+
+- **2026-12-24: `pnpm run build` updates the 2 `llm-prices.json` files from the network.** Restore them with `git checkout` when the change is not about prices.
