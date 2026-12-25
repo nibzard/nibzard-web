@@ -150,8 +150,7 @@ const personSchema = createPersonSchema();
     </Fragment>
   )}
 
-  <!-- The body font. Without the preload, the browser finds it only after it reads the CSS. -->
-  <link rel="preload" href="/assets/fonts/Saans/SaansCollectionVF.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- The body font has no preload. It has 160 KB and competes with the CSS on a slow connection. -->
 
   <!-- Critical CSS inlined for faster first paint -->
 
