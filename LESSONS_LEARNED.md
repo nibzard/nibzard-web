@@ -315,3 +315,7 @@ Add new entries at the bottom of the table.
 - **2026-12-24: An island in a closed `<details>` needs `client:visible`.** With `client:idle`, the copy button got the full Markdown of the post on each page view. With `client:visible`, it loads when the reader opens the menu.
 
 - **2026-12-24: `pnpm run build` updates the 2 `llm-prices.json` files from the network.** Restore them with `git checkout` when the change is not about prices.
+
+- **2026-12-25: Run Lighthouse 3 times for each page, before and after a change.** One run is not a baseline: `/claude-code` gave 80, 87, and 94 within a minute. A preload of the 160 KB body font looked correct, but the simulated Largest Contentful Paint of the homepage rose to 3.5 s. It fell to 2.8 s without the preload. Test a speed change on a deployment before you call it a fix.
+
+- **2026-12-25: A local build needs `PROJECTS_OFFLINE=1 TINA_SKIP_SEARCH_INDEX=1 pnpm run build`.** Without the second variable, the last step fails with "clientId not configured", because the Tina keys are only on the host. Without the first, the build rewrites `src/data/github-projects.json`.
