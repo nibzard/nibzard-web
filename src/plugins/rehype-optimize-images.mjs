@@ -1,62 +1,30 @@
+// ABOUTME: Rehype plugin that gives each content image its real size, a lighter WebP copy, and lazy loading
+// ABOUTME: The sizes and the copies come from src/data/image-manifest.json (scripts/optimize-images.mjs)
+import { readFileSync } from 'node:fs';
 import { visit } from 'unist-util-visit';
 
+const manifest = JSON.parse(readFileSync(new URL('../data/image-manifest.json', import.meta.url), 'utf8'));
+
 /**
- * Rehype plugin to optimize images with lazy loading and responsive attributes
+ * Rehype plugin to optimize images with lazy loading and real dimensions
  */
 export default function rehypeOptimizeImages() {
   return (tree) => {
     visit(tree, 'element', (node) => {
-      if (node.tagName === 'img') {
-        const src = node.properties.src;
-        
-        // Add lazy loading
-        node.properties.loading = 'lazy';
-        
-        // Add decoding optimization
-        node.properties.decoding = 'async';
-        
-        // Add modern image optimization attributes
-        node.properties.fetchpriority = 'auto';
-        
-        // Add sizes attribute for responsive images
-        if (!node.properties.sizes) {
-          node.properties.sizes = '(max-width: 768px) 100vw, (max-width: 1200px) 800px, 800px';
-        }
-        
-        // If the image doesn't have width/height, add reasonable defaults
-        // This prevents layout shift (CLS improvement)
-        if (!node.properties.width && !node.properties.height) {
-          // Determine dimensions based on image type
-          if (src && src.includes('berghain_billboard')) {
-            node.properties.width = '800';
-            node.properties.height = '400'; // Billboard aspect ratio
-          } else if (src && src.includes('berghain_TUI')) {
-            node.properties.width = '800';
-            node.properties.height = '500'; // Dashboard aspect ratio
-          } else {
-            // Default for other images
-            node.properties.width = '800';
-            node.properties.height = '600';
-          }
-          node.properties.style = 'height: auto; max-width: 100%;'; // Maintain aspect ratio and responsiveness
-        }
-        
-        // Add fetchpriority for above-the-fold images (LCP optimization)
-        if (src && src.includes('berghain_billboard')) {
-          node.properties.fetchpriority = 'high';
-          node.properties.loading = 'eager'; // Override lazy for first image
-        }
-        
-        // Add alt text improvements if missing
-        if (!node.properties.alt || node.properties.alt.trim() === '') {
-          if (src && src.includes('berghain_billboard')) {
-            node.properties.alt = 'Listen Labs mysterious billboard with cryptic numbers';
-          } else if (src && src.includes('berghain_sitedown')) {
-            node.properties.alt = 'Berghain Challenge website showing server error during viral load';
-          } else if (src && src.includes('berghain_TUI')) {
-            node.properties.alt = 'Real-time TUI dashboard monitoring RBCR performance';
-          }
-        }
+      if (node.tagName !== 'img') return;
+
+      node.properties.loading = 'lazy';
+      node.properties.decoding = 'async';
+
+      const entry = manifest[node.properties.src];
+      if (!entry) return;
+      if (entry.webp) node.properties.src = entry.webp;
+
+      // The real size reserves the correct space, so the text does not move when the image loads.
+      if (!node.properties.width && !node.properties.height) {
+        node.properties.width = entry.width;
+        node.properties.height = entry.height;
+        node.properties.style = 'height: auto; max-width: 100%;';
       }
     });
   };

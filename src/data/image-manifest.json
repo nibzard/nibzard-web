@@ -1,0 +1,423 @@
+{
+  "/images/20250526_vacuum-comic.jpeg": {
+    "width": 1024,
+    "height": 1024,
+    "webp": "/images/20250526_vacuum-comic.jpeg.webp"
+  },
+  "/images/20250606-arxiv-paper-2.png": {
+    "width": 1084,
+    "height": 1402,
+    "webp": "/images/20250606-arxiv-paper-2.png.webp"
+  },
+  "/images/20250606-arxiv-paper.png": {
+    "width": 1600,
+    "height": 1075,
+    "webp": "/images/20250606-arxiv-paper.png.webp"
+  },
+  "/images/20250606-redistribution-research.png": {
+    "width": 1570,
+    "height": 870,
+    "webp": "/images/20250606-redistribution-research.png.webp"
+  },
+  "/images/20250607-llm-loop.jpeg": {
+    "width": 1600,
+    "height": 1117,
+    "webp": "/images/20250607-llm-loop.jpeg.webp"
+  },
+  "/images/20250728_agentprobe.jpeg": {
+    "width": 1600,
+    "height": 1022,
+    "webp": "/images/20250728_agentprobe.jpeg.webp"
+  },
+  "/images/20250922_chrome-store.png": {
+    "width": 1600,
+    "height": 999,
+    "webp": "/images/20250922_chrome-store.png.webp"
+  },
+  "/images/20250922_x-algo-guide.png": {
+    "width": 1600,
+    "height": 999,
+    "webp": "/images/20250922_x-algo-guide.png.webp"
+  },
+  "/images/20260121-cloudflare-stats.jpg": {
+    "width": 1470,
+    "height": 720,
+    "webp": "/images/20260121-cloudflare-stats.jpg.webp"
+  },
+  "/images/20260121-hackernew-hug.jpg": {
+    "width": 1170,
+    "height": 184
+  },
+  "/images/20260121-ms-clarity.png": {
+    "width": 932,
+    "height": 984,
+    "webp": "/images/20260121-ms-clarity.png.webp"
+  },
+  "/images/20260121-vercel-edge-req-day.jpg": {
+    "width": 1600,
+    "height": 687,
+    "webp": "/images/20260121-vercel-edge-req-day.jpg.webp"
+  },
+  "/images/20260121-vercel-edge-requests.jpg": {
+    "width": 1600,
+    "height": 568,
+    "webp": "/images/20260121-vercel-edge-requests.jpg.webp"
+  },
+  "/images/20260121-xcom-rauchg.jpg": {
+    "width": 1192,
+    "height": 1496,
+    "webp": "/images/20260121-xcom-rauchg.jpg.webp"
+  },
+  "/images/20260202_translation-loop-human-to-agent-web.jpeg": {
+    "width": 1280,
+    "height": 698,
+    "webp": "/images/20260202_translation-loop-human-to-agent-web.jpeg.webp"
+  },
+  "/images/20260203-convex.png": {
+    "width": 1600,
+    "height": 409,
+    "webp": "/images/20260203-convex.png.webp"
+  },
+  "/images/20260203-exaai.png": {
+    "width": 1600,
+    "height": 919,
+    "webp": "/images/20260203-exaai.png.webp"
+  },
+  "/images/20260303_bash-article-steel-session.png": {
+    "width": 1600,
+    "height": 899,
+    "webp": "/images/20260303_bash-article-steel-session.png.webp"
+  },
+  "/images/20260303-ask-chatgpt.png": {
+    "width": 1600,
+    "height": 1005,
+    "webp": "/images/20260303-ask-chatgpt.png.webp"
+  },
+  "/images/20260310_complements.jpg": {
+    "width": 978,
+    "height": 546,
+    "webp": "/images/20260310_complements.jpg.webp"
+  },
+  "/images/20260421_results_table.png": {
+    "width": 1600,
+    "height": 900,
+    "webp": "/images/20260421_results_table.png.webp"
+  },
+  "/images/20260421_tinker.png": {
+    "width": 1600,
+    "height": 783,
+    "webp": "/images/20260421_tinker.png.webp"
+  },
+  "/images/20261007-brand-ads-rs.png": {
+    "width": 1600,
+    "height": 1251,
+    "webp": "/images/20261007-brand-ads-rs.png.webp"
+  },
+  "/images/20261007-brand-ads-us.png": {
+    "width": 1600,
+    "height": 1287,
+    "webp": "/images/20261007-brand-ads-us.png.webp"
+  },
+  "/images/20261208-qwen4-codec.png": {
+    "width": 1600,
+    "height": 950,
+    "webp": "/images/20261208-qwen4-codec.png.webp"
+  },
+  "/images/20261208-qwen4-galaxy-looped.jpg": {
+    "width": 960,
+    "height": 600,
+    "webp": "/images/20261208-qwen4-galaxy-looped.jpg.webp"
+  },
+  "/images/20261208-qwen4-galaxy.png": {
+    "width": 1600,
+    "height": 950,
+    "webp": "/images/20261208-qwen4-galaxy.png.webp"
+  },
+  "/images/20261208-qwen4-speed.png": {
+    "width": 1600,
+    "height": 623,
+    "webp": "/images/20261208-qwen4-speed.png.webp"
+  },
+  "/images/20yr-tech-cycle_image_1.png": {
+    "width": 1536,
+    "height": 1024
+  },
+  "/images/20yr-tech-cycle_image_2.png": {
+    "width": 1536,
+    "height": 1024,
+    "webp": "/images/20yr-tech-cycle_image_2.png.webp"
+  },
+  "/images/20yr-tech-cycle_image_3.png": {
+    "width": 1536,
+    "height": 1024,
+    "webp": "/images/20yr-tech-cycle_image_3.png.webp"
+  },
+  "/images/250523_claude4imagecritic.jpeg": {
+    "width": 1080,
+    "height": 1346,
+    "webp": "/images/250523_claude4imagecritic.jpeg.webp"
+  },
+  "/images/250523_oreillyandkentbeck.jpeg": {
+    "width": 1600,
+    "height": 393,
+    "webp": "/images/250523_oreillyandkentbeck.jpeg.webp"
+  },
+  "/images/250526_will-agents-replace-us.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "webp": "/images/250526_will-agents-replace-us.jpg.webp"
+  },
+  "/images/250528_ampcode.jpg": {
+    "width": 1201,
+    "height": 741,
+    "webp": "/images/250528_ampcode.jpg.webp"
+  },
+  "/images/agent-computer/cover.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/images/agent-pricing-market-evolution.png": {
+    "width": 1600,
+    "height": 1096,
+    "webp": "/images/agent-pricing-market-evolution.png.webp"
+  },
+  "/images/agentic-waves.png": {
+    "width": 1600,
+    "height": 900,
+    "webp": "/images/agentic-waves.png.webp"
+  },
+  "/images/amp-credits-spent.jpg": {
+    "width": 1200,
+    "height": 904,
+    "webp": "/images/amp-credits-spent.jpg.webp"
+  },
+  "/images/apnea-comprehensive_dashboard.png": {
+    "width": 1600,
+    "height": 1295,
+    "webp": "/images/apnea-comprehensive_dashboard.png.webp"
+  },
+  "/images/berghain_billboard.png": {
+    "width": 720,
+    "height": 720,
+    "webp": "/images/berghain_billboard.png.webp"
+  },
+  "/images/berghain_sitedown.png": {
+    "width": 1454,
+    "height": 938,
+    "webp": "/images/berghain_sitedown.png.webp"
+  },
+  "/images/berghain_TUI.png": {
+    "width": 1600,
+    "height": 999,
+    "webp": "/images/berghain_TUI.png.webp"
+  },
+  "/images/chatgpt-openclaw-response-test2.png": {
+    "width": 1600,
+    "height": 826,
+    "webp": "/images/chatgpt-openclaw-response-test2.png.webp"
+  },
+  "/images/deep-research/deep-research-by-the-numbers-dark.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/deep-research/deep-research-by-the-numbers-dark.png.webp"
+  },
+  "/images/deep-research/deep-research-by-the-numbers.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/deep-research/deep-research-by-the-numbers.png.webp"
+  },
+  "/images/deep-research/deep-research-cost-ladder-dark.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/deep-research/deep-research-cost-ladder-dark.png.webp"
+  },
+  "/images/deep-research/deep-research-cost-ladder.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/deep-research/deep-research-cost-ladder.png.webp"
+  },
+  "/images/deep-research/deep-research-missing-hop-dark.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/deep-research/deep-research-missing-hop-dark.png.webp"
+  },
+  "/images/deep-research/deep-research-missing-hop.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/deep-research/deep-research-missing-hop.png.webp"
+  },
+  "/images/deep-research/deep-research-pipeline-dark.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/deep-research/deep-research-pipeline-dark.png.webp"
+  },
+  "/images/deep-research/deep-research-pipeline.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/deep-research/deep-research-pipeline.png.webp"
+  },
+  "/images/deep-research/deep-research-second-hop-matrix-dark.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/deep-research/deep-research-second-hop-matrix-dark.png.webp"
+  },
+  "/images/deep-research/deep-research-second-hop-matrix.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/deep-research/deep-research-second-hop-matrix.png.webp"
+  },
+  "/images/deep-research/deep-research-wide-vs-deep-mechanism-dark.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/deep-research/deep-research-wide-vs-deep-mechanism-dark.png.webp"
+  },
+  "/images/deep-research/deep-research-wide-vs-deep-mechanism.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/deep-research/deep-research-wide-vs-deep-mechanism.png.webp"
+  },
+  "/images/deep-research/deep-research-winnowing-dark.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/deep-research/deep-research-winnowing-dark.png.webp"
+  },
+  "/images/deep-research/deep-research-winnowing.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/deep-research/deep-research-winnowing.png.webp"
+  },
+  "/images/deep-research/wide-vs-deep-research-dark.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/deep-research/wide-vs-deep-research-dark.png.webp"
+  },
+  "/images/deep-research/wide-vs-deep-research.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/deep-research/wide-vs-deep-research.png.webp"
+  },
+  "/images/durable-researcher/durable-researcher-dogfood-loop-dark.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/durable-researcher/durable-researcher-dogfood-loop-dark.png.webp"
+  },
+  "/images/durable-researcher/durable-researcher-dogfood-loop.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/durable-researcher/durable-researcher-dogfood-loop.png.webp"
+  },
+  "/images/durable-researcher/durable-researcher-lone-vs-redundant-dark.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/durable-researcher/durable-researcher-lone-vs-redundant-dark.png.webp"
+  },
+  "/images/durable-researcher/durable-researcher-lone-vs-redundant.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/durable-researcher/durable-researcher-lone-vs-redundant.png.webp"
+  },
+  "/images/durable-researcher/durable-researcher-research-loop-dark.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/durable-researcher/durable-researcher-research-loop-dark.png.webp"
+  },
+  "/images/durable-researcher/durable-researcher-research-loop.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/durable-researcher/durable-researcher-research-loop.png.webp"
+  },
+  "/images/durable-researcher/durable-researcher-routing-split-dark.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/durable-researcher/durable-researcher-routing-split-dark.png.webp"
+  },
+  "/images/durable-researcher/durable-researcher-routing-split.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/durable-researcher/durable-researcher-routing-split.png.webp"
+  },
+  "/images/durable-researcher/durable-researcher-system-architecture-dark.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/durable-researcher/durable-researcher-system-architecture-dark.png.webp"
+  },
+  "/images/durable-researcher/durable-researcher-system-architecture.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/durable-researcher/durable-researcher-system-architecture.png.webp"
+  },
+  "/images/durable-researcher/durable-researcher-verifier-arc-dark.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/durable-researcher/durable-researcher-verifier-arc-dark.png.webp"
+  },
+  "/images/durable-researcher/durable-researcher-verifier-arc.png": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/durable-researcher/durable-researcher-verifier-arc.png.webp"
+  },
+  "/images/eye-complexity-mollusks.png": {
+    "width": 593,
+    "height": 310,
+    "webp": "/images/eye-complexity-mollusks.png.webp"
+  },
+  "/images/fellow-kids-meme.jpg": {
+    "width": 1280,
+    "height": 720,
+    "webp": "/images/fellow-kids-meme.jpg.webp"
+  },
+  "/images/gh-activity-heatmap.png": {
+    "width": 1600,
+    "height": 667,
+    "webp": "/images/gh-activity-heatmap.png.webp"
+  },
+  "/images/gh-ai-agents.png": {
+    "width": 1600,
+    "height": 667,
+    "webp": "/images/gh-ai-agents.png.webp"
+  },
+  "/images/gh-ai-vs-solo.png": {
+    "width": 1600,
+    "height": 667,
+    "webp": "/images/gh-ai-vs-solo.png.webp"
+  },
+  "/images/gh-commit-frequency.png": {
+    "width": 1600,
+    "height": 667,
+    "webp": "/images/gh-commit-frequency.png.webp"
+  },
+  "/images/jev-demo.png": {
+    "width": 1600,
+    "height": 881,
+    "webp": "/images/jev-demo.png.webp"
+  },
+  "/images/placeholder.jpeg": {
+    "width": 1600,
+    "height": 873,
+    "webp": "/images/placeholder.jpeg.webp"
+  },
+  "/images/star-history-202611.png": {
+    "width": 1600,
+    "height": 1171,
+    "webp": "/images/star-history-202611.png.webp"
+  },
+  "/images/three-act-structure.png": {
+    "width": 779,
+    "height": 420
+  },
+  "/images/wire-intent-evidence.jpeg": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/wire-intent-evidence.jpeg.webp"
+  },
+  "/images/wire-run-trace-verdict.jpeg": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/wire-run-trace-verdict.jpeg.webp"
+  },
+  "/images/wire-six-shapes.jpeg": {
+    "width": 1600,
+    "height": 800,
+    "webp": "/images/wire-six-shapes.jpeg.webp"
+  }
+}

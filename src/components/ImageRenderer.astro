@@ -4,6 +4,8 @@
  * Renders an image entry with description
  */
 import { render } from 'astro:content';
+import imageManifest from '../data/image-manifest.json';
+import { captionToAlt } from '../utils/imageAlt';
 
 interface Props {
   entry: any;
@@ -11,6 +13,7 @@ interface Props {
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
+const image = (imageManifest as Record<string, { width: number; height: number; webp?: string }>)[entry.data.imageUrl];
 ---
 
 <div class="image-item">
@@ -20,7 +23,7 @@ const { Content } = await render(entry);
     </time>
   </div>
   <div class="image-content">
-    <img src={entry.data.imageUrl} alt="" class="image-display" />
+    <img src={image?.webp ?? entry.data.imageUrl} alt={captionToAlt(entry.body)} width={image?.width} height={image?.height} loading="lazy" decoding="async" class="image-display" />
     <div class="image-description">
       <Content />
     </div>
