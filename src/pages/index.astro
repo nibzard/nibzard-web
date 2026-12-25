@@ -102,6 +102,14 @@ const selectedEntries = [...new Set([logEntries[0]?.id, ...featuredIds, ...logEn
   .map(id => logEntries.find(entry => entry.id === id))
   .filter(Boolean)
   .slice(0, 3);
+
+// Posts with the most search clicks in the 90 days before 2026-12-21 (Search Console).
+const MOST_READ_IDS = ['claude-code', 'qwen4-pi', 'dotfiles', 'agentic-handbook', 'claude-zhipu'];
+const mostReadEntries = MOST_READ_IDS
+  .filter(id => !selectedEntries.some(entry => entry?.id === id))
+  .map(id => logEntries.find(entry => entry.id === id))
+  .filter(Boolean)
+  .slice(0, 3);
 ---
 <BaseLayout title="Nikola Balić — Tools for agents. Notes for humans." description="I build AI systems and write about what I learn. Experiments, useful tools, and the details that make them work." fullWidth={true}>
   {!showFeed ? <>
@@ -120,6 +128,9 @@ const selectedEntries = [...new Set([logEntries[0]?.id, ...featuredIds, ...logEn
     </section>
     <section id="writing"><div class="section-heading"><h2>Selected writing</h2><a href="/log">Browse the archive ↗</a></div>
       <ul class="log-list">{selectedEntries.map(entry => entry && <LogItem entry={entry} />)}</ul>
+    </section>
+    <section class="most-read" aria-labelledby="most-read-heading"><div class="section-heading"><h2 id="most-read-heading">Most read</h2></div>
+      <ul class="log-list">{mostReadEntries.map(entry => entry && <LogItem entry={entry} />)}</ul>
     </section>
     <div class="home-secondary">
       <section><h2>Small tools. Specific problems.</h2>
