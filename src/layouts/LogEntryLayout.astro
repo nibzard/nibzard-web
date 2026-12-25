@@ -118,7 +118,7 @@ const relatedArticlesEntries = getDiverseRelatedArticles(
       {(frontmatter.description || frontmatter.tldr) && <p class="article-description">{frontmatter.description || frontmatter.tldr}</p>}
       <div class="article-header-tools">
         <p class="publication-meta"><a href="/about">{frontmatter.author || 'Nikola Balić'}</a> · <time datetime={frontmatter.date.toISOString()}>{frontmatter.date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</time>{frontmatter.updated && <> · Updated <time datetime={frontmatter.updated.toISOString()}>{frontmatter.updated.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })}</time></>}</p>
-        <details class="article-utilities"><summary>Share and tools</summary><div class="article-actions"><CopyMarkdownButton client:idle slug={slug} /><ChatGPTButton client:idle slug={slug} title={frontmatter.title} /><ShareButton client:idle slug={slug} title={frontmatter.title} /></div></details>
+        <details class="article-utilities"><summary>Share and tools</summary><div class="article-actions"><CopyMarkdownButton client:visible slug={slug} /><ChatGPTButton client:visible slug={slug} title={frontmatter.title} /><ShareButton client:visible slug={slug} title={frontmatter.title} /></div></details>
       </div>
     </header>
 
