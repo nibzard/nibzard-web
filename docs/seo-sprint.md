@@ -306,7 +306,7 @@ From `scripts/tech_audit.py` run on 2026-05-13 against https://nibzard.com:
 | Canonical | Fixed for pages that render on demand | the form with a slash returns 308 |
 | Sitemap | Fixed | 130 URLs in 3 files: 10 pages, 28 tag pages, and 92 posts |
 | Sitemap in Search Console | Submitted by Niko | Search Console read 238 URLs from the old files on 2026-12-24. The 3 new files are live since 2026-12-24. Google reads them at its next download |
-| Redirect hops | Fixed | `http://nibzard.com/<path>` returns 308 to `https://www.nibzard.com/<path>` in 1 redirect. The rule at Cloudflare is "HTTP apex to HTTPS www in one redirect" in the phase `http_request_dynamic_redirect`, and the zone is not in the repository |
+| Redirect hops | Fixed | `http://nibzard.com/<path>` returns 308 to `https://www.nibzard.com/<path>` in 1 redirect. The rule at Cloudflare is "HTTP apex to HTTPS www in one redirect" in the phase `http_request_dynamic_redirect`, and the zone is not in the repository. The rule skips `/.well-known/`, because Vercel must answer the certificate challenge there |
 | Post titles | Fixed | 0 static pages of the build have a title longer than 60 characters |
 | Tag pages | Improved | each tag page has the title "Articles on <tag>" and a description with the titles of the newest articles |
 | Non-indexable pages | Changed by design | the 4 utility pages have `noindex, follow` |
