@@ -12,6 +12,7 @@ Always keep `LESSONS_LEARNED.md` updated whenever we overcome an obstacle or lea
 - `pnpm run build`: Build production site to ./dist/
 - `pnpm run preview`: Preview production build locally
 - `pnpm run astro`: Run Astro CLI commands
+- Use pnpm for all package commands. Do not run `bun` or `npm install`. Vercel and CI install from `pnpm-lock.yaml`.
 
 ## Code Style Guidelines
 - **Framework**: Astro with React islands for animations
