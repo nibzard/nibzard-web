@@ -1,6 +1,15 @@
 {
   "headers": [
     {
+      "source": "/admin(/.*)?",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
       "source": "/rss.xml",
       "headers": [
         {
